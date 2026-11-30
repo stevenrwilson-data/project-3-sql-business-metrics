@@ -1,0 +1,224 @@
+{
+  "finished_goods_check": {
+    "AllProducts": 504,
+    "SellableProducts": 295,
+    "NonSellableProducts": 209
+  },
+  "may_july_2013_channel_product_mix": [
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 5,
+      "SalesChannel": "Online",
+      "CategoryName": "Accessories",
+      "SalesOrders": 22,
+      "UnitsSold": 42,
+      "ProductRevenue": 931.3
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 5,
+      "SalesChannel": "Online",
+      "CategoryName": "Bikes",
+      "SalesOrders": 333,
+      "UnitsSold": 333,
+      "ProductRevenue": 576972.5578
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 5,
+      "SalesChannel": "Online",
+      "CategoryName": "Clothing",
+      "SalesOrders": 8,
+      "UnitsSold": 8,
+      "ProductRevenue": 296.42
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 5,
+      "SalesChannel": "Sales-Assisted",
+      "CategoryName": "Accessories",
+      "SalesOrders": 36,
+      "UnitsSold": 1615,
+      "ProductRevenue": 31151.744337
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 5,
+      "SalesChannel": "Sales-Assisted",
+      "CategoryName": "Bikes",
+      "SalesOrders": 82,
+      "UnitsSold": 2477,
+      "ProductRevenue": 1924864.141347
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 5,
+      "SalesChannel": "Sales-Assisted",
+      "CategoryName": "Clothing",
+      "SalesOrders": 63,
+      "UnitsSold": 3199,
+      "ProductRevenue": 82062.718103
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 5,
+      "SalesChannel": "Sales-Assisted",
+      "CategoryName": "Components",
+      "SalesOrders": 80,
+      "UnitsSold": 2586,
+      "ProductRevenue": 629344.872892
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 6,
+      "SalesChannel": "Online",
+      "CategoryName": "Accessories",
+      "SalesOrders": 408,
+      "UnitsSold": 758,
+      "ProductRevenue": 15272.43
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 6,
+      "SalesChannel": "Online",
+      "CategoryName": "Bikes",
+      "SalesOrders": 498,
+      "UnitsSold": 498,
+      "ProductRevenue": 838012.42
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 6,
+      "SalesChannel": "Online",
+      "CategoryName": "Clothing",
+      "SalesOrders": 158,
+      "UnitsSold": 188,
+      "ProductRevenue": 6856.28
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 6,
+      "SalesChannel": "Sales-Assisted",
+      "CategoryName": "Accessories",
+      "SalesOrders": 72,
+      "UnitsSold": 2271,
+      "ProductRevenue": 54404.844677
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 6,
+      "SalesChannel": "Sales-Assisted",
+      "CategoryName": "Bikes",
+      "SalesOrders": 148,
+      "UnitsSold": 3853,
+      "ProductRevenue": 3108075.692786
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 6,
+      "SalesChannel": "Sales-Assisted",
+      "CategoryName": "Clothing",
+      "SalesOrders": 114,
+      "UnitsSold": 4937,
+      "ProductRevenue": 129210.597297
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 6,
+      "SalesChannel": "Sales-Assisted",
+      "CategoryName": "Components",
+      "SalesOrders": 166,
+      "UnitsSold": 4106,
+      "ProductRevenue": 929236.866836
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 7,
+      "SalesChannel": "Online",
+      "CategoryName": "Accessories",
+      "SalesOrders": 1309,
+      "UnitsSold": 2652,
+      "ProductRevenue": 51239.15
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 7,
+      "SalesChannel": "Online",
+      "CategoryName": "Bikes",
+      "SalesOrders": 497,
+      "UnitsSold": 497,
+      "ProductRevenue": 772374.63
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 7,
+      "SalesChannel": "Online",
+      "CategoryName": "Clothing",
+      "SalesOrders": 518,
+      "UnitsSold": 644,
+      "ProductRevenue": 23524.87
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 7,
+      "SalesChannel": "Sales-Assisted",
+      "CategoryName": "Accessories",
+      "SalesOrders": 70,
+      "UnitsSold": 2155,
+      "ProductRevenue": 54756.077824
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 7,
+      "SalesChannel": "Sales-Assisted",
+      "CategoryName": "Bikes",
+      "SalesOrders": 141,
+      "UnitsSold": 3759,
+      "ProductRevenue": 2907891.758713
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 7,
+      "SalesChannel": "Sales-Assisted",
+      "CategoryName": "Clothing",
+      "SalesOrders": 111,
+      "UnitsSold": 4512,
+      "ProductRevenue": 120955.696239
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 7,
+      "SalesChannel": "Sales-Assisted",
+      "CategoryName": "Components",
+      "SalesOrders": 158,
+      "UnitsSold": 4370,
+      "ProductRevenue": 965611.555018
+    }
+  ],
+  "may_june_2014_channel_check": [
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 5,
+      "SalesChannel": "Online",
+      "SalesOrders": 2232,
+      "ProductRevenue": 1951195.9,
+      "AverageOrderValue": 874.1917
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 5,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 179,
+      "ProductRevenue": 3415479.0693,
+      "AverageOrderValue": 19080.8886
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 6,
+      "SalesChannel": "Online",
+      "SalesOrders": 939,
+      "ProductRevenue": 49005.84,
+      "AverageOrderValue": 52.1893
+    }
+  ]
+}

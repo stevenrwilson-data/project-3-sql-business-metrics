@@ -1,0 +1,2096 @@
+{
+  "overall_product_sales": {
+    "SalesOrderDetailRows": 121317,
+    "SalesOrders": 31465,
+    "ProductsSold": 266,
+    "UnitsSold": 274914,
+    "ProductRevenue": 109846381.399888
+  },
+  "category_performance": [
+    {
+      "ProductCategoryID": 1,
+      "CategoryName": "Bikes",
+      "ProductsSold": 97,
+      "SalesOrders": 18368,
+      "UnitsSold": 90268,
+      "ProductRevenue": 94651172.704731,
+      "AverageLineRevenue": 2364.446871
+    },
+    {
+      "ProductCategoryID": 2,
+      "CategoryName": "Components",
+      "ProductsSold": 111,
+      "SalesOrders": 2650,
+      "UnitsSold": 49044,
+      "ProductRevenue": 11802593.28643,
+      "AverageLineRevenue": 631.222231
+    },
+    {
+      "ProductCategoryID": 3,
+      "CategoryName": "Clothing",
+      "ProductsSold": 34,
+      "SalesOrders": 9877,
+      "UnitsSold": 73670,
+      "ProductRevenue": 2120542.524801,
+      "AverageLineRevenue": 99.118562
+    },
+    {
+      "ProductCategoryID": 4,
+      "CategoryName": "Accessories",
+      "ProductsSold": 24,
+      "SalesOrders": 19524,
+      "UnitsSold": 61932,
+      "ProductRevenue": 1272072.883926,
+      "AverageLineRevenue": 30.880052
+    }
+  ],
+  "subcategory_performance": [
+    {
+      "CategoryName": "Bikes",
+      "ProductSubcategoryID": 2,
+      "SubcategoryName": "Road Bikes",
+      "ProductsSold": 43,
+      "SalesOrders": 9538,
+      "UnitsSold": 47196,
+      "ProductRevenue": 43909437.508212,
+      "AverageLineRevenue": 2096.516305
+    },
+    {
+      "CategoryName": "Bikes",
+      "ProductSubcategoryID": 1,
+      "SubcategoryName": "Mountain Bikes",
+      "ProductsSold": 32,
+      "SalesOrders": 6185,
+      "UnitsSold": 28321,
+      "ProductRevenue": 36445443.93738,
+      "AverageLineRevenue": 2925.699922
+    },
+    {
+      "CategoryName": "Bikes",
+      "ProductSubcategoryID": 3,
+      "SubcategoryName": "Touring Bikes",
+      "ProductsSold": 22,
+      "SalesOrders": 2645,
+      "UnitsSold": 14751,
+      "ProductRevenue": 14296291.259139,
+      "AverageLineRevenue": 2156.303357
+    },
+    {
+      "CategoryName": "Components",
+      "ProductSubcategoryID": 12,
+      "SubcategoryName": "Mountain Frames",
+      "ProductsSold": 26,
+      "SalesOrders": 861,
+      "UnitsSold": 11621,
+      "ProductRevenue": 4713930.22924,
+      "AverageLineRevenue": 1052.92165
+    },
+    {
+      "CategoryName": "Components",
+      "ProductSubcategoryID": 14,
+      "SubcategoryName": "Road Frames",
+      "ProductsSold": 20,
+      "SalesOrders": 1016,
+      "UnitsSold": 11753,
+      "ProductRevenue": 3851350.600747,
+      "AverageLineRevenue": 817.176023
+    },
+    {
+      "CategoryName": "Components",
+      "ProductSubcategoryID": 16,
+      "SubcategoryName": "Touring Frames",
+      "ProductsSold": 17,
+      "SalesOrders": 272,
+      "UnitsSold": 3725,
+      "ProductRevenue": 1642327.686185,
+      "AverageLineRevenue": 1150.089416
+    },
+    {
+      "CategoryName": "Clothing",
+      "ProductSubcategoryID": 21,
+      "SubcategoryName": "Jerseys",
+      "ProductsSold": 8,
+      "SalesOrders": 4781,
+      "UnitsSold": 22711,
+      "ProductRevenue": 752259.388034,
+      "AverageLineRevenue": 104.611234
+    },
+    {
+      "CategoryName": "Components",
+      "ProductSubcategoryID": 17,
+      "SubcategoryName": "Wheels",
+      "ProductsSold": 11,
+      "SalesOrders": 720,
+      "UnitsSold": 5273,
+      "ProductRevenue": 680831.354061,
+      "AverageLineRevenue": 357.579492
+    },
+    {
+      "CategoryName": "Accessories",
+      "ProductSubcategoryID": 31,
+      "SubcategoryName": "Helmets",
+      "ProductsSold": 3,
+      "SalesOrders": 7512,
+      "UnitsSold": 19541,
+      "ProductRevenue": 484048.529277,
+      "AverageLineRevenue": 52.728597
+    },
+    {
+      "CategoryName": "Clothing",
+      "ProductSubcategoryID": 22,
+      "SubcategoryName": "Shorts",
+      "ProductsSold": 6,
+      "SalesOrders": 1778,
+      "UnitsSold": 9967,
+      "ProductRevenue": 413600.513342,
+      "AverageLineRevenue": 158.467629
+    },
+    {
+      "CategoryName": "Clothing",
+      "ProductSubcategoryID": 25,
+      "SubcategoryName": "Vests",
+      "ProductsSold": 3,
+      "SalesOrders": 1109,
+      "UnitsSold": 6738,
+      "ProductRevenue": 259488.3685,
+      "AverageLineRevenue": 180.450882
+    },
+    {
+      "CategoryName": "Accessories",
+      "ProductSubcategoryID": 37,
+      "SubcategoryName": "Tires and Tubes",
+      "ProductsSold": 11,
+      "SalesOrders": 10030,
+      "UnitsSold": 18006,
+      "ProductRevenue": 246454.527632,
+      "AverageLineRevenue": 14.08714
+    },
+    {
+      "CategoryName": "Clothing",
+      "ProductSubcategoryID": 20,
+      "SubcategoryName": "Gloves",
+      "ProductsSold": 6,
+      "SalesOrders": 2425,
+      "UnitsSold": 13012,
+      "ProductRevenue": 243511.984567,
+      "AverageLineRevenue": 67.5484
+    },
+    {
+      "CategoryName": "Accessories",
+      "ProductSubcategoryID": 26,
+      "SubcategoryName": "Bike Racks",
+      "ProductsSold": 1,
+      "SalesOrders": 796,
+      "UnitsSold": 3166,
+      "ProductRevenue": 237096.156,
+      "AverageLineRevenue": 297.859492
+    },
+    {
+      "CategoryName": "Components",
+      "ProductSubcategoryID": 8,
+      "SubcategoryName": "Cranksets",
+      "ProductsSold": 3,
+      "SalesOrders": 261,
+      "UnitsSold": 1107,
+      "ProductRevenue": 203942.618216,
+      "AverageLineRevenue": 482.133849
+    },
+    {
+      "CategoryName": "Clothing",
+      "ProductSubcategoryID": 24,
+      "SubcategoryName": "Tights",
+      "ProductsSold": 3,
+      "SalesOrders": 475,
+      "UnitsSold": 4589,
+      "ProductRevenue": 203149.079844,
+      "AverageLineRevenue": 207.931504
+    },
+    {
+      "CategoryName": "Components",
+      "ProductSubcategoryID": 4,
+      "SubcategoryName": "Handlebars",
+      "ProductsSold": 7,
+      "SalesOrders": 1010,
+      "UnitsSold": 3950,
+      "ProductRevenue": 170591.32098,
+      "AverageLineRevenue": 111.424768
+    },
+    {
+      "CategoryName": "Clothing",
+      "ProductSubcategoryID": 18,
+      "SubcategoryName": "Bib-Shorts",
+      "ProductsSold": 3,
+      "SalesOrders": 396,
+      "UnitsSold": 3125,
+      "ProductRevenue": 167558.617307,
+      "AverageLineRevenue": 219.893198
+    },
+    {
+      "CategoryName": "Components",
+      "ProductSubcategoryID": 13,
+      "SubcategoryName": "Pedals",
+      "ProductsSold": 7,
+      "SalesOrders": 756,
+      "UnitsSold": 3931,
+      "ProductRevenue": 147483.9098,
+      "AverageLineRevenue": 97.220771
+    },
+    {
+      "CategoryName": "Accessories",
+      "ProductSubcategoryID": 32,
+      "SubcategoryName": "Hydration Packs",
+      "ProductsSold": 1,
+      "SalesOrders": 1074,
+      "UnitsSold": 2761,
+      "ProductRevenue": 105826.418334,
+      "AverageLineRevenue": 98.53484
+    },
+    {
+      "CategoryName": "Components",
+      "ProductSubcategoryID": 10,
+      "SubcategoryName": "Forks",
+      "ProductsSold": 2,
+      "SalesOrders": 133,
+      "UnitsSold": 634,
+      "ProductRevenue": 77931.689624,
+      "AverageLineRevenue": 389.658448
+    },
+    {
+      "CategoryName": "Components",
+      "ProductSubcategoryID": 9,
+      "SubcategoryName": "Derailleurs",
+      "ProductsSold": 2,
+      "SalesOrders": 283,
+      "UnitsSold": 1166,
+      "ProductRevenue": 70209.4958,
+      "AverageLineRevenue": 174.650487
+    },
+    {
+      "CategoryName": "Components",
+      "ProductSubcategoryID": 6,
+      "SubcategoryName": "Brakes",
+      "ProductsSold": 2,
+      "SalesOrders": 295,
+      "UnitsSold": 1035,
+      "ProductRevenue": 66018.711,
+      "AverageLineRevenue": 174.191849
+    },
+    {
+      "CategoryName": "Accessories",
+      "ProductSubcategoryID": 28,
+      "SubcategoryName": "Bottles and Cages",
+      "ProductsSold": 3,
+      "SalesOrders": 5212,
+      "UnitsSold": 10552,
+      "ProductRevenue": 64274.793327,
+      "AverageLineRevenue": 7.629055
+    },
+    {
+      "CategoryName": "Components",
+      "ProductSubcategoryID": 11,
+      "SubcategoryName": "Headsets",
+      "ProductsSold": 3,
+      "SalesOrders": 137,
+      "UnitsSold": 1009,
+      "ProductRevenue": 60942.198385,
+      "AverageLineRevenue": 229.106008
+    },
+    {
+      "CategoryName": "Components",
+      "ProductSubcategoryID": 15,
+      "SubcategoryName": "Saddles",
+      "ProductsSold": 8,
+      "SalesOrders": 526,
+      "UnitsSold": 2145,
+      "ProductRevenue": 55829.388248,
+      "AverageLineRevenue": 66.463557
+    },
+    {
+      "CategoryName": "Components",
+      "ProductSubcategoryID": 5,
+      "SubcategoryName": "Bottom Brackets",
+      "ProductsSold": 2,
+      "SalesOrders": 248,
+      "UnitsSold": 921,
+      "ProductRevenue": 51826.374,
+      "AverageLineRevenue": 140.832538
+    },
+    {
+      "CategoryName": "Clothing",
+      "ProductSubcategoryID": 19,
+      "SubcategoryName": "Caps",
+      "ProductsSold": 1,
+      "SalesOrders": 3382,
+      "UnitsSold": 8311,
+      "ProductRevenue": 51229.445623,
+      "AverageLineRevenue": 15.147677
+    },
+    {
+      "CategoryName": "Accessories",
+      "ProductSubcategoryID": 30,
+      "SubcategoryName": "Fenders",
+      "ProductsSold": 1,
+      "SalesOrders": 2121,
+      "UnitsSold": 2121,
+      "ProductRevenue": 46619.58,
+      "AverageLineRevenue": 21.98
+    },
+    {
+      "CategoryName": "Accessories",
+      "ProductSubcategoryID": 27,
+      "SubcategoryName": "Bike Stands",
+      "ProductsSold": 1,
+      "SalesOrders": 249,
+      "UnitsSold": 249,
+      "ProductRevenue": 39591,
+      "AverageLineRevenue": 159
+    },
+    {
+      "CategoryName": "Clothing",
+      "ProductSubcategoryID": 23,
+      "SubcategoryName": "Socks",
+      "ProductsSold": 4,
+      "SalesOrders": 1143,
+      "UnitsSold": 5217,
+      "ProductRevenue": 29745.127584,
+      "AverageLineRevenue": 20.815344
+    },
+    {
+      "CategoryName": "Accessories",
+      "ProductSubcategoryID": 29,
+      "SubcategoryName": "Cleaners",
+      "ProductsSold": 1,
+      "SalesOrders": 1327,
+      "UnitsSold": 3319,
+      "ProductRevenue": 18406.97208,
+      "AverageLineRevenue": 13.871116
+    },
+    {
+      "CategoryName": "Accessories",
+      "ProductSubcategoryID": 34,
+      "SubcategoryName": "Locks",
+      "ProductsSold": 1,
+      "SalesOrders": 260,
+      "UnitsSold": 1087,
+      "ProductRevenue": 16240.22,
+      "AverageLineRevenue": 62.462384
+    },
+    {
+      "CategoryName": "Accessories",
+      "ProductSubcategoryID": 36,
+      "SubcategoryName": "Pumps",
+      "ProductsSold": 1,
+      "SalesOrders": 267,
+      "UnitsSold": 1130,
+      "ProductRevenue": 13514.687276,
+      "AverageLineRevenue": 50.616806
+    },
+    {
+      "CategoryName": "Components",
+      "ProductSubcategoryID": 7,
+      "SubcategoryName": "Chains",
+      "ProductsSold": 1,
+      "SalesOrders": 250,
+      "UnitsSold": 774,
+      "ProductRevenue": 9377.710144,
+      "AverageLineRevenue": 37.51084
+    }
+  ],
+  "top_products_by_revenue": [
+    {
+      "ProductID": 782,
+      "ProductNumber": "BK-M68B-38",
+      "ProductName": "Mountain-200 Black, 38",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Mountain Bikes",
+      "SalesOrders": 1252,
+      "UnitsSold": 2977,
+      "ProductRevenue": 4400592.8004,
+      "RevenuePerUnit": 1478.2
+    },
+    {
+      "ProductID": 783,
+      "ProductNumber": "BK-M68B-42",
+      "ProductName": "Mountain-200 Black, 42",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Mountain Bikes",
+      "SalesOrders": 1177,
+      "UnitsSold": 2664,
+      "ProductRevenue": 4009494.761841,
+      "RevenuePerUnit": 1505.07
+    },
+    {
+      "ProductID": 779,
+      "ProductNumber": "BK-M68S-38",
+      "ProductName": "Mountain-200 Silver, 38",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Mountain Bikes",
+      "SalesOrders": 1094,
+      "UnitsSold": 2394,
+      "ProductRevenue": 3693678.025272,
+      "RevenuePerUnit": 1542.89
+    },
+    {
+      "ProductID": 780,
+      "ProductNumber": "BK-M68S-42",
+      "ProductName": "Mountain-200 Silver, 42",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Mountain Bikes",
+      "SalesOrders": 1040,
+      "UnitsSold": 2234,
+      "ProductRevenue": 3438478.860423,
+      "RevenuePerUnit": 1539.16
+    },
+    {
+      "ProductID": 781,
+      "ProductNumber": "BK-M68S-46",
+      "ProductName": "Mountain-200 Silver, 46",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Mountain Bikes",
+      "SalesOrders": 1054,
+      "UnitsSold": 2216,
+      "ProductRevenue": 3434256.941928,
+      "RevenuePerUnit": 1549.75
+    },
+    {
+      "ProductID": 784,
+      "ProductNumber": "BK-M68B-46",
+      "ProductName": "Mountain-200 Black, 46",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Mountain Bikes",
+      "SalesOrders": 1059,
+      "UnitsSold": 2111,
+      "ProductRevenue": 3309673.216908,
+      "RevenuePerUnit": 1567.82
+    },
+    {
+      "ProductID": 793,
+      "ProductNumber": "BK-R89B-44",
+      "ProductName": "Road-250 Black, 44",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Road Bikes",
+      "SalesOrders": 705,
+      "UnitsSold": 1642,
+      "ProductRevenue": 2516857.314918,
+      "RevenuePerUnit": 1532.8
+    },
+    {
+      "ProductID": 794,
+      "ProductNumber": "BK-R89B-48",
+      "ProductName": "Road-250 Black, 48",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Road Bikes",
+      "SalesOrders": 712,
+      "UnitsSold": 1498,
+      "ProductRevenue": 2347655.953454,
+      "RevenuePerUnit": 1567.19
+    },
+    {
+      "ProductID": 795,
+      "ProductNumber": "BK-R89B-52",
+      "ProductName": "Road-250 Black, 52",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Road Bikes",
+      "SalesOrders": 667,
+      "UnitsSold": 1245,
+      "ProductRevenue": 2012447.775,
+      "RevenuePerUnit": 1616.42
+    },
+    {
+      "ProductID": 753,
+      "ProductNumber": "BK-R93R-56",
+      "ProductName": "Road-150 Red, 56",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Road Bikes",
+      "SalesOrders": 475,
+      "UnitsSold": 664,
+      "ProductRevenue": 1847818.628,
+      "RevenuePerUnit": 2782.86
+    },
+    {
+      "ProductID": 976,
+      "ProductNumber": "BK-R79Y-48",
+      "ProductName": "Road-350-W Yellow, 48",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Road Bikes",
+      "SalesOrders": 566,
+      "UnitsSold": 1622,
+      "ProductRevenue": 1774883.557085,
+      "RevenuePerUnit": 1094.26
+    },
+    {
+      "ProductID": 749,
+      "ProductNumber": "BK-R93R-62",
+      "ProductName": "Road-150 Red, 62",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Road Bikes",
+      "SalesOrders": 470,
+      "UnitsSold": 600,
+      "ProductRevenue": 1769096.688,
+      "RevenuePerUnit": 2948.49
+    },
+    {
+      "ProductID": 969,
+      "ProductNumber": "BK-T79U-60",
+      "ProductName": "Touring-1000 Blue, 60",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Touring Bikes",
+      "SalesOrders": 439,
+      "UnitsSold": 1120,
+      "ProductRevenue": 1721242.514355,
+      "RevenuePerUnit": 1536.82
+    },
+    {
+      "ProductID": 973,
+      "ProductNumber": "BK-R79Y-40",
+      "ProductName": "Road-350-W Yellow, 40",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Road Bikes",
+      "SalesOrders": 573,
+      "UnitsSold": 1477,
+      "ProductRevenue": 1657198.182549,
+      "RevenuePerUnit": 1122
+    },
+    {
+      "ProductID": 792,
+      "ProductNumber": "BK-R89R-58",
+      "ProductName": "Road-250 Red, 58",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Road Bikes",
+      "SalesOrders": 526,
+      "UnitsSold": 946,
+      "ProductRevenue": 1587008.1825,
+      "RevenuePerUnit": 1677.6
+    },
+    {
+      "ProductID": 966,
+      "ProductNumber": "BK-T79U-46",
+      "ProductName": "Touring-1000 Blue, 46",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Touring Bikes",
+      "SalesOrders": 442,
+      "UnitsSold": 1002,
+      "ProductRevenue": 1586953.573023,
+      "RevenuePerUnit": 1583.79
+    },
+    {
+      "ProductID": 751,
+      "ProductNumber": "BK-R93R-48",
+      "ProductName": "Road-150 Red, 48",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Road Bikes",
+      "SalesOrders": 409,
+      "UnitsSold": 493,
+      "ProductRevenue": 1540803.062,
+      "RevenuePerUnit": 3125.36
+    },
+    {
+      "ProductID": 957,
+      "ProductNumber": "BK-T79Y-60",
+      "ProductName": "Touring-1000 Yellow, 60",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Touring Bikes",
+      "SalesOrders": 433,
+      "UnitsSold": 1114,
+      "ProductRevenue": 1518133.101147,
+      "RevenuePerUnit": 1362.78
+    },
+    {
+      "ProductID": 796,
+      "ProductNumber": "BK-R89B-58",
+      "ProductName": "Road-250 Black, 58",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Road Bikes",
+      "SalesOrders": 486,
+      "UnitsSold": 910,
+      "ProductRevenue": 1506377.6325,
+      "RevenuePerUnit": 1655.36
+    },
+    {
+      "ProductID": 789,
+      "ProductNumber": "BK-R89R-44",
+      "ProductName": "Road-250 Red, 44",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Road Bikes",
+      "SalesOrders": 364,
+      "UnitsSold": 895,
+      "ProductRevenue": 1448122.478985,
+      "RevenuePerUnit": 1618.01
+    }
+  ],
+  "top_products_by_units": [
+    {
+      "ProductID": 712,
+      "ProductNumber": "CA-1098",
+      "ProductName": "AWC Logo Cap",
+      "CategoryName": "Clothing",
+      "SubcategoryName": "Caps",
+      "SalesOrders": 3382,
+      "UnitsSold": 8311,
+      "ProductRevenue": 51229.445623,
+      "RevenuePerUnit": 6.16
+    },
+    {
+      "ProductID": 870,
+      "ProductNumber": "WB-H098",
+      "ProductName": "Water Bottle - 30 oz.",
+      "CategoryName": "Accessories",
+      "SubcategoryName": "Bottles and Cages",
+      "SalesOrders": 4688,
+      "UnitsSold": 6815,
+      "ProductRevenue": 28654.163327,
+      "RevenuePerUnit": 4.2
+    },
+    {
+      "ProductID": 711,
+      "ProductNumber": "HL-U509-B",
+      "ProductName": "Sport-100 Helmet, Blue",
+      "CategoryName": "Accessories",
+      "SubcategoryName": "Helmets",
+      "SalesOrders": 3090,
+      "UnitsSold": 6743,
+      "ProductRevenue": 165406.617049,
+      "RevenuePerUnit": 24.53
+    },
+    {
+      "ProductID": 715,
+      "ProductNumber": "LJ-0192-L",
+      "ProductName": "Long-Sleeve Logo Jersey, L",
+      "CategoryName": "Clothing",
+      "SubcategoryName": "Jerseys",
+      "SalesOrders": 1635,
+      "UnitsSold": 6592,
+      "ProductRevenue": 198754.97536,
+      "RevenuePerUnit": 30.15
+    },
+    {
+      "ProductID": 708,
+      "ProductNumber": "HL-U509",
+      "ProductName": "Sport-100 Helmet, Black",
+      "CategoryName": "Accessories",
+      "SubcategoryName": "Helmets",
+      "SalesOrders": 3007,
+      "UnitsSold": 6532,
+      "ProductRevenue": 160869.517836,
+      "RevenuePerUnit": 24.63
+    },
+    {
+      "ProductID": 707,
+      "ProductNumber": "HL-U509-R",
+      "ProductName": "Sport-100 Helmet, Red",
+      "CategoryName": "Accessories",
+      "SubcategoryName": "Helmets",
+      "SalesOrders": 3083,
+      "UnitsSold": 6266,
+      "ProductRevenue": 157772.394392,
+      "RevenuePerUnit": 25.18
+    },
+    {
+      "ProductID": 864,
+      "ProductNumber": "VE-C304-S",
+      "ProductName": "Classic Vest, S",
+      "CategoryName": "Clothing",
+      "SubcategoryName": "Vests",
+      "SalesOrders": 682,
+      "UnitsSold": 4247,
+      "ProductRevenue": 156398.06795,
+      "RevenuePerUnit": 36.83
+    },
+    {
+      "ProductID": 873,
+      "ProductNumber": "PK-7098",
+      "ProductName": "Patch Kit/8 Patches",
+      "CategoryName": "Accessories",
+      "SubcategoryName": "Tires and Tubes",
+      "SalesOrders": 3354,
+      "UnitsSold": 3865,
+      "ProductRevenue": 8232.597632,
+      "RevenuePerUnit": 2.13
+    },
+    {
+      "ProductID": 884,
+      "ProductNumber": "SJ-0194-X",
+      "ProductName": "Short-Sleeve Classic Jersey, XL",
+      "CategoryName": "Clothing",
+      "SubcategoryName": "Jerseys",
+      "SalesOrders": 904,
+      "UnitsSold": 3864,
+      "ProductRevenue": 129145.570124,
+      "RevenuePerUnit": 33.42
+    },
+    {
+      "ProductID": 714,
+      "ProductNumber": "LJ-0192-M",
+      "ProductName": "Long-Sleeve Logo Jersey, M",
+      "CategoryName": "Clothing",
+      "SubcategoryName": "Jerseys",
+      "SalesOrders": 1218,
+      "UnitsSold": 3636,
+      "ProductRevenue": 115249.214976,
+      "RevenuePerUnit": 31.7
+    },
+    {
+      "ProductID": 859,
+      "ProductNumber": "GL-H102-M",
+      "ProductName": "Half-Finger Gloves, M",
+      "CategoryName": "Clothing",
+      "SubcategoryName": "Gloves",
+      "SalesOrders": 1086,
+      "UnitsSold": 3464,
+      "ProductRevenue": 54545.487338,
+      "RevenuePerUnit": 15.75
+    },
+    {
+      "ProductID": 863,
+      "ProductNumber": "GL-F110-L",
+      "ProductName": "Full-Finger Gloves, L",
+      "CategoryName": "Clothing",
+      "SubcategoryName": "Gloves",
+      "SalesOrders": 364,
+      "UnitsSold": 3378,
+      "ProductRevenue": 69943.214246,
+      "RevenuePerUnit": 20.71
+    },
+    {
+      "ProductID": 877,
+      "ProductNumber": "CL-9009",
+      "ProductName": "Bike Wash - Dissolver",
+      "CategoryName": "Accessories",
+      "SubcategoryName": "Cleaners",
+      "SalesOrders": 1327,
+      "UnitsSold": 3319,
+      "ProductRevenue": 18406.97208,
+      "RevenuePerUnit": 5.55
+    },
+    {
+      "ProductID": 867,
+      "ProductNumber": "SH-W890-S",
+      "ProductName": "Women's Mountain Shorts, S",
+      "CategoryName": "Clothing",
+      "SubcategoryName": "Shorts",
+      "SalesOrders": 648,
+      "UnitsSold": 3296,
+      "ProductRevenue": 137164.127325,
+      "RevenuePerUnit": 41.62
+    },
+    {
+      "ProductID": 869,
+      "ProductNumber": "SH-W890-L",
+      "ProductName": "Women's Mountain Shorts, L",
+      "CategoryName": "Clothing",
+      "SubcategoryName": "Shorts",
+      "SalesOrders": 707,
+      "UnitsSold": 3244,
+      "ProductRevenue": 136774.017063,
+      "RevenuePerUnit": 42.16
+    },
+    {
+      "ProductID": 876,
+      "ProductNumber": "RA-H123",
+      "ProductName": "Hitch Rack - 4-Bike",
+      "CategoryName": "Accessories",
+      "SubcategoryName": "Bike Racks",
+      "SalesOrders": 796,
+      "UnitsSold": 3166,
+      "ProductRevenue": 237096.156,
+      "RevenuePerUnit": 74.89
+    },
+    {
+      "ProductID": 921,
+      "ProductNumber": "TT-M928",
+      "ProductName": "Mountain Tire Tube",
+      "CategoryName": "Accessories",
+      "SubcategoryName": "Tires and Tubes",
+      "SalesOrders": 3095,
+      "UnitsSold": 3095,
+      "ProductRevenue": 15444.05,
+      "RevenuePerUnit": 4.99
+    },
+    {
+      "ProductID": 716,
+      "ProductNumber": "LJ-0192-X",
+      "ProductName": "Long-Sleeve Logo Jersey, XL",
+      "CategoryName": "Clothing",
+      "SubcategoryName": "Jerseys",
+      "SalesOrders": 1076,
+      "UnitsSold": 2980,
+      "ProductRevenue": 95611.19708,
+      "RevenuePerUnit": 32.08
+    },
+    {
+      "ProductID": 782,
+      "ProductNumber": "BK-M68B-38",
+      "ProductName": "Mountain-200 Black, 38",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Mountain Bikes",
+      "SalesOrders": 1252,
+      "UnitsSold": 2977,
+      "ProductRevenue": 4400592.8004,
+      "RevenuePerUnit": 1478.2
+    },
+    {
+      "ProductID": 883,
+      "ProductNumber": "SJ-0194-L",
+      "ProductName": "Short-Sleeve Classic Jersey, L",
+      "CategoryName": "Clothing",
+      "SubcategoryName": "Jerseys",
+      "SalesOrders": 805,
+      "UnitsSold": 2848,
+      "ProductRevenue": 98472.717334,
+      "RevenuePerUnit": 34.58
+    }
+  ],
+  "revenue_concentration": {
+    "ProductsSold": 266,
+    "TotalProductRevenue": 109846381.399888,
+    "Top10ProductRevenue": 31010954.278144,
+    "Top10RevenueSharePct": 28.23,
+    "Top20ProductRevenue": 47120773.250288,
+    "Top20RevenueSharePct": 42.9,
+    "Top50ProductRevenue": 80245503.381503,
+    "Top50RevenueSharePct": 73.05
+  },
+  "product_catalog_coverage": {
+    "CatalogProducts": 504,
+    "ProductsSold": 266,
+    "ProductsNotSold": 238,
+    "CatalogProductsSoldPct": 52.78
+  },
+  "monthly_category_performance": [
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 6,
+      "CategoryName": "Bikes",
+      "SalesOrders": 141,
+      "ProductsSold": 21,
+      "UnitsSold": 141,
+      "ProductRevenue": 458910.8248
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 7,
+      "CategoryName": "Accessories",
+      "SalesOrders": 27,
+      "ProductsSold": 3,
+      "UnitsSold": 178,
+      "ProductRevenue": 3593.197
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 7,
+      "CategoryName": "Bikes",
+      "SalesOrders": 228,
+      "ProductsSold": 28,
+      "UnitsSold": 1283,
+      "ProductRevenue": 1919445.211504
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 7,
+      "CategoryName": "Clothing",
+      "SalesOrders": 50,
+      "ProductsSold": 6,
+      "UnitsSold": 449,
+      "ProductRevenue": 7038.577834
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 7,
+      "CategoryName": "Components",
+      "SalesOrders": 42,
+      "ProductsSold": 14,
+      "UnitsSold": 299,
+      "ProductRevenue": 114523.017
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 8,
+      "CategoryName": "Accessories",
+      "SalesOrders": 40,
+      "ProductsSold": 3,
+      "UnitsSold": 257,
+      "ProductRevenue": 5187.9305
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 8,
+      "CategoryName": "Bikes",
+      "SalesOrders": 245,
+      "ProductsSold": 30,
+      "UnitsSold": 1681,
+      "ProductRevenue": 2317589.595696
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 8,
+      "CategoryName": "Clothing",
+      "SalesOrders": 66,
+      "ProductsSold": 6,
+      "UnitsSold": 566,
+      "ProductRevenue": 8722.07695
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 8,
+      "CategoryName": "Components",
+      "SalesOrders": 51,
+      "ProductsSold": 20,
+      "UnitsSold": 400,
+      "ProductRevenue": 164317.1303
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 9,
+      "CategoryName": "Bikes",
+      "SalesOrders": 157,
+      "ProductsSold": 22,
+      "UnitsSold": 157,
+      "ProductRevenue": 502073.8458
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 10,
+      "CategoryName": "Accessories",
+      "SalesOrders": 53,
+      "ProductsSold": 3,
+      "UnitsSold": 484,
+      "ProductRevenue": 9758.571108
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 10,
+      "CategoryName": "Bikes",
+      "SalesOrders": 315,
+      "ProductsSold": 30,
+      "UnitsSold": 3187,
+      "ProductRevenue": 4258153.84706
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 10,
+      "CategoryName": "Clothing",
+      "SalesOrders": 102,
+      "ProductsSold": 6,
+      "UnitsSold": 950,
+      "ProductRevenue": 15740.526862
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 10,
+      "CategoryName": "Components",
+      "SalesOrders": 95,
+      "ProductsSold": 21,
+      "UnitsSold": 761,
+      "ProductRevenue": 305108.8711
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 11,
+      "CategoryName": "Bikes",
+      "SalesOrders": 230,
+      "ProductsSold": 23,
+      "UnitsSold": 230,
+      "ProductRevenue": 737839.8214
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 12,
+      "CategoryName": "Accessories",
+      "SalesOrders": 6,
+      "ProductsSold": 3,
+      "UnitsSold": 29,
+      "ProductRevenue": 585.4085
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 12,
+      "CategoryName": "Bikes",
+      "SalesOrders": 228,
+      "ProductsSold": 30,
+      "UnitsSold": 824,
+      "ProductRevenue": 1283924.64084
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 12,
+      "CategoryName": "Clothing",
+      "SalesOrders": 20,
+      "ProductsSold": 5,
+      "UnitsSold": 114,
+      "ProductRevenue": 1655.1401
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 12,
+      "CategoryName": "Components",
+      "SalesOrders": 11,
+      "ProductsSold": 13,
+      "UnitsSold": 73,
+      "ProductRevenue": 23698.0617
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 1,
+      "CategoryName": "Accessories",
+      "SalesOrders": 39,
+      "ProductsSold": 3,
+      "UnitsSold": 216,
+      "ProductRevenue": 4360.284
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 1,
+      "CategoryName": "Bikes",
+      "SalesOrders": 330,
+      "ProductsSold": 30,
+      "UnitsSold": 2807,
+      "ProductRevenue": 3804873.1016
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 1,
+      "CategoryName": "Clothing",
+      "SalesOrders": 75,
+      "ProductsSold": 5,
+      "UnitsSold": 620,
+      "ProductRevenue": 10048.189658
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 1,
+      "CategoryName": "Components",
+      "SalesOrders": 54,
+      "ProductsSold": 13,
+      "UnitsSold": 324,
+      "ProductRevenue": 151345.7037
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 2,
+      "CategoryName": "Accessories",
+      "SalesOrders": 13,
+      "ProductsSold": 3,
+      "UnitsSold": 88,
+      "ProductRevenue": 1776.412
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 2,
+      "CategoryName": "Bikes",
+      "SalesOrders": 217,
+      "ProductsSold": 30,
+      "UnitsSold": 947,
+      "ProductRevenue": 1406374.23208
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 2,
+      "CategoryName": "Clothing",
+      "SalesOrders": 26,
+      "ProductsSold": 6,
+      "UnitsSold": 234,
+      "ProductRevenue": 3652.6179
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 2,
+      "CategoryName": "Components",
+      "SalesOrders": 25,
+      "ProductsSold": 19,
+      "UnitsSold": 173,
+      "ProductRevenue": 63623.648
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 3,
+      "CategoryName": "Accessories",
+      "SalesOrders": 29,
+      "ProductsSold": 3,
+      "UnitsSold": 277,
+      "ProductRevenue": 5577.839264
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 3,
+      "CategoryName": "Bikes",
+      "SalesOrders": 298,
+      "ProductsSold": 30,
+      "UnitsSold": 1922,
+      "ProductRevenue": 2789357.610252
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 3,
+      "CategoryName": "Clothing",
+      "SalesOrders": 58,
+      "ProductsSold": 6,
+      "UnitsSold": 555,
+      "ProductRevenue": 9487.168112
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 3,
+      "CategoryName": "Components",
+      "SalesOrders": 54,
+      "ProductsSold": 20,
+      "UnitsSold": 430,
+      "ProductRevenue": 171325.6208
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 4,
+      "CategoryName": "Accessories",
+      "SalesOrders": 23,
+      "ProductsSold": 3,
+      "UnitsSold": 212,
+      "ProductRevenue": 4279.538
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 4,
+      "CategoryName": "Bikes",
+      "SalesOrders": 262,
+      "ProductsSold": 30,
+      "UnitsSold": 1433,
+      "ProductRevenue": 1481915.874632
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 4,
+      "CategoryName": "Clothing",
+      "SalesOrders": 44,
+      "ProductsSold": 6,
+      "UnitsSold": 429,
+      "ProductRevenue": 7108.0834
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 4,
+      "CategoryName": "Components",
+      "SalesOrders": 43,
+      "ProductsSold": 19,
+      "UnitsSold": 331,
+      "ProductRevenue": 141297.3023
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 5,
+      "CategoryName": "Accessories",
+      "SalesOrders": 37,
+      "ProductsSold": 5,
+      "UnitsSold": 721,
+      "ProductRevenue": 10477.60494
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 5,
+      "CategoryName": "Bikes",
+      "SalesOrders": 278,
+      "ProductsSold": 48,
+      "UnitsSold": 2584,
+      "ProductRevenue": 2482840.92295
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 5,
+      "CategoryName": "Clothing",
+      "SalesOrders": 53,
+      "ProductsSold": 19,
+      "UnitsSold": 2455,
+      "ProductRevenue": 73171.758796
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 5,
+      "CategoryName": "Components",
+      "SalesOrders": 64,
+      "ProductsSold": 48,
+      "UnitsSold": 1963,
+      "ProductRevenue": 508112.526852
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 6,
+      "CategoryName": "Accessories",
+      "SalesOrders": 60,
+      "ProductsSold": 5,
+      "UnitsSold": 1036,
+      "ProductRevenue": 18552.392664
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 6,
+      "CategoryName": "Bikes",
+      "SalesOrders": 362,
+      "ProductsSold": 35,
+      "UnitsSold": 3584,
+      "ProductRevenue": 3178084.917277
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 6,
+      "CategoryName": "Clothing",
+      "SalesOrders": 86,
+      "ProductsSold": 19,
+      "UnitsSold": 3402,
+      "ProductRevenue": 103232.548486
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 6,
+      "CategoryName": "Components",
+      "SalesOrders": 125,
+      "ProductsSold": 48,
+      "UnitsSold": 3273,
+      "ProductRevenue": 799484.498324
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 7,
+      "CategoryName": "Accessories",
+      "SalesOrders": 45,
+      "ProductsSold": 5,
+      "UnitsSold": 868,
+      "ProductRevenue": 15329.326483
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 7,
+      "CategoryName": "Bikes",
+      "SalesOrders": 353,
+      "ProductsSold": 35,
+      "UnitsSold": 2863,
+      "ProductRevenue": 2689039.316117
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 7,
+      "CategoryName": "Clothing",
+      "SalesOrders": 69,
+      "ProductsSold": 19,
+      "UnitsSold": 2819,
+      "ProductRevenue": 86128.837218
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 7,
+      "CategoryName": "Components",
+      "SalesOrders": 102,
+      "ProductsSold": 48,
+      "UnitsSold": 2592,
+      "ProductRevenue": 627456.389753
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 8,
+      "CategoryName": "Accessories",
+      "SalesOrders": 29,
+      "ProductsSold": 5,
+      "UnitsSold": 499,
+      "ProductRevenue": 9160.77226
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 8,
+      "CategoryName": "Bikes",
+      "SalesOrders": 268,
+      "ProductsSold": 35,
+      "UnitsSold": 2097,
+      "ProductRevenue": 1839276.48241
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 8,
+      "CategoryName": "Clothing",
+      "SalesOrders": 51,
+      "ProductsSold": 19,
+      "UnitsSold": 1759,
+      "ProductRevenue": 54138.162395
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 8,
+      "CategoryName": "Components",
+      "SalesOrders": 53,
+      "ProductsSold": 41,
+      "UnitsSold": 1212,
+      "ProductRevenue": 273061.80066
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 9,
+      "CategoryName": "Accessories",
+      "SalesOrders": 39,
+      "ProductsSold": 5,
+      "UnitsSold": 700,
+      "ProductRevenue": 12582.241228
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 9,
+      "CategoryName": "Bikes",
+      "SalesOrders": 327,
+      "ProductsSold": 35,
+      "UnitsSold": 3223,
+      "ProductRevenue": 2895168.422908
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 9,
+      "CategoryName": "Clothing",
+      "SalesOrders": 90,
+      "ProductsSold": 19,
+      "UnitsSold": 2389,
+      "ProductRevenue": 72378.728349
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 9,
+      "CategoryName": "Components",
+      "SalesOrders": 92,
+      "ProductsSold": 41,
+      "UnitsSold": 1982,
+      "ProductRevenue": 474022.548
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 10,
+      "CategoryName": "Accessories",
+      "SalesOrders": 36,
+      "ProductsSold": 5,
+      "UnitsSold": 561,
+      "ProductRevenue": 10053.532375
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 10,
+      "CategoryName": "Bikes",
+      "SalesOrders": 294,
+      "ProductsSold": 35,
+      "UnitsSold": 2314,
+      "ProductRevenue": 2092787.283116
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 10,
+      "CategoryName": "Clothing",
+      "SalesOrders": 72,
+      "ProductsSold": 19,
+      "UnitsSold": 2151,
+      "ProductRevenue": 64585.918426
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 10,
+      "CategoryName": "Components",
+      "SalesOrders": 79,
+      "ProductsSold": 41,
+      "UnitsSold": 1523,
+      "ProductRevenue": 376664.3716
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 11,
+      "CategoryName": "Accessories",
+      "SalesOrders": 23,
+      "ProductsSold": 5,
+      "UnitsSold": 268,
+      "ProductRevenue": 4726.8275
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 11,
+      "CategoryName": "Bikes",
+      "SalesOrders": 376,
+      "ProductsSold": 35,
+      "UnitsSold": 1830,
+      "ProductRevenue": 1726871.093577
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 11,
+      "CategoryName": "Clothing",
+      "SalesOrders": 43,
+      "ProductsSold": 17,
+      "UnitsSold": 984,
+      "ProductRevenue": 29971.932933
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 11,
+      "CategoryName": "Components",
+      "SalesOrders": 36,
+      "ProductsSold": 26,
+      "UnitsSold": 524,
+      "ProductRevenue": 111132.122196
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 12,
+      "CategoryName": "Accessories",
+      "SalesOrders": 32,
+      "ProductsSold": 5,
+      "UnitsSold": 304,
+      "ProductRevenue": 5563.05
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 12,
+      "CategoryName": "Bikes",
+      "SalesOrders": 356,
+      "ProductsSold": 35,
+      "UnitsSold": 2890,
+      "ProductRevenue": 2598926.587776
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 12,
+      "CategoryName": "Clothing",
+      "SalesOrders": 77,
+      "ProductsSold": 17,
+      "UnitsSold": 1431,
+      "ProductRevenue": 41683.760367
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 12,
+      "CategoryName": "Components",
+      "SalesOrders": 72,
+      "ProductsSold": 26,
+      "UnitsSold": 780,
+      "ProductRevenue": 183231.4208
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 1,
+      "CategoryName": "Accessories",
+      "SalesOrders": 25,
+      "ProductsSold": 5,
+      "UnitsSold": 300,
+      "ProductRevenue": 5333.279436
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 1,
+      "CategoryName": "Bikes",
+      "SalesOrders": 377,
+      "ProductsSold": 35,
+      "UnitsSold": 1988,
+      "ProductRevenue": 1883815.417216
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 1,
+      "CategoryName": "Clothing",
+      "SalesOrders": 64,
+      "ProductsSold": 17,
+      "UnitsSold": 1130,
+      "ProductRevenue": 34013.917252
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 1,
+      "CategoryName": "Components",
+      "SalesOrders": 64,
+      "ProductsSold": 26,
+      "UnitsSold": 736,
+      "ProductRevenue": 164709.8486
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 2,
+      "CategoryName": "Accessories",
+      "SalesOrders": 31,
+      "ProductsSold": 5,
+      "UnitsSold": 542,
+      "ProductRevenue": 9635.418016
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 2,
+      "CategoryName": "Bikes",
+      "SalesOrders": 308,
+      "ProductsSold": 35,
+      "UnitsSold": 2157,
+      "ProductRevenue": 1961526.988255
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 2,
+      "CategoryName": "Clothing",
+      "SalesOrders": 58,
+      "ProductsSold": 19,
+      "UnitsSold": 1750,
+      "ProductRevenue": 52798.703101
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 2,
+      "CategoryName": "Components",
+      "SalesOrders": 52,
+      "ProductsSold": 40,
+      "UnitsSold": 1202,
+      "ProductRevenue": 292961.042108
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 3,
+      "CategoryName": "Accessories",
+      "SalesOrders": 44,
+      "ProductsSold": 5,
+      "UnitsSold": 695,
+      "ProductRevenue": 12388.159364
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 3,
+      "CategoryName": "Bikes",
+      "SalesOrders": 414,
+      "ProductsSold": 35,
+      "UnitsSold": 3192,
+      "ProductRevenue": 2878097.804651
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 3,
+      "CategoryName": "Clothing",
+      "SalesOrders": 89,
+      "ProductsSold": 19,
+      "UnitsSold": 2551,
+      "ProductRevenue": 75561.272988
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 3,
+      "CategoryName": "Components",
+      "SalesOrders": 92,
+      "ProductsSold": 40,
+      "UnitsSold": 1812,
+      "ProductRevenue": 446021.730532
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 4,
+      "CategoryName": "Accessories",
+      "SalesOrders": 33,
+      "ProductsSold": 5,
+      "UnitsSold": 589,
+      "ProductRevenue": 10630.745485
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 4,
+      "CategoryName": "Bikes",
+      "SalesOrders": 406,
+      "ProductsSold": 35,
+      "UnitsSold": 2243,
+      "ProductRevenue": 2086341.535542
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 4,
+      "CategoryName": "Clothing",
+      "SalesOrders": 72,
+      "ProductsSold": 19,
+      "UnitsSold": 2059,
+      "ProductRevenue": 63050.786705
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 4,
+      "CategoryName": "Components",
+      "SalesOrders": 72,
+      "ProductsSold": 40,
+      "UnitsSold": 1558,
+      "ProductRevenue": 372242.844667
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 5,
+      "CategoryName": "Accessories",
+      "SalesOrders": 58,
+      "ProductsSold": 21,
+      "UnitsSold": 1657,
+      "ProductRevenue": 32083.044337
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 5,
+      "CategoryName": "Bikes",
+      "SalesOrders": 415,
+      "ProductsSold": 75,
+      "UnitsSold": 2810,
+      "ProductRevenue": 2501836.699147
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 5,
+      "CategoryName": "Clothing",
+      "SalesOrders": 71,
+      "ProductsSold": 19,
+      "UnitsSold": 3207,
+      "ProductRevenue": 82359.138103
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 5,
+      "CategoryName": "Components",
+      "SalesOrders": 80,
+      "ProductsSold": 81,
+      "UnitsSold": 2586,
+      "ProductRevenue": 629344.872892
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 6,
+      "CategoryName": "Accessories",
+      "SalesOrders": 480,
+      "ProductsSold": 22,
+      "UnitsSold": 3029,
+      "ProductRevenue": 69677.274677
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 6,
+      "CategoryName": "Bikes",
+      "SalesOrders": 646,
+      "ProductsSold": 65,
+      "UnitsSold": 4351,
+      "ProductRevenue": 3946088.112786
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 6,
+      "CategoryName": "Clothing",
+      "SalesOrders": 272,
+      "ProductsSold": 23,
+      "UnitsSold": 5125,
+      "ProductRevenue": 136066.877297
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 6,
+      "CategoryName": "Components",
+      "SalesOrders": 166,
+      "ProductsSold": 84,
+      "UnitsSold": 4106,
+      "ProductRevenue": 929236.866836
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 7,
+      "CategoryName": "Accessories",
+      "SalesOrders": 1379,
+      "ProductsSold": 22,
+      "UnitsSold": 4807,
+      "ProductRevenue": 105995.227824
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 7,
+      "CategoryName": "Bikes",
+      "SalesOrders": 638,
+      "ProductsSold": 60,
+      "UnitsSold": 4256,
+      "ProductRevenue": 3680266.388713
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 7,
+      "CategoryName": "Clothing",
+      "SalesOrders": 629,
+      "ProductsSold": 26,
+      "UnitsSold": 5156,
+      "ProductRevenue": 144480.566239
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 7,
+      "CategoryName": "Components",
+      "SalesOrders": 158,
+      "ProductsSold": 79,
+      "UnitsSold": 4370,
+      "ProductRevenue": 965611.555018
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 8,
+      "CategoryName": "Accessories",
+      "SalesOrders": 1439,
+      "ProductsSold": 22,
+      "UnitsSold": 4005,
+      "ProductRevenue": 84332.947256
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 8,
+      "CategoryName": "Bikes",
+      "SalesOrders": 692,
+      "ProductsSold": 61,
+      "UnitsSold": 2775,
+      "ProductRevenue": 2843413.249354
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 8,
+      "CategoryName": "Clothing",
+      "SalesOrders": 624,
+      "ProductsSold": 20,
+      "UnitsSold": 3291,
+      "ProductRevenue": 95035.531177
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 8,
+      "CategoryName": "Components",
+      "SalesOrders": 77,
+      "ProductsSold": 64,
+      "UnitsSold": 1477,
+      "ProductRevenue": 311182.339768
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 9,
+      "CategoryName": "Accessories",
+      "SalesOrders": 1425,
+      "ProductsSold": 23,
+      "UnitsSold": 4292,
+      "ProductRevenue": 92082.911092
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 9,
+      "CategoryName": "Bikes",
+      "SalesOrders": 753,
+      "ProductsSold": 63,
+      "UnitsSold": 3830,
+      "ProductRevenue": 3778234.427399
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 9,
+      "CategoryName": "Clothing",
+      "SalesOrders": 656,
+      "ProductsSold": 22,
+      "UnitsSold": 4057,
+      "ProductRevenue": 116101.677384
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 9,
+      "CategoryName": "Components",
+      "SalesOrders": 134,
+      "ProductsSold": 65,
+      "UnitsSold": 2397,
+      "ProductRevenue": 546489.689428
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 10,
+      "CategoryName": "Accessories",
+      "SalesOrders": 1540,
+      "ProductsSold": 22,
+      "UnitsSold": 4518,
+      "ProductRevenue": 96479.770206
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 10,
+      "CategoryName": "Bikes",
+      "SalesOrders": 889,
+      "ProductsSold": 60,
+      "UnitsSold": 4041,
+      "ProductRevenue": 4053938.759642
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 10,
+      "CategoryName": "Clothing",
+      "SalesOrders": 679,
+      "ProductsSold": 23,
+      "UnitsSold": 3855,
+      "ProductRevenue": 112044.260838
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 10,
+      "CategoryName": "Components",
+      "SalesOrders": 137,
+      "ProductsSold": 64,
+      "UnitsSold": 2570,
+      "ProductRevenue": 533350.499116
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 11,
+      "CategoryName": "Accessories",
+      "SalesOrders": 1643,
+      "ProductsSold": 22,
+      "UnitsSold": 3908,
+      "ProductRevenue": 79248.962
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 11,
+      "CategoryName": "Bikes",
+      "SalesOrders": 1087,
+      "ProductsSold": 63,
+      "UnitsSold": 2680,
+      "ProductRevenue": 3010755.294584
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 11,
+      "CategoryName": "Clothing",
+      "SalesOrders": 715,
+      "ProductsSold": 20,
+      "UnitsSold": 2370,
+      "ProductRevenue": 73999.099003
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 11,
+      "CategoryName": "Components",
+      "SalesOrders": 50,
+      "ProductsSold": 40,
+      "UnitsSold": 709,
+      "ProductRevenue": 148126.89
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 12,
+      "CategoryName": "Accessories",
+      "SalesOrders": 1573,
+      "ProductsSold": 22,
+      "UnitsSold": 3811,
+      "ProductRevenue": 77136.911268
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 12,
+      "CategoryName": "Bikes",
+      "SalesOrders": 940,
+      "ProductsSold": 66,
+      "UnitsSold": 3425,
+      "ProductRevenue": 3642514.683923
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 12,
+      "CategoryName": "Clothing",
+      "SalesOrders": 763,
+      "ProductsSold": 20,
+      "UnitsSold": 2629,
+      "ProductRevenue": 82177.86841
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 12,
+      "CategoryName": "Components",
+      "SalesOrders": 99,
+      "ProductsSold": 40,
+      "UnitsSold": 1184,
+      "ProductRevenue": 273657.162
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 1,
+      "CategoryName": "Accessories",
+      "SalesOrders": 1669,
+      "ProductsSold": 22,
+      "UnitsSold": 3866,
+      "ProductRevenue": 78746.99058
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 1,
+      "CategoryName": "Bikes",
+      "SalesOrders": 1038,
+      "ProductsSold": 60,
+      "UnitsSold": 3666,
+      "ProductRevenue": 3892842.450999
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 1,
+      "CategoryName": "Clothing",
+      "SalesOrders": 786,
+      "ProductsSold": 23,
+      "UnitsSold": 2712,
+      "ProductRevenue": 84661.517374
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 1,
+      "CategoryName": "Components",
+      "SalesOrders": 99,
+      "ProductsSold": 40,
+      "UnitsSold": 1219,
+      "ProductRevenue": 233566.992
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 2,
+      "CategoryName": "Accessories",
+      "SalesOrders": 1430,
+      "ProductsSold": 22,
+      "UnitsSold": 2782,
+      "ProductRevenue": 54655.908
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 2,
+      "CategoryName": "Bikes",
+      "SalesOrders": 799,
+      "ProductsSold": 61,
+      "UnitsSold": 799,
+      "ProductRevenue": 1254321.6728
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 2,
+      "CategoryName": "Clothing",
+      "SalesOrders": 586,
+      "ProductsSold": 22,
+      "UnitsSold": 699,
+      "ProductRevenue": 26356.524
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 2,
+      "CategoryName": "Components",
+      "SalesOrders": 3,
+      "ProductsSold": 4,
+      "UnitsSold": 7,
+      "ProductRevenue": 2390.9308
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 3,
+      "CategoryName": "Accessories",
+      "SalesOrders": 1822,
+      "ProductsSold": 22,
+      "UnitsSold": 6206,
+      "ProductRevenue": 133808.457847
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 3,
+      "CategoryName": "Bikes",
+      "SalesOrders": 1243,
+      "ProductsSold": 65,
+      "UnitsSold": 6191,
+      "ProductRevenue": 6044367.646611
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 3,
+      "CategoryName": "Clothing",
+      "SalesOrders": 884,
+      "ProductsSold": 21,
+      "UnitsSold": 6383,
+      "ProductRevenue": 183438.309036
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 3,
+      "CategoryName": "Components",
+      "SalesOrders": 211,
+      "ProductsSold": 65,
+      "UnitsSold": 3802,
+      "ProductRevenue": 855916.67848
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 4,
+      "CategoryName": "Accessories",
+      "SalesOrders": 1732,
+      "ProductsSold": 22,
+      "UnitsSold": 3389,
+      "ProductRevenue": 69061.548
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 4,
+      "CategoryName": "Bikes",
+      "SalesOrders": 1086,
+      "ProductsSold": 60,
+      "UnitsSold": 1086,
+      "ProductRevenue": 1696566.24
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 4,
+      "CategoryName": "Clothing",
+      "SalesOrders": 683,
+      "ProductsSold": 25,
+      "UnitsSold": 836,
+      "ProductRevenue": 30832.339
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 4,
+      "CategoryName": "Components",
+      "SalesOrders": 1,
+      "ProductsSold": 1,
+      "UnitsSold": 2,
+      "ProductRevenue": 713.796
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 5,
+      "CategoryName": "Accessories",
+      "SalesOrders": 1821,
+      "ProductsSold": 22,
+      "UnitsSold": 5043,
+      "ProductRevenue": 104786.014716
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 5,
+      "CategoryName": "Bikes",
+      "SalesOrders": 1330,
+      "ProductsSold": 60,
+      "UnitsSold": 4321,
+      "ProductRevenue": 4565082.564414
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 5,
+      "CategoryName": "Clothing",
+      "SalesOrders": 902,
+      "ProductsSold": 20,
+      "UnitsSold": 3967,
+      "ProductRevenue": 119667.835508
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 5,
+      "CategoryName": "Components",
+      "SalesOrders": 140,
+      "ProductsSold": 64,
+      "UnitsSold": 2553,
+      "ProductRevenue": 577138.5547
+    }
+  ],
+  "discount_activity": [
+    {
+      "DiscountStatus": "Discounted",
+      "SalesLines": 3282,
+      "SalesOrders": 916,
+      "UnitsSold": 33819,
+      "RevenueBeforeDiscount": 5950196.9148,
+      "ProductRevenue": 5422689.001288,
+      "DiscountValue": 527507.913512
+    },
+    {
+      "DiscountStatus": "No Discount",
+      "SalesLines": 118035,
+      "SalesOrders": 31451,
+      "UnitsSold": 241095,
+      "RevenueBeforeDiscount": 104423692.3986,
+      "ProductRevenue": 104423692.3986,
+      "DiscountValue": 0
+    }
+  ]
+}

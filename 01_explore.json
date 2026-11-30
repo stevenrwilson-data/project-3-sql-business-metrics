@@ -1,0 +1,3034 @@
+{
+  "sales_order_preview": [
+    {
+      "SalesOrderID": 43659,
+      "RevisionNumber": 8,
+      "OrderDate": "2011-05-31T00:00:00",
+      "DueDate": "2011-06-12T00:00:00",
+      "ShipDate": "2011-06-07T00:00:00",
+      "Status": 5,
+      "OnlineOrderFlag": false,
+      "SalesOrderNumber": "SO43659",
+      "PurchaseOrderNumber": "PO522145787",
+      "AccountNumber": "10-4020-000676",
+      "CustomerID": 29825,
+      "SalesPersonID": 279,
+      "TerritoryID": 5,
+      "BillToAddressID": 985,
+      "ShipToAddressID": 985,
+      "ShipMethodID": 5,
+      "CreditCardID": 16281,
+      "CreditCardApprovalCode": "105041Vi84182",
+      "SubTotal": 20565.6206,
+      "TaxAmt": 1971.5149,
+      "Freight": 616.0984,
+      "TotalDue": 23153.2339,
+      "rowguid": "79B65321-39CA-4115-9CBA-8FE0903E12E6",
+      "ModifiedDate": "2011-06-07T00:00:00"
+    },
+    {
+      "SalesOrderID": 43660,
+      "RevisionNumber": 8,
+      "OrderDate": "2011-05-31T00:00:00",
+      "DueDate": "2011-06-12T00:00:00",
+      "ShipDate": "2011-06-07T00:00:00",
+      "Status": 5,
+      "OnlineOrderFlag": false,
+      "SalesOrderNumber": "SO43660",
+      "PurchaseOrderNumber": "PO18850127500",
+      "AccountNumber": "10-4020-000117",
+      "CustomerID": 29672,
+      "SalesPersonID": 279,
+      "TerritoryID": 5,
+      "BillToAddressID": 921,
+      "ShipToAddressID": 921,
+      "ShipMethodID": 5,
+      "CreditCardID": 5618,
+      "CreditCardApprovalCode": "115213Vi29411",
+      "SubTotal": 1294.2529,
+      "TaxAmt": 124.2483,
+      "Freight": 38.8276,
+      "TotalDue": 1457.3288,
+      "rowguid": "738DC42D-D03B-48A1-9822-F95A67EA7389",
+      "ModifiedDate": "2011-06-07T00:00:00"
+    },
+    {
+      "SalesOrderID": 43661,
+      "RevisionNumber": 8,
+      "OrderDate": "2011-05-31T00:00:00",
+      "DueDate": "2011-06-12T00:00:00",
+      "ShipDate": "2011-06-07T00:00:00",
+      "Status": 5,
+      "OnlineOrderFlag": false,
+      "SalesOrderNumber": "SO43661",
+      "PurchaseOrderNumber": "PO18473189620",
+      "AccountNumber": "10-4020-000442",
+      "CustomerID": 29734,
+      "SalesPersonID": 282,
+      "TerritoryID": 6,
+      "BillToAddressID": 517,
+      "ShipToAddressID": 517,
+      "ShipMethodID": 5,
+      "CreditCardID": 1346,
+      "CreditCardApprovalCode": "85274Vi6854",
+      "CurrencyRateID": 4,
+      "SubTotal": 32726.4786,
+      "TaxAmt": 3153.7696,
+      "Freight": 985.553,
+      "TotalDue": 36865.8012,
+      "rowguid": "D91B9131-18A4-4A11-BC3A-90B6F53E9D74",
+      "ModifiedDate": "2011-06-07T00:00:00"
+    },
+    {
+      "SalesOrderID": 43662,
+      "RevisionNumber": 8,
+      "OrderDate": "2011-05-31T00:00:00",
+      "DueDate": "2011-06-12T00:00:00",
+      "ShipDate": "2011-06-07T00:00:00",
+      "Status": 5,
+      "OnlineOrderFlag": false,
+      "SalesOrderNumber": "SO43662",
+      "PurchaseOrderNumber": "PO18444174044",
+      "AccountNumber": "10-4020-000227",
+      "CustomerID": 29994,
+      "SalesPersonID": 282,
+      "TerritoryID": 6,
+      "BillToAddressID": 482,
+      "ShipToAddressID": 482,
+      "ShipMethodID": 5,
+      "CreditCardID": 10456,
+      "CreditCardApprovalCode": "125295Vi53935",
+      "CurrencyRateID": 4,
+      "SubTotal": 28832.5289,
+      "TaxAmt": 2775.1646,
+      "Freight": 867.2389,
+      "TotalDue": 32474.9324,
+      "rowguid": "4A1ECFC0-CC3A-4740-B028-1C50BB48711C",
+      "ModifiedDate": "2011-06-07T00:00:00"
+    },
+    {
+      "SalesOrderID": 43663,
+      "RevisionNumber": 8,
+      "OrderDate": "2011-05-31T00:00:00",
+      "DueDate": "2011-06-12T00:00:00",
+      "ShipDate": "2011-06-07T00:00:00",
+      "Status": 5,
+      "OnlineOrderFlag": false,
+      "SalesOrderNumber": "SO43663",
+      "PurchaseOrderNumber": "PO18009186470",
+      "AccountNumber": "10-4020-000510",
+      "CustomerID": 29565,
+      "SalesPersonID": 276,
+      "TerritoryID": 4,
+      "BillToAddressID": 1073,
+      "ShipToAddressID": 1073,
+      "ShipMethodID": 5,
+      "CreditCardID": 4322,
+      "CreditCardApprovalCode": "45303Vi22691",
+      "SubTotal": 419.4589,
+      "TaxAmt": 40.2681,
+      "Freight": 12.5838,
+      "TotalDue": 472.3108,
+      "rowguid": "9B1E7A40-6AE0-4AD3-811C-A64951857C4B",
+      "ModifiedDate": "2011-06-07T00:00:00"
+    },
+    {
+      "SalesOrderID": 43664,
+      "RevisionNumber": 8,
+      "OrderDate": "2011-05-31T00:00:00",
+      "DueDate": "2011-06-12T00:00:00",
+      "ShipDate": "2011-06-07T00:00:00",
+      "Status": 5,
+      "OnlineOrderFlag": false,
+      "SalesOrderNumber": "SO43664",
+      "PurchaseOrderNumber": "PO16617121983",
+      "AccountNumber": "10-4020-000397",
+      "CustomerID": 29898,
+      "SalesPersonID": 280,
+      "TerritoryID": 1,
+      "BillToAddressID": 876,
+      "ShipToAddressID": 876,
+      "ShipMethodID": 5,
+      "CreditCardID": 806,
+      "CreditCardApprovalCode": "95555Vi4081",
+      "SubTotal": 24432.6088,
+      "TaxAmt": 2344.9921,
+      "Freight": 732.81,
+      "TotalDue": 27510.4109,
+      "rowguid": "22A8A5DA-8C22-42AD-9241-839489B6EF0D",
+      "ModifiedDate": "2011-06-07T00:00:00"
+    },
+    {
+      "SalesOrderID": 43665,
+      "RevisionNumber": 8,
+      "OrderDate": "2011-05-31T00:00:00",
+      "DueDate": "2011-06-12T00:00:00",
+      "ShipDate": "2011-06-07T00:00:00",
+      "Status": 5,
+      "OnlineOrderFlag": false,
+      "SalesOrderNumber": "SO43665",
+      "PurchaseOrderNumber": "PO16588191572",
+      "AccountNumber": "10-4020-000146",
+      "CustomerID": 29580,
+      "SalesPersonID": 283,
+      "TerritoryID": 1,
+      "BillToAddressID": 849,
+      "ShipToAddressID": 849,
+      "ShipMethodID": 5,
+      "CreditCardID": 15232,
+      "CreditCardApprovalCode": "35568Vi78804",
+      "SubTotal": 14352.7713,
+      "TaxAmt": 1375.9427,
+      "Freight": 429.9821,
+      "TotalDue": 16158.6961,
+      "rowguid": "5602C304-853C-43D7-9E79-76E320D476CF",
+      "ModifiedDate": "2011-06-07T00:00:00"
+    },
+    {
+      "SalesOrderID": 43666,
+      "RevisionNumber": 8,
+      "OrderDate": "2011-05-31T00:00:00",
+      "DueDate": "2011-06-12T00:00:00",
+      "ShipDate": "2011-06-07T00:00:00",
+      "Status": 5,
+      "OnlineOrderFlag": false,
+      "SalesOrderNumber": "SO43666",
+      "PurchaseOrderNumber": "PO16008173883",
+      "AccountNumber": "10-4020-000511",
+      "CustomerID": 30052,
+      "SalesPersonID": 276,
+      "TerritoryID": 4,
+      "BillToAddressID": 1074,
+      "ShipToAddressID": 1074,
+      "ShipMethodID": 5,
+      "CreditCardID": 13349,
+      "CreditCardApprovalCode": "105623Vi69217",
+      "SubTotal": 5056.4896,
+      "TaxAmt": 486.3747,
+      "Freight": 151.9921,
+      "TotalDue": 5694.8564,
+      "rowguid": "E2A90057-1366-4487-8A7E-8085845FF770",
+      "ModifiedDate": "2011-06-07T00:00:00"
+    },
+    {
+      "SalesOrderID": 43667,
+      "RevisionNumber": 8,
+      "OrderDate": "2011-05-31T00:00:00",
+      "DueDate": "2011-06-12T00:00:00",
+      "ShipDate": "2011-06-07T00:00:00",
+      "Status": 5,
+      "OnlineOrderFlag": false,
+      "SalesOrderNumber": "SO43667",
+      "PurchaseOrderNumber": "PO15428132599",
+      "AccountNumber": "10-4020-000646",
+      "CustomerID": 29974,
+      "SalesPersonID": 277,
+      "TerritoryID": 3,
+      "BillToAddressID": 629,
+      "ShipToAddressID": 629,
+      "ShipMethodID": 5,
+      "CreditCardID": 10370,
+      "CreditCardApprovalCode": "55680Vi53503",
+      "SubTotal": 6107.082,
+      "TaxAmt": 586.1203,
+      "Freight": 183.1626,
+      "TotalDue": 6876.3649,
+      "rowguid": "86D5237D-432D-4B21-8ABC-671942F5789D",
+      "ModifiedDate": "2011-06-07T00:00:00"
+    },
+    {
+      "SalesOrderID": 43668,
+      "RevisionNumber": 8,
+      "OrderDate": "2011-05-31T00:00:00",
+      "DueDate": "2011-06-12T00:00:00",
+      "ShipDate": "2011-06-07T00:00:00",
+      "Status": 5,
+      "OnlineOrderFlag": false,
+      "SalesOrderNumber": "SO43668",
+      "PurchaseOrderNumber": "PO14732180295",
+      "AccountNumber": "10-4020-000514",
+      "CustomerID": 29614,
+      "SalesPersonID": 282,
+      "TerritoryID": 6,
+      "BillToAddressID": 529,
+      "ShipToAddressID": 529,
+      "ShipMethodID": 5,
+      "CreditCardID": 1566,
+      "CreditCardApprovalCode": "85817Vi8045",
+      "CurrencyRateID": 4,
+      "SubTotal": 35944.1562,
+      "TaxAmt": 3461.7654,
+      "Freight": 1081.8017,
+      "TotalDue": 40487.7233,
+      "rowguid": "281CC355-D538-494E-9B44-461B36A826C6",
+      "ModifiedDate": "2011-06-07T00:00:00"
+    }
+  ],
+  "database_tables": [
+    {
+      "TABLE_SCHEMA": "dbo",
+      "TABLE_NAME": "AWBuildVersion"
+    },
+    {
+      "TABLE_SCHEMA": "dbo",
+      "TABLE_NAME": "DatabaseLog"
+    },
+    {
+      "TABLE_SCHEMA": "dbo",
+      "TABLE_NAME": "ErrorLog"
+    },
+    {
+      "TABLE_SCHEMA": "HumanResources",
+      "TABLE_NAME": "Department"
+    },
+    {
+      "TABLE_SCHEMA": "HumanResources",
+      "TABLE_NAME": "Employee"
+    },
+    {
+      "TABLE_SCHEMA": "HumanResources",
+      "TABLE_NAME": "EmployeeDepartmentHistory"
+    },
+    {
+      "TABLE_SCHEMA": "HumanResources",
+      "TABLE_NAME": "EmployeePayHistory"
+    },
+    {
+      "TABLE_SCHEMA": "HumanResources",
+      "TABLE_NAME": "JobCandidate"
+    },
+    {
+      "TABLE_SCHEMA": "HumanResources",
+      "TABLE_NAME": "Shift"
+    },
+    {
+      "TABLE_SCHEMA": "Person",
+      "TABLE_NAME": "Address"
+    },
+    {
+      "TABLE_SCHEMA": "Person",
+      "TABLE_NAME": "AddressType"
+    },
+    {
+      "TABLE_SCHEMA": "Person",
+      "TABLE_NAME": "BusinessEntity"
+    },
+    {
+      "TABLE_SCHEMA": "Person",
+      "TABLE_NAME": "BusinessEntityAddress"
+    },
+    {
+      "TABLE_SCHEMA": "Person",
+      "TABLE_NAME": "BusinessEntityContact"
+    },
+    {
+      "TABLE_SCHEMA": "Person",
+      "TABLE_NAME": "ContactType"
+    },
+    {
+      "TABLE_SCHEMA": "Person",
+      "TABLE_NAME": "CountryRegion"
+    },
+    {
+      "TABLE_SCHEMA": "Person",
+      "TABLE_NAME": "EmailAddress"
+    },
+    {
+      "TABLE_SCHEMA": "Person",
+      "TABLE_NAME": "Password"
+    },
+    {
+      "TABLE_SCHEMA": "Person",
+      "TABLE_NAME": "Person"
+    },
+    {
+      "TABLE_SCHEMA": "Person",
+      "TABLE_NAME": "PersonPhone"
+    },
+    {
+      "TABLE_SCHEMA": "Person",
+      "TABLE_NAME": "PhoneNumberType"
+    },
+    {
+      "TABLE_SCHEMA": "Person",
+      "TABLE_NAME": "StateProvince"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "BillOfMaterials"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Culture"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Document"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Illustration"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Location"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "ProductCategory"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "ProductCostHistory"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "ProductDescription"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "ProductDocument"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "ProductInventory"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "ProductListPriceHistory"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "ProductModel"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "ProductModelIllustration"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "ProductModelProductDescriptionCulture"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "ProductPhoto"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "ProductProductPhoto"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "ProductReview"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "ProductSubcategory"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "ScrapReason"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "TransactionHistory"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "TransactionHistoryArchive"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "UnitMeasure"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "WorkOrder"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "WorkOrderRouting"
+    },
+    {
+      "TABLE_SCHEMA": "Purchasing",
+      "TABLE_NAME": "ProductVendor"
+    },
+    {
+      "TABLE_SCHEMA": "Purchasing",
+      "TABLE_NAME": "PurchaseOrderDetail"
+    },
+    {
+      "TABLE_SCHEMA": "Purchasing",
+      "TABLE_NAME": "PurchaseOrderHeader"
+    },
+    {
+      "TABLE_SCHEMA": "Purchasing",
+      "TABLE_NAME": "ShipMethod"
+    },
+    {
+      "TABLE_SCHEMA": "Purchasing",
+      "TABLE_NAME": "Vendor"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "CountryRegionCurrency"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "CreditCard"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Currency"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "CurrencyRate"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Customer"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "PersonCreditCard"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderDetail"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeaderSalesReason"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPerson"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPersonQuotaHistory"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesReason"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTaxRate"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritory"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritoryHistory"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "ShoppingCartItem"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SpecialOffer"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SpecialOfferProduct"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Store"
+    }
+  ],
+  "sales_order_count": {
+    "SalesOrderCount": 31465
+  },
+  "sales_schema_columns": [
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "CountryRegionCurrency",
+      "COLUMN_NAME": "CountryRegionCode",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "CountryRegionCurrency",
+      "COLUMN_NAME": "CurrencyCode",
+      "DATA_TYPE": "nchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "CountryRegionCurrency",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "CreditCard",
+      "COLUMN_NAME": "CreditCardID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "CreditCard",
+      "COLUMN_NAME": "CardType",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "CreditCard",
+      "COLUMN_NAME": "CardNumber",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "CreditCard",
+      "COLUMN_NAME": "ExpMonth",
+      "DATA_TYPE": "tinyint"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "CreditCard",
+      "COLUMN_NAME": "ExpYear",
+      "DATA_TYPE": "smallint"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "CreditCard",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Currency",
+      "COLUMN_NAME": "CurrencyCode",
+      "DATA_TYPE": "nchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Currency",
+      "COLUMN_NAME": "Name",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Currency",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "CurrencyRate",
+      "COLUMN_NAME": "CurrencyRateID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "CurrencyRate",
+      "COLUMN_NAME": "CurrencyRateDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "CurrencyRate",
+      "COLUMN_NAME": "FromCurrencyCode",
+      "DATA_TYPE": "nchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "CurrencyRate",
+      "COLUMN_NAME": "ToCurrencyCode",
+      "DATA_TYPE": "nchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "CurrencyRate",
+      "COLUMN_NAME": "AverageRate",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "CurrencyRate",
+      "COLUMN_NAME": "EndOfDayRate",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "CurrencyRate",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Customer",
+      "COLUMN_NAME": "CustomerID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Customer",
+      "COLUMN_NAME": "PersonID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Customer",
+      "COLUMN_NAME": "StoreID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Customer",
+      "COLUMN_NAME": "TerritoryID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Customer",
+      "COLUMN_NAME": "AccountNumber",
+      "DATA_TYPE": "varchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Customer",
+      "COLUMN_NAME": "rowguid",
+      "DATA_TYPE": "uniqueidentifier"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Customer",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "PersonCreditCard",
+      "COLUMN_NAME": "BusinessEntityID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "PersonCreditCard",
+      "COLUMN_NAME": "CreditCardID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "PersonCreditCard",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderDetail",
+      "COLUMN_NAME": "SalesOrderID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderDetail",
+      "COLUMN_NAME": "SalesOrderDetailID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderDetail",
+      "COLUMN_NAME": "CarrierTrackingNumber",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderDetail",
+      "COLUMN_NAME": "OrderQty",
+      "DATA_TYPE": "smallint"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderDetail",
+      "COLUMN_NAME": "ProductID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderDetail",
+      "COLUMN_NAME": "SpecialOfferID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderDetail",
+      "COLUMN_NAME": "UnitPrice",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderDetail",
+      "COLUMN_NAME": "UnitPriceDiscount",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderDetail",
+      "COLUMN_NAME": "LineTotal",
+      "DATA_TYPE": "numeric"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderDetail",
+      "COLUMN_NAME": "rowguid",
+      "DATA_TYPE": "uniqueidentifier"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderDetail",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "SalesOrderID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "RevisionNumber",
+      "DATA_TYPE": "tinyint"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "OrderDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "DueDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "ShipDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "Status",
+      "DATA_TYPE": "tinyint"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "OnlineOrderFlag",
+      "DATA_TYPE": "bit"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "SalesOrderNumber",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "PurchaseOrderNumber",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "AccountNumber",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "CustomerID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "SalesPersonID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "TerritoryID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "BillToAddressID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "ShipToAddressID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "ShipMethodID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "CreditCardID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "CreditCardApprovalCode",
+      "DATA_TYPE": "varchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "CurrencyRateID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "SubTotal",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "TaxAmt",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "Freight",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "TotalDue",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "Comment",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "rowguid",
+      "DATA_TYPE": "uniqueidentifier"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeaderSalesReason",
+      "COLUMN_NAME": "SalesOrderID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeaderSalesReason",
+      "COLUMN_NAME": "SalesReasonID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeaderSalesReason",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPerson",
+      "COLUMN_NAME": "BusinessEntityID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPerson",
+      "COLUMN_NAME": "TerritoryID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPerson",
+      "COLUMN_NAME": "SalesQuota",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPerson",
+      "COLUMN_NAME": "Bonus",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPerson",
+      "COLUMN_NAME": "CommissionPct",
+      "DATA_TYPE": "smallmoney"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPerson",
+      "COLUMN_NAME": "SalesYTD",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPerson",
+      "COLUMN_NAME": "SalesLastYear",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPerson",
+      "COLUMN_NAME": "rowguid",
+      "DATA_TYPE": "uniqueidentifier"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPerson",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPersonQuotaHistory",
+      "COLUMN_NAME": "BusinessEntityID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPersonQuotaHistory",
+      "COLUMN_NAME": "QuotaDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPersonQuotaHistory",
+      "COLUMN_NAME": "SalesQuota",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPersonQuotaHistory",
+      "COLUMN_NAME": "rowguid",
+      "DATA_TYPE": "uniqueidentifier"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPersonQuotaHistory",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesReason",
+      "COLUMN_NAME": "SalesReasonID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesReason",
+      "COLUMN_NAME": "Name",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesReason",
+      "COLUMN_NAME": "ReasonType",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesReason",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTaxRate",
+      "COLUMN_NAME": "SalesTaxRateID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTaxRate",
+      "COLUMN_NAME": "StateProvinceID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTaxRate",
+      "COLUMN_NAME": "TaxType",
+      "DATA_TYPE": "tinyint"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTaxRate",
+      "COLUMN_NAME": "TaxRate",
+      "DATA_TYPE": "smallmoney"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTaxRate",
+      "COLUMN_NAME": "Name",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTaxRate",
+      "COLUMN_NAME": "rowguid",
+      "DATA_TYPE": "uniqueidentifier"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTaxRate",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritory",
+      "COLUMN_NAME": "TerritoryID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritory",
+      "COLUMN_NAME": "Name",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritory",
+      "COLUMN_NAME": "CountryRegionCode",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritory",
+      "COLUMN_NAME": "Group",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritory",
+      "COLUMN_NAME": "SalesYTD",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritory",
+      "COLUMN_NAME": "SalesLastYear",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritory",
+      "COLUMN_NAME": "CostYTD",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritory",
+      "COLUMN_NAME": "CostLastYear",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritory",
+      "COLUMN_NAME": "rowguid",
+      "DATA_TYPE": "uniqueidentifier"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritory",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritoryHistory",
+      "COLUMN_NAME": "BusinessEntityID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritoryHistory",
+      "COLUMN_NAME": "TerritoryID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritoryHistory",
+      "COLUMN_NAME": "StartDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritoryHistory",
+      "COLUMN_NAME": "EndDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritoryHistory",
+      "COLUMN_NAME": "rowguid",
+      "DATA_TYPE": "uniqueidentifier"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritoryHistory",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "ShoppingCartItem",
+      "COLUMN_NAME": "ShoppingCartItemID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "ShoppingCartItem",
+      "COLUMN_NAME": "ShoppingCartID",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "ShoppingCartItem",
+      "COLUMN_NAME": "Quantity",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "ShoppingCartItem",
+      "COLUMN_NAME": "ProductID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "ShoppingCartItem",
+      "COLUMN_NAME": "DateCreated",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "ShoppingCartItem",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SpecialOffer",
+      "COLUMN_NAME": "SpecialOfferID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SpecialOffer",
+      "COLUMN_NAME": "Description",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SpecialOffer",
+      "COLUMN_NAME": "DiscountPct",
+      "DATA_TYPE": "smallmoney"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SpecialOffer",
+      "COLUMN_NAME": "Type",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SpecialOffer",
+      "COLUMN_NAME": "Category",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SpecialOffer",
+      "COLUMN_NAME": "StartDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SpecialOffer",
+      "COLUMN_NAME": "EndDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SpecialOffer",
+      "COLUMN_NAME": "MinQty",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SpecialOffer",
+      "COLUMN_NAME": "MaxQty",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SpecialOffer",
+      "COLUMN_NAME": "rowguid",
+      "DATA_TYPE": "uniqueidentifier"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SpecialOffer",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SpecialOfferProduct",
+      "COLUMN_NAME": "SpecialOfferID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SpecialOfferProduct",
+      "COLUMN_NAME": "ProductID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SpecialOfferProduct",
+      "COLUMN_NAME": "rowguid",
+      "DATA_TYPE": "uniqueidentifier"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SpecialOfferProduct",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Store",
+      "COLUMN_NAME": "BusinessEntityID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Store",
+      "COLUMN_NAME": "Name",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Store",
+      "COLUMN_NAME": "SalesPersonID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Store",
+      "COLUMN_NAME": "Demographics",
+      "DATA_TYPE": "xml"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Store",
+      "COLUMN_NAME": "rowguid",
+      "DATA_TYPE": "uniqueidentifier"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Store",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vIndividualCustomer",
+      "COLUMN_NAME": "BusinessEntityID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vIndividualCustomer",
+      "COLUMN_NAME": "Title",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vIndividualCustomer",
+      "COLUMN_NAME": "FirstName",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vIndividualCustomer",
+      "COLUMN_NAME": "MiddleName",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vIndividualCustomer",
+      "COLUMN_NAME": "LastName",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vIndividualCustomer",
+      "COLUMN_NAME": "Suffix",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vIndividualCustomer",
+      "COLUMN_NAME": "PhoneNumber",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vIndividualCustomer",
+      "COLUMN_NAME": "PhoneNumberType",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vIndividualCustomer",
+      "COLUMN_NAME": "EmailAddress",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vIndividualCustomer",
+      "COLUMN_NAME": "EmailPromotion",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vIndividualCustomer",
+      "COLUMN_NAME": "AddressType",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vIndividualCustomer",
+      "COLUMN_NAME": "AddressLine1",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vIndividualCustomer",
+      "COLUMN_NAME": "AddressLine2",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vIndividualCustomer",
+      "COLUMN_NAME": "City",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vIndividualCustomer",
+      "COLUMN_NAME": "StateProvinceName",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vIndividualCustomer",
+      "COLUMN_NAME": "PostalCode",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vIndividualCustomer",
+      "COLUMN_NAME": "CountryRegionName",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vIndividualCustomer",
+      "COLUMN_NAME": "Demographics",
+      "DATA_TYPE": "xml"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vPersonDemographics",
+      "COLUMN_NAME": "BusinessEntityID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vPersonDemographics",
+      "COLUMN_NAME": "TotalPurchaseYTD",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vPersonDemographics",
+      "COLUMN_NAME": "DateFirstPurchase",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vPersonDemographics",
+      "COLUMN_NAME": "BirthDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vPersonDemographics",
+      "COLUMN_NAME": "MaritalStatus",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vPersonDemographics",
+      "COLUMN_NAME": "YearlyIncome",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vPersonDemographics",
+      "COLUMN_NAME": "Gender",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vPersonDemographics",
+      "COLUMN_NAME": "TotalChildren",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vPersonDemographics",
+      "COLUMN_NAME": "NumberChildrenAtHome",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vPersonDemographics",
+      "COLUMN_NAME": "Education",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vPersonDemographics",
+      "COLUMN_NAME": "Occupation",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vPersonDemographics",
+      "COLUMN_NAME": "HomeOwnerFlag",
+      "DATA_TYPE": "bit"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vPersonDemographics",
+      "COLUMN_NAME": "NumberCarsOwned",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPerson",
+      "COLUMN_NAME": "BusinessEntityID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPerson",
+      "COLUMN_NAME": "Title",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPerson",
+      "COLUMN_NAME": "FirstName",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPerson",
+      "COLUMN_NAME": "MiddleName",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPerson",
+      "COLUMN_NAME": "LastName",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPerson",
+      "COLUMN_NAME": "Suffix",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPerson",
+      "COLUMN_NAME": "JobTitle",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPerson",
+      "COLUMN_NAME": "PhoneNumber",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPerson",
+      "COLUMN_NAME": "PhoneNumberType",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPerson",
+      "COLUMN_NAME": "EmailAddress",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPerson",
+      "COLUMN_NAME": "EmailPromotion",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPerson",
+      "COLUMN_NAME": "AddressLine1",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPerson",
+      "COLUMN_NAME": "AddressLine2",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPerson",
+      "COLUMN_NAME": "City",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPerson",
+      "COLUMN_NAME": "StateProvinceName",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPerson",
+      "COLUMN_NAME": "PostalCode",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPerson",
+      "COLUMN_NAME": "CountryRegionName",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPerson",
+      "COLUMN_NAME": "TerritoryName",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPerson",
+      "COLUMN_NAME": "TerritoryGroup",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPerson",
+      "COLUMN_NAME": "SalesQuota",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPerson",
+      "COLUMN_NAME": "SalesYTD",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPerson",
+      "COLUMN_NAME": "SalesLastYear",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPersonSalesByFiscalYears",
+      "COLUMN_NAME": "SalesPersonID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPersonSalesByFiscalYears",
+      "COLUMN_NAME": "FullName",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPersonSalesByFiscalYears",
+      "COLUMN_NAME": "JobTitle",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPersonSalesByFiscalYears",
+      "COLUMN_NAME": "SalesTerritory",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPersonSalesByFiscalYears",
+      "COLUMN_NAME": "2002",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPersonSalesByFiscalYears",
+      "COLUMN_NAME": "2003",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vSalesPersonSalesByFiscalYears",
+      "COLUMN_NAME": "2004",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithAddresses",
+      "COLUMN_NAME": "BusinessEntityID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithAddresses",
+      "COLUMN_NAME": "Name",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithAddresses",
+      "COLUMN_NAME": "AddressType",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithAddresses",
+      "COLUMN_NAME": "AddressLine1",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithAddresses",
+      "COLUMN_NAME": "AddressLine2",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithAddresses",
+      "COLUMN_NAME": "City",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithAddresses",
+      "COLUMN_NAME": "StateProvinceName",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithAddresses",
+      "COLUMN_NAME": "PostalCode",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithAddresses",
+      "COLUMN_NAME": "CountryRegionName",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithContacts",
+      "COLUMN_NAME": "BusinessEntityID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithContacts",
+      "COLUMN_NAME": "Name",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithContacts",
+      "COLUMN_NAME": "ContactType",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithContacts",
+      "COLUMN_NAME": "Title",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithContacts",
+      "COLUMN_NAME": "FirstName",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithContacts",
+      "COLUMN_NAME": "MiddleName",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithContacts",
+      "COLUMN_NAME": "LastName",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithContacts",
+      "COLUMN_NAME": "Suffix",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithContacts",
+      "COLUMN_NAME": "PhoneNumber",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithContacts",
+      "COLUMN_NAME": "PhoneNumberType",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithContacts",
+      "COLUMN_NAME": "EmailAddress",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithContacts",
+      "COLUMN_NAME": "EmailPromotion",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithDemographics",
+      "COLUMN_NAME": "BusinessEntityID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithDemographics",
+      "COLUMN_NAME": "Name",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithDemographics",
+      "COLUMN_NAME": "AnnualSales",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithDemographics",
+      "COLUMN_NAME": "AnnualRevenue",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithDemographics",
+      "COLUMN_NAME": "BankName",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithDemographics",
+      "COLUMN_NAME": "BusinessType",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithDemographics",
+      "COLUMN_NAME": "YearOpened",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithDemographics",
+      "COLUMN_NAME": "Specialty",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithDemographics",
+      "COLUMN_NAME": "SquareFeet",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithDemographics",
+      "COLUMN_NAME": "Brands",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithDemographics",
+      "COLUMN_NAME": "Internet",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "vStoreWithDemographics",
+      "COLUMN_NAME": "NumberEmployees",
+      "DATA_TYPE": "int"
+    }
+  ],
+  "main_analysis_columns": [
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "ProductID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "Name",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "ProductNumber",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "MakeFlag",
+      "DATA_TYPE": "bit"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "FinishedGoodsFlag",
+      "DATA_TYPE": "bit"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "Color",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "SafetyStockLevel",
+      "DATA_TYPE": "smallint"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "ReorderPoint",
+      "DATA_TYPE": "smallint"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "StandardCost",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "ListPrice",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "Size",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "SizeUnitMeasureCode",
+      "DATA_TYPE": "nchar"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "WeightUnitMeasureCode",
+      "DATA_TYPE": "nchar"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "Weight",
+      "DATA_TYPE": "decimal"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "DaysToManufacture",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "ProductLine",
+      "DATA_TYPE": "nchar"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "Class",
+      "DATA_TYPE": "nchar"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "Style",
+      "DATA_TYPE": "nchar"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "ProductSubcategoryID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "ProductModelID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "SellStartDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "SellEndDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "DiscontinuedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "rowguid",
+      "DATA_TYPE": "uniqueidentifier"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "Product",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "ProductCategory",
+      "COLUMN_NAME": "ProductCategoryID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "ProductCategory",
+      "COLUMN_NAME": "Name",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "ProductCategory",
+      "COLUMN_NAME": "rowguid",
+      "DATA_TYPE": "uniqueidentifier"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "ProductCategory",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "ProductSubcategory",
+      "COLUMN_NAME": "ProductSubcategoryID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "ProductSubcategory",
+      "COLUMN_NAME": "ProductCategoryID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "ProductSubcategory",
+      "COLUMN_NAME": "Name",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "ProductSubcategory",
+      "COLUMN_NAME": "rowguid",
+      "DATA_TYPE": "uniqueidentifier"
+    },
+    {
+      "TABLE_SCHEMA": "Production",
+      "TABLE_NAME": "ProductSubcategory",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Customer",
+      "COLUMN_NAME": "CustomerID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Customer",
+      "COLUMN_NAME": "PersonID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Customer",
+      "COLUMN_NAME": "StoreID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Customer",
+      "COLUMN_NAME": "TerritoryID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Customer",
+      "COLUMN_NAME": "AccountNumber",
+      "DATA_TYPE": "varchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Customer",
+      "COLUMN_NAME": "rowguid",
+      "DATA_TYPE": "uniqueidentifier"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "Customer",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderDetail",
+      "COLUMN_NAME": "SalesOrderID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderDetail",
+      "COLUMN_NAME": "SalesOrderDetailID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderDetail",
+      "COLUMN_NAME": "CarrierTrackingNumber",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderDetail",
+      "COLUMN_NAME": "OrderQty",
+      "DATA_TYPE": "smallint"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderDetail",
+      "COLUMN_NAME": "ProductID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderDetail",
+      "COLUMN_NAME": "SpecialOfferID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderDetail",
+      "COLUMN_NAME": "UnitPrice",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderDetail",
+      "COLUMN_NAME": "UnitPriceDiscount",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderDetail",
+      "COLUMN_NAME": "LineTotal",
+      "DATA_TYPE": "numeric"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderDetail",
+      "COLUMN_NAME": "rowguid",
+      "DATA_TYPE": "uniqueidentifier"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderDetail",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "SalesOrderID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "RevisionNumber",
+      "DATA_TYPE": "tinyint"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "OrderDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "DueDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "ShipDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "Status",
+      "DATA_TYPE": "tinyint"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "OnlineOrderFlag",
+      "DATA_TYPE": "bit"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "SalesOrderNumber",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "PurchaseOrderNumber",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "AccountNumber",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "CustomerID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "SalesPersonID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "TerritoryID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "BillToAddressID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "ShipToAddressID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "ShipMethodID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "CreditCardID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "CreditCardApprovalCode",
+      "DATA_TYPE": "varchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "CurrencyRateID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "SubTotal",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "TaxAmt",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "Freight",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "TotalDue",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "Comment",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "rowguid",
+      "DATA_TYPE": "uniqueidentifier"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesOrderHeader",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPerson",
+      "COLUMN_NAME": "BusinessEntityID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPerson",
+      "COLUMN_NAME": "TerritoryID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPerson",
+      "COLUMN_NAME": "SalesQuota",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPerson",
+      "COLUMN_NAME": "Bonus",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPerson",
+      "COLUMN_NAME": "CommissionPct",
+      "DATA_TYPE": "smallmoney"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPerson",
+      "COLUMN_NAME": "SalesYTD",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPerson",
+      "COLUMN_NAME": "SalesLastYear",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPerson",
+      "COLUMN_NAME": "rowguid",
+      "DATA_TYPE": "uniqueidentifier"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesPerson",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritory",
+      "COLUMN_NAME": "TerritoryID",
+      "DATA_TYPE": "int"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritory",
+      "COLUMN_NAME": "Name",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritory",
+      "COLUMN_NAME": "CountryRegionCode",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritory",
+      "COLUMN_NAME": "Group",
+      "DATA_TYPE": "nvarchar"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritory",
+      "COLUMN_NAME": "SalesYTD",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritory",
+      "COLUMN_NAME": "SalesLastYear",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritory",
+      "COLUMN_NAME": "CostYTD",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritory",
+      "COLUMN_NAME": "CostLastYear",
+      "DATA_TYPE": "money"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritory",
+      "COLUMN_NAME": "rowguid",
+      "DATA_TYPE": "uniqueidentifier"
+    },
+    {
+      "TABLE_SCHEMA": "Sales",
+      "TABLE_NAME": "SalesTerritory",
+      "COLUMN_NAME": "ModifiedDate",
+      "DATA_TYPE": "datetime"
+    }
+  ],
+  "main_table_row_counts": [
+    {
+      "TableName": "SalesOrderHeader",
+      "TableRows": 31465
+    },
+    {
+      "TableName": "SalesOrderDetail",
+      "TableRows": 121317
+    },
+    {
+      "TableName": "Customer",
+      "TableRows": 19820
+    },
+    {
+      "TableName": "SalesTerritory",
+      "TableRows": 10
+    },
+    {
+      "TableName": "SalesPerson",
+      "TableRows": 17
+    },
+    {
+      "TableName": "Product",
+      "TableRows": 504
+    }
+  ],
+  "sales_date_coverage": {
+    "FirstOrderDate": "2011-05-31T00:00:00",
+    "LastOrderDate": "2014-06-30T00:00:00",
+    "SalesOrders": 31465
+  },
+  "sales_order_detail_preview": [
+    {
+      "SalesOrderID": 43659,
+      "SalesOrderDetailID": 1,
+      "CarrierTrackingNumber": "4911-403C-98",
+      "OrderQty": 1,
+      "ProductID": 776,
+      "SpecialOfferID": 1,
+      "UnitPrice": 2024.994,
+      "UnitPriceDiscount": 0,
+      "LineTotal": 2024.994,
+      "rowguid": "B207C96D-D9E6-402B-8470-2CC176C42283",
+      "ModifiedDate": "2011-05-31T00:00:00"
+    },
+    {
+      "SalesOrderID": 43659,
+      "SalesOrderDetailID": 2,
+      "CarrierTrackingNumber": "4911-403C-98",
+      "OrderQty": 3,
+      "ProductID": 777,
+      "SpecialOfferID": 1,
+      "UnitPrice": 2024.994,
+      "UnitPriceDiscount": 0,
+      "LineTotal": 6074.982,
+      "rowguid": "7ABB600D-1E77-41BE-9FE5-B9142CFC08FA",
+      "ModifiedDate": "2011-05-31T00:00:00"
+    },
+    {
+      "SalesOrderID": 43659,
+      "SalesOrderDetailID": 3,
+      "CarrierTrackingNumber": "4911-403C-98",
+      "OrderQty": 1,
+      "ProductID": 778,
+      "SpecialOfferID": 1,
+      "UnitPrice": 2024.994,
+      "UnitPriceDiscount": 0,
+      "LineTotal": 2024.994,
+      "rowguid": "475CF8C6-49F6-486E-B0AD-AFC6A50CDD2F",
+      "ModifiedDate": "2011-05-31T00:00:00"
+    },
+    {
+      "SalesOrderID": 43659,
+      "SalesOrderDetailID": 4,
+      "CarrierTrackingNumber": "4911-403C-98",
+      "OrderQty": 1,
+      "ProductID": 771,
+      "SpecialOfferID": 1,
+      "UnitPrice": 2039.994,
+      "UnitPriceDiscount": 0,
+      "LineTotal": 2039.994,
+      "rowguid": "04C4DE91-5815-45D6-8670-F462719FBCE3",
+      "ModifiedDate": "2011-05-31T00:00:00"
+    },
+    {
+      "SalesOrderID": 43659,
+      "SalesOrderDetailID": 5,
+      "CarrierTrackingNumber": "4911-403C-98",
+      "OrderQty": 1,
+      "ProductID": 772,
+      "SpecialOfferID": 1,
+      "UnitPrice": 2039.994,
+      "UnitPriceDiscount": 0,
+      "LineTotal": 2039.994,
+      "rowguid": "5A74C7D2-E641-438E-A7AC-37BF23280301",
+      "ModifiedDate": "2011-05-31T00:00:00"
+    },
+    {
+      "SalesOrderID": 43659,
+      "SalesOrderDetailID": 6,
+      "CarrierTrackingNumber": "4911-403C-98",
+      "OrderQty": 2,
+      "ProductID": 773,
+      "SpecialOfferID": 1,
+      "UnitPrice": 2039.994,
+      "UnitPriceDiscount": 0,
+      "LineTotal": 4079.988,
+      "rowguid": "CE472532-A4C0-45BA-816E-EEFD3FD848B3",
+      "ModifiedDate": "2011-05-31T00:00:00"
+    },
+    {
+      "SalesOrderID": 43659,
+      "SalesOrderDetailID": 7,
+      "CarrierTrackingNumber": "4911-403C-98",
+      "OrderQty": 1,
+      "ProductID": 774,
+      "SpecialOfferID": 1,
+      "UnitPrice": 2039.994,
+      "UnitPriceDiscount": 0,
+      "LineTotal": 2039.994,
+      "rowguid": "80667840-F962-4EE3-96E0-AECA108E0D4F",
+      "ModifiedDate": "2011-05-31T00:00:00"
+    },
+    {
+      "SalesOrderID": 43659,
+      "SalesOrderDetailID": 8,
+      "CarrierTrackingNumber": "4911-403C-98",
+      "OrderQty": 3,
+      "ProductID": 714,
+      "SpecialOfferID": 1,
+      "UnitPrice": 28.8404,
+      "UnitPriceDiscount": 0,
+      "LineTotal": 86.5212,
+      "rowguid": "E9D54907-E7B7-4969-80D9-76BA69F8A836",
+      "ModifiedDate": "2011-05-31T00:00:00"
+    },
+    {
+      "SalesOrderID": 43659,
+      "SalesOrderDetailID": 9,
+      "CarrierTrackingNumber": "4911-403C-98",
+      "OrderQty": 1,
+      "ProductID": 716,
+      "SpecialOfferID": 1,
+      "UnitPrice": 28.8404,
+      "UnitPriceDiscount": 0,
+      "LineTotal": 28.8404,
+      "rowguid": "AA542630-BDCD-4CE5-89A0-C1BF82747725",
+      "ModifiedDate": "2011-05-31T00:00:00"
+    },
+    {
+      "SalesOrderID": 43659,
+      "SalesOrderDetailID": 10,
+      "CarrierTrackingNumber": "4911-403C-98",
+      "OrderQty": 6,
+      "ProductID": 709,
+      "SpecialOfferID": 1,
+      "UnitPrice": 5.7,
+      "UnitPriceDiscount": 0,
+      "LineTotal": 34.2,
+      "rowguid": "AC769034-3C2F-495C-A5A7-3B71CDB25D4E",
+      "ModifiedDate": "2011-05-31T00:00:00"
+    }
+  ],
+  "key_relationships": [
+    {
+      "FromSchema": "Person",
+      "FromTable": "StateProvince",
+      "FromColumn": "TerritoryID",
+      "ToSchema": "Sales",
+      "ToTable": "SalesTerritory",
+      "ToColumn": "TerritoryID"
+    },
+    {
+      "FromSchema": "Production",
+      "FromTable": "BillOfMaterials",
+      "FromColumn": "ComponentID",
+      "ToSchema": "Production",
+      "ToTable": "Product",
+      "ToColumn": "ProductID"
+    },
+    {
+      "FromSchema": "Production",
+      "FromTable": "BillOfMaterials",
+      "FromColumn": "ProductAssemblyID",
+      "ToSchema": "Production",
+      "ToTable": "Product",
+      "ToColumn": "ProductID"
+    },
+    {
+      "FromSchema": "Production",
+      "FromTable": "Product",
+      "FromColumn": "ProductModelID",
+      "ToSchema": "Production",
+      "ToTable": "ProductModel",
+      "ToColumn": "ProductModelID"
+    },
+    {
+      "FromSchema": "Production",
+      "FromTable": "Product",
+      "FromColumn": "ProductSubcategoryID",
+      "ToSchema": "Production",
+      "ToTable": "ProductSubcategory",
+      "ToColumn": "ProductSubcategoryID"
+    },
+    {
+      "FromSchema": "Production",
+      "FromTable": "Product",
+      "FromColumn": "SizeUnitMeasureCode",
+      "ToSchema": "Production",
+      "ToTable": "UnitMeasure",
+      "ToColumn": "UnitMeasureCode"
+    },
+    {
+      "FromSchema": "Production",
+      "FromTable": "Product",
+      "FromColumn": "WeightUnitMeasureCode",
+      "ToSchema": "Production",
+      "ToTable": "UnitMeasure",
+      "ToColumn": "UnitMeasureCode"
+    },
+    {
+      "FromSchema": "Production",
+      "FromTable": "ProductCostHistory",
+      "FromColumn": "ProductID",
+      "ToSchema": "Production",
+      "ToTable": "Product",
+      "ToColumn": "ProductID"
+    },
+    {
+      "FromSchema": "Production",
+      "FromTable": "ProductDocument",
+      "FromColumn": "ProductID",
+      "ToSchema": "Production",
+      "ToTable": "Product",
+      "ToColumn": "ProductID"
+    },
+    {
+      "FromSchema": "Production",
+      "FromTable": "ProductInventory",
+      "FromColumn": "ProductID",
+      "ToSchema": "Production",
+      "ToTable": "Product",
+      "ToColumn": "ProductID"
+    },
+    {
+      "FromSchema": "Production",
+      "FromTable": "ProductListPriceHistory",
+      "FromColumn": "ProductID",
+      "ToSchema": "Production",
+      "ToTable": "Product",
+      "ToColumn": "ProductID"
+    },
+    {
+      "FromSchema": "Production",
+      "FromTable": "ProductProductPhoto",
+      "FromColumn": "ProductID",
+      "ToSchema": "Production",
+      "ToTable": "Product",
+      "ToColumn": "ProductID"
+    },
+    {
+      "FromSchema": "Production",
+      "FromTable": "ProductReview",
+      "FromColumn": "ProductID",
+      "ToSchema": "Production",
+      "ToTable": "Product",
+      "ToColumn": "ProductID"
+    },
+    {
+      "FromSchema": "Production",
+      "FromTable": "ProductSubcategory",
+      "FromColumn": "ProductCategoryID",
+      "ToSchema": "Production",
+      "ToTable": "ProductCategory",
+      "ToColumn": "ProductCategoryID"
+    },
+    {
+      "FromSchema": "Production",
+      "FromTable": "TransactionHistory",
+      "FromColumn": "ProductID",
+      "ToSchema": "Production",
+      "ToTable": "Product",
+      "ToColumn": "ProductID"
+    },
+    {
+      "FromSchema": "Production",
+      "FromTable": "WorkOrder",
+      "FromColumn": "ProductID",
+      "ToSchema": "Production",
+      "ToTable": "Product",
+      "ToColumn": "ProductID"
+    },
+    {
+      "FromSchema": "Purchasing",
+      "FromTable": "ProductVendor",
+      "FromColumn": "ProductID",
+      "ToSchema": "Production",
+      "ToTable": "Product",
+      "ToColumn": "ProductID"
+    },
+    {
+      "FromSchema": "Purchasing",
+      "FromTable": "PurchaseOrderDetail",
+      "FromColumn": "ProductID",
+      "ToSchema": "Production",
+      "ToTable": "Product",
+      "ToColumn": "ProductID"
+    },
+    {
+      "FromSchema": "Sales",
+      "FromTable": "Customer",
+      "FromColumn": "PersonID",
+      "ToSchema": "Person",
+      "ToTable": "Person",
+      "ToColumn": "BusinessEntityID"
+    },
+    {
+      "FromSchema": "Sales",
+      "FromTable": "Customer",
+      "FromColumn": "StoreID",
+      "ToSchema": "Sales",
+      "ToTable": "Store",
+      "ToColumn": "BusinessEntityID"
+    },
+    {
+      "FromSchema": "Sales",
+      "FromTable": "Customer",
+      "FromColumn": "TerritoryID",
+      "ToSchema": "Sales",
+      "ToTable": "SalesTerritory",
+      "ToColumn": "TerritoryID"
+    },
+    {
+      "FromSchema": "Sales",
+      "FromTable": "SalesOrderDetail",
+      "FromColumn": "ProductID",
+      "ToSchema": "Sales",
+      "ToTable": "SpecialOfferProduct",
+      "ToColumn": "ProductID"
+    },
+    {
+      "FromSchema": "Sales",
+      "FromTable": "SalesOrderDetail",
+      "FromColumn": "SalesOrderID",
+      "ToSchema": "Sales",
+      "ToTable": "SalesOrderHeader",
+      "ToColumn": "SalesOrderID"
+    },
+    {
+      "FromSchema": "Sales",
+      "FromTable": "SalesOrderDetail",
+      "FromColumn": "SpecialOfferID",
+      "ToSchema": "Sales",
+      "ToTable": "SpecialOfferProduct",
+      "ToColumn": "SpecialOfferID"
+    },
+    {
+      "FromSchema": "Sales",
+      "FromTable": "SalesOrderHeader",
+      "FromColumn": "BillToAddressID",
+      "ToSchema": "Person",
+      "ToTable": "Address",
+      "ToColumn": "AddressID"
+    },
+    {
+      "FromSchema": "Sales",
+      "FromTable": "SalesOrderHeader",
+      "FromColumn": "CreditCardID",
+      "ToSchema": "Sales",
+      "ToTable": "CreditCard",
+      "ToColumn": "CreditCardID"
+    },
+    {
+      "FromSchema": "Sales",
+      "FromTable": "SalesOrderHeader",
+      "FromColumn": "CurrencyRateID",
+      "ToSchema": "Sales",
+      "ToTable": "CurrencyRate",
+      "ToColumn": "CurrencyRateID"
+    },
+    {
+      "FromSchema": "Sales",
+      "FromTable": "SalesOrderHeader",
+      "FromColumn": "CustomerID",
+      "ToSchema": "Sales",
+      "ToTable": "Customer",
+      "ToColumn": "CustomerID"
+    },
+    {
+      "FromSchema": "Sales",
+      "FromTable": "SalesOrderHeader",
+      "FromColumn": "SalesPersonID",
+      "ToSchema": "Sales",
+      "ToTable": "SalesPerson",
+      "ToColumn": "BusinessEntityID"
+    },
+    {
+      "FromSchema": "Sales",
+      "FromTable": "SalesOrderHeader",
+      "FromColumn": "ShipMethodID",
+      "ToSchema": "Purchasing",
+      "ToTable": "ShipMethod",
+      "ToColumn": "ShipMethodID"
+    },
+    {
+      "FromSchema": "Sales",
+      "FromTable": "SalesOrderHeader",
+      "FromColumn": "ShipToAddressID",
+      "ToSchema": "Person",
+      "ToTable": "Address",
+      "ToColumn": "AddressID"
+    },
+    {
+      "FromSchema": "Sales",
+      "FromTable": "SalesOrderHeader",
+      "FromColumn": "TerritoryID",
+      "ToSchema": "Sales",
+      "ToTable": "SalesTerritory",
+      "ToColumn": "TerritoryID"
+    },
+    {
+      "FromSchema": "Sales",
+      "FromTable": "SalesOrderHeaderSalesReason",
+      "FromColumn": "SalesOrderID",
+      "ToSchema": "Sales",
+      "ToTable": "SalesOrderHeader",
+      "ToColumn": "SalesOrderID"
+    },
+    {
+      "FromSchema": "Sales",
+      "FromTable": "SalesPerson",
+      "FromColumn": "BusinessEntityID",
+      "ToSchema": "HumanResources",
+      "ToTable": "Employee",
+      "ToColumn": "BusinessEntityID"
+    },
+    {
+      "FromSchema": "Sales",
+      "FromTable": "SalesPerson",
+      "FromColumn": "TerritoryID",
+      "ToSchema": "Sales",
+      "ToTable": "SalesTerritory",
+      "ToColumn": "TerritoryID"
+    },
+    {
+      "FromSchema": "Sales",
+      "FromTable": "SalesPersonQuotaHistory",
+      "FromColumn": "BusinessEntityID",
+      "ToSchema": "Sales",
+      "ToTable": "SalesPerson",
+      "ToColumn": "BusinessEntityID"
+    },
+    {
+      "FromSchema": "Sales",
+      "FromTable": "SalesTerritory",
+      "FromColumn": "CountryRegionCode",
+      "ToSchema": "Person",
+      "ToTable": "CountryRegion",
+      "ToColumn": "CountryRegionCode"
+    },
+    {
+      "FromSchema": "Sales",
+      "FromTable": "SalesTerritoryHistory",
+      "FromColumn": "BusinessEntityID",
+      "ToSchema": "Sales",
+      "ToTable": "SalesPerson",
+      "ToColumn": "BusinessEntityID"
+    },
+    {
+      "FromSchema": "Sales",
+      "FromTable": "SalesTerritoryHistory",
+      "FromColumn": "TerritoryID",
+      "ToSchema": "Sales",
+      "ToTable": "SalesTerritory",
+      "ToColumn": "TerritoryID"
+    },
+    {
+      "FromSchema": "Sales",
+      "FromTable": "ShoppingCartItem",
+      "FromColumn": "ProductID",
+      "ToSchema": "Production",
+      "ToTable": "Product",
+      "ToColumn": "ProductID"
+    },
+    {
+      "FromSchema": "Sales",
+      "FromTable": "SpecialOfferProduct",
+      "FromColumn": "ProductID",
+      "ToSchema": "Production",
+      "ToTable": "Product",
+      "ToColumn": "ProductID"
+    },
+    {
+      "FromSchema": "Sales",
+      "FromTable": "Store",
+      "FromColumn": "SalesPersonID",
+      "ToSchema": "Sales",
+      "ToTable": "SalesPerson",
+      "ToColumn": "BusinessEntityID"
+    }
+  ],
+  "key_field_coverage": {
+    "SalesOrders": 31465,
+    "MissingCustomerID": 0,
+    "MissingTerritoryID": 0,
+    "MissingSalesPersonID": 27659
+  },
+  "product_link_coverage": {
+    "SalesOrderDetailRows": 121317,
+    "MissingProductID": 0,
+    "DistinctProductsSold": 266
+  }
+}

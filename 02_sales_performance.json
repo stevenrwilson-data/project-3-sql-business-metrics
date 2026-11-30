@@ -1,0 +1,2817 @@
+{
+  "overall_sales": {
+    "SalesOrders": 31465,
+    "ProductRevenue": 109846381.4039,
+    "TaxAmount": 10186974.4602,
+    "FreightAmount": 3183430.2518,
+    "TotalRevenue": 109846381.4039,
+    "AverageOrderValue": 3491.0656
+  },
+  "sales_by_year": [
+    {
+      "SalesYear": 2011,
+      "SalesOrders": 1607,
+      "TotalRevenue": 12641672.2129,
+      "AverageOrderValue": 7866.6286
+    },
+    {
+      "SalesYear": 2012,
+      "SalesOrders": 3915,
+      "TotalRevenue": 33524301.326,
+      "AverageOrderValue": 8563.0399
+    },
+    {
+      "SalesYear": 2013,
+      "SalesOrders": 14182,
+      "TotalRevenue": 43622479.0537,
+      "AverageOrderValue": 3075.9046
+    },
+    {
+      "SalesYear": 2014,
+      "SalesOrders": 11761,
+      "TotalRevenue": 20057928.8113,
+      "AverageOrderValue": 1705.4611
+    }
+  ],
+  "sales_by_month": [
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 5,
+      "SalesOrders": 43,
+      "TotalRevenue": 503805.9169,
+      "AverageOrderValue": 11716.4166
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 6,
+      "SalesOrders": 141,
+      "TotalRevenue": 458910.8248,
+      "AverageOrderValue": 3254.6867
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 7,
+      "SalesOrders": 231,
+      "TotalRevenue": 2044600.0034,
+      "AverageOrderValue": 8851.0822
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 8,
+      "SalesOrders": 250,
+      "TotalRevenue": 2495816.7335,
+      "AverageOrderValue": 9983.2669
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 9,
+      "SalesOrders": 157,
+      "TotalRevenue": 502073.8458,
+      "AverageOrderValue": 3197.9225
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 10,
+      "SalesOrders": 327,
+      "TotalRevenue": 4588761.816,
+      "AverageOrderValue": 14032.9107
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 11,
+      "SalesOrders": 230,
+      "TotalRevenue": 737839.8214,
+      "AverageOrderValue": 3207.9992
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 12,
+      "SalesOrders": 228,
+      "TotalRevenue": 1309863.2511,
+      "AverageOrderValue": 5745.0142
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 1,
+      "SalesOrders": 336,
+      "TotalRevenue": 3970627.279,
+      "AverageOrderValue": 11817.343
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 2,
+      "SalesOrders": 219,
+      "TotalRevenue": 1475426.91,
+      "AverageOrderValue": 6737.1091
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 3,
+      "SalesOrders": 304,
+      "TotalRevenue": 2975748.2385,
+      "AverageOrderValue": 9788.6455
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 4,
+      "SalesOrders": 269,
+      "TotalRevenue": 1634600.7984,
+      "AverageOrderValue": 6076.5828
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 5,
+      "SalesOrders": 293,
+      "TotalRevenue": 3074602.8138,
+      "AverageOrderValue": 10493.5249
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 6,
+      "SalesOrders": 390,
+      "TotalRevenue": 4099354.3572,
+      "AverageOrderValue": 10511.165
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 7,
+      "SalesOrders": 385,
+      "TotalRevenue": 3417953.8699,
+      "AverageOrderValue": 8877.8022
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 8,
+      "SalesOrders": 285,
+      "TotalRevenue": 2175637.218,
+      "AverageOrderValue": 7633.8148
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 9,
+      "SalesOrders": 352,
+      "TotalRevenue": 3454151.9405,
+      "AverageOrderValue": 9812.9316
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 10,
+      "SalesOrders": 321,
+      "TotalRevenue": 2544091.1056,
+      "AverageOrderValue": 7925.5174
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 11,
+      "SalesOrders": 383,
+      "TotalRevenue": 1872701.9762,
+      "AverageOrderValue": 4889.5612
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 12,
+      "SalesOrders": 378,
+      "TotalRevenue": 2829404.8189,
+      "AverageOrderValue": 7485.1979
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 1,
+      "SalesOrders": 400,
+      "TotalRevenue": 2087872.4623,
+      "AverageOrderValue": 5219.6811
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 2,
+      "SalesOrders": 325,
+      "TotalRevenue": 2316922.1516,
+      "AverageOrderValue": 7128.9912
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 3,
+      "SalesOrders": 441,
+      "TotalRevenue": 3412068.9676,
+      "AverageOrderValue": 7737.1178
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 4,
+      "SalesOrders": 428,
+      "TotalRevenue": 2532265.9123,
+      "AverageOrderValue": 5916.5091
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 5,
+      "SalesOrders": 428,
+      "TotalRevenue": 3245623.7551,
+      "AverageOrderValue": 7583.233
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 6,
+      "SalesOrders": 719,
+      "TotalRevenue": 5081069.1319,
+      "AverageOrderValue": 7066.8555
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 7,
+      "SalesOrders": 1740,
+      "TotalRevenue": 4896353.7386,
+      "AverageOrderValue": 2813.9964
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 8,
+      "SalesOrders": 1789,
+      "TotalRevenue": 3333964.0677,
+      "AverageOrderValue": 1863.5908
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 9,
+      "SalesOrders": 1791,
+      "TotalRevenue": 4532908.7054,
+      "AverageOrderValue": 2530.9373
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 10,
+      "SalesOrders": 1968,
+      "TotalRevenue": 4795813.2898,
+      "AverageOrderValue": 2436.8969
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 11,
+      "SalesOrders": 2103,
+      "TotalRevenue": 3312130.2457,
+      "AverageOrderValue": 1574.9549
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 12,
+      "SalesOrders": 2050,
+      "TotalRevenue": 4075486.6257,
+      "AverageOrderValue": 1988.0422
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 1,
+      "SalesOrders": 2141,
+      "TotalRevenue": 4289817.9514,
+      "AverageOrderValue": 2003.6515
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 2,
+      "SalesOrders": 1756,
+      "TotalRevenue": 1337725.0356,
+      "AverageOrderValue": 761.8024
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 3,
+      "SalesOrders": 2399,
+      "TotalRevenue": 7217531.092,
+      "AverageOrderValue": 3008.5581
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 4,
+      "SalesOrders": 2115,
+      "TotalRevenue": 1797173.923,
+      "AverageOrderValue": 849.7276
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 5,
+      "SalesOrders": 2411,
+      "TotalRevenue": 5366674.9693,
+      "AverageOrderValue": 2225.9124
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 6,
+      "SalesOrders": 939,
+      "TotalRevenue": 49005.84,
+      "AverageOrderValue": 52.1893
+    }
+  ],
+  "sales_by_channel": [
+    {
+      "OnlineOrderFlag": false,
+      "SalesOrders": 3806,
+      "TotalRevenue": 80487704.1832,
+      "AverageOrderValue": 21147.5838
+    },
+    {
+      "OnlineOrderFlag": true,
+      "SalesOrders": 27659,
+      "TotalRevenue": 29358677.2207,
+      "AverageOrderValue": 1061.4511
+    }
+  ],
+  "monthly_sales_by_channel": [
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 5,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 38,
+      "TotalRevenue": 489328.5787,
+      "AverageOrderValue": 12877.0678
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 5,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 5,
+      "TotalRevenue": 14477.3382,
+      "AverageOrderValue": 2895.4676
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 6,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 141,
+      "TotalRevenue": 458910.8248,
+      "AverageOrderValue": 3254.6867
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 7,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 75,
+      "TotalRevenue": 1538408.3122,
+      "AverageOrderValue": 20512.1108
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 7,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 156,
+      "TotalRevenue": 506191.6912,
+      "AverageOrderValue": 3244.8185
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 8,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 100,
+      "TotalRevenue": 2010618.0741,
+      "AverageOrderValue": 20106.1807
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 8,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 150,
+      "TotalRevenue": 485198.6594,
+      "AverageOrderValue": 3234.6577
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 9,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 157,
+      "TotalRevenue": 502073.8458,
+      "AverageOrderValue": 3197.9225
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 10,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 153,
+      "TotalRevenue": 4027080.3402,
+      "AverageOrderValue": 26320.7865
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 10,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 174,
+      "TotalRevenue": 561681.4758,
+      "AverageOrderValue": 3228.0544
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 11,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 230,
+      "TotalRevenue": 737839.8214,
+      "AverageOrderValue": 3207.9992
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 12,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 40,
+      "TotalRevenue": 713116.6943,
+      "AverageOrderValue": 17827.9173
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 12,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 188,
+      "TotalRevenue": 596746.5568,
+      "AverageOrderValue": 3174.1838
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 1,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 143,
+      "TotalRevenue": 3356069.344,
+      "AverageOrderValue": 23469.0163
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 1,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 193,
+      "TotalRevenue": 614557.935,
+      "AverageOrderValue": 3184.238
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 2,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 37,
+      "TotalRevenue": 882899.9424,
+      "AverageOrderValue": 23862.1606
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 2,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 182,
+      "TotalRevenue": 592526.9676,
+      "AverageOrderValue": 3255.6426
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 3,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 85,
+      "TotalRevenue": 2269116.7117,
+      "AverageOrderValue": 26695.4907
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 3,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 219,
+      "TotalRevenue": 706631.5268,
+      "AverageOrderValue": 3226.6279
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 4,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 68,
+      "TotalRevenue": 1001803.767,
+      "AverageOrderValue": 14732.4083
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 4,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 201,
+      "TotalRevenue": 632797.0314,
+      "AverageOrderValue": 3148.2439
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 5,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 72,
+      "TotalRevenue": 2393689.5232,
+      "AverageOrderValue": 33245.6878
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 5,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 221,
+      "TotalRevenue": 680913.2906,
+      "AverageOrderValue": 3081.0556
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 6,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 139,
+      "TotalRevenue": 3601190.7136,
+      "AverageOrderValue": 25907.8468
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 6,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 251,
+      "TotalRevenue": 498163.6436,
+      "AverageOrderValue": 1984.7157
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 7,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 111,
+      "TotalRevenue": 2885359.1991,
+      "AverageOrderValue": 25994.227
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 7,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 274,
+      "TotalRevenue": 532594.6708,
+      "AverageOrderValue": 1943.7761
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 8,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 73,
+      "TotalRevenue": 1802154.2126,
+      "AverageOrderValue": 24687.044
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 8,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 212,
+      "TotalRevenue": 373483.0054,
+      "AverageOrderValue": 1761.7122
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 9,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 133,
+      "TotalRevenue": 3053816.326,
+      "AverageOrderValue": 22961.025
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 9,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 219,
+      "TotalRevenue": 400335.6145,
+      "AverageOrderValue": 1828.0165
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 10,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 114,
+      "TotalRevenue": 2185213.2149,
+      "AverageOrderValue": 19168.5369
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 10,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 207,
+      "TotalRevenue": 358877.8907,
+      "AverageOrderValue": 1733.7096
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 11,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 65,
+      "TotalRevenue": 1317541.8334,
+      "AverageOrderValue": 20269.8743
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 11,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 318,
+      "TotalRevenue": 555160.1428,
+      "AverageOrderValue": 1745.7866
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 12,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 132,
+      "TotalRevenue": 2384846.5908,
+      "AverageOrderValue": 18067.0196
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 12,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 246,
+      "TotalRevenue": 444558.2281,
+      "AverageOrderValue": 1807.1472
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 1,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 106,
+      "TotalRevenue": 1563955.0808,
+      "AverageOrderValue": 14754.2932
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 1,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 294,
+      "TotalRevenue": 523917.3815,
+      "AverageOrderValue": 1782.0319
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 2,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 74,
+      "TotalRevenue": 1865278.434,
+      "AverageOrderValue": 25206.4653
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 2,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 251,
+      "TotalRevenue": 451643.7176,
+      "AverageOrderValue": 1799.3773
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 3,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 134,
+      "TotalRevenue": 2880752.6805,
+      "AverageOrderValue": 21498.1543
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 3,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 307,
+      "TotalRevenue": 531316.2871,
+      "AverageOrderValue": 1730.6719
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 4,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 102,
+      "TotalRevenue": 1987872.7063,
+      "AverageOrderValue": 19488.9481
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 4,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 326,
+      "TotalRevenue": 544393.206,
+      "AverageOrderValue": 1669.9178
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 5,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 95,
+      "TotalRevenue": 2667423.4773,
+      "AverageOrderValue": 28078.1418
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 5,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 333,
+      "TotalRevenue": 578200.2778,
+      "AverageOrderValue": 1736.3371
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 6,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 186,
+      "TotalRevenue": 4220928.0019,
+      "AverageOrderValue": 22693.1613
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 6,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 533,
+      "TotalRevenue": 860141.13,
+      "AverageOrderValue": 1613.7732
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 7,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 176,
+      "TotalRevenue": 4049215.0886,
+      "AverageOrderValue": 23006.9039
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 7,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 1564,
+      "TotalRevenue": 847138.65,
+      "AverageOrderValue": 541.6487
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 8,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 99,
+      "TotalRevenue": 2284056.6777,
+      "AverageOrderValue": 23071.2795
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 8,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 1690,
+      "TotalRevenue": 1049907.39,
+      "AverageOrderValue": 621.2469
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 9,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 179,
+      "TotalRevenue": 3486885.9354,
+      "AverageOrderValue": 19479.8096
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 9,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 1612,
+      "TotalRevenue": 1046022.77,
+      "AverageOrderValue": 648.8975
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 10,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 176,
+      "TotalRevenue": 3511220.3598,
+      "AverageOrderValue": 19950.1156
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 10,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 1792,
+      "TotalRevenue": 1284592.93,
+      "AverageOrderValue": 716.8487
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 11,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 96,
+      "TotalRevenue": 1668952.4657,
+      "AverageOrderValue": 17384.9215
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 11,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 2007,
+      "TotalRevenue": 1643177.78,
+      "AverageOrderValue": 818.7233
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 12,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 175,
+      "TotalRevenue": 2703810.8157,
+      "AverageOrderValue": 15450.3475
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 12,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 1875,
+      "TotalRevenue": 1371675.81,
+      "AverageOrderValue": 731.5604
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 1,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 175,
+      "TotalRevenue": 2738752.3914,
+      "AverageOrderValue": 15650.0136
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 1,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 1966,
+      "TotalRevenue": 1551065.56,
+      "AverageOrderValue": 788.9448
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 2,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 3,
+      "TotalRevenue": 3230.6456,
+      "AverageOrderValue": 1076.8818
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 2,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 1753,
+      "TotalRevenue": 1334494.39,
+      "AverageOrderValue": 761.2632
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 3,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 271,
+      "TotalRevenue": 5526352.182,
+      "AverageOrderValue": 20392.4434
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 3,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 2128,
+      "TotalRevenue": 1691178.91,
+      "AverageOrderValue": 794.7269
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 4,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 2,
+      "TotalRevenue": 1284.793,
+      "AverageOrderValue": 642.3965
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 4,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 2113,
+      "TotalRevenue": 1795889.13,
+      "AverageOrderValue": 849.9238
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 5,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 179,
+      "TotalRevenue": 3415479.0693,
+      "AverageOrderValue": 19080.8886
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 5,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 2232,
+      "TotalRevenue": 1951195.9,
+      "AverageOrderValue": 874.1917
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 6,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 939,
+      "TotalRevenue": 49005.84,
+      "AverageOrderValue": 52.1893
+    }
+  ],
+  "salesperson_coverage_by_channel": [
+    {
+      "OnlineOrderFlag": false,
+      "SalesOrders": 3806,
+      "OrdersWithSalesPerson": 3806,
+      "OrdersWithoutSalesPerson": 0,
+      "AverageOrderValue": 21147.5838
+    },
+    {
+      "OnlineOrderFlag": true,
+      "SalesOrders": 27659,
+      "OrdersWithSalesPerson": 0,
+      "OrdersWithoutSalesPerson": 27659,
+      "AverageOrderValue": 1061.4511
+    }
+  ],
+  "clean_monthly_sales": [
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 6,
+      "SalesOrders": 141,
+      "TotalRevenue": 458910.8248,
+      "AverageOrderValue": 3254.6867
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 7,
+      "SalesOrders": 231,
+      "TotalRevenue": 2044600.0034,
+      "AverageOrderValue": 8851.0822
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 8,
+      "SalesOrders": 250,
+      "TotalRevenue": 2495816.7335,
+      "AverageOrderValue": 9983.2669
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 9,
+      "SalesOrders": 157,
+      "TotalRevenue": 502073.8458,
+      "AverageOrderValue": 3197.9225
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 10,
+      "SalesOrders": 327,
+      "TotalRevenue": 4588761.816,
+      "AverageOrderValue": 14032.9107
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 11,
+      "SalesOrders": 230,
+      "TotalRevenue": 737839.8214,
+      "AverageOrderValue": 3207.9992
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 12,
+      "SalesOrders": 228,
+      "TotalRevenue": 1309863.2511,
+      "AverageOrderValue": 5745.0142
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 1,
+      "SalesOrders": 336,
+      "TotalRevenue": 3970627.279,
+      "AverageOrderValue": 11817.343
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 2,
+      "SalesOrders": 219,
+      "TotalRevenue": 1475426.91,
+      "AverageOrderValue": 6737.1091
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 3,
+      "SalesOrders": 304,
+      "TotalRevenue": 2975748.2385,
+      "AverageOrderValue": 9788.6455
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 4,
+      "SalesOrders": 269,
+      "TotalRevenue": 1634600.7984,
+      "AverageOrderValue": 6076.5828
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 5,
+      "SalesOrders": 293,
+      "TotalRevenue": 3074602.8138,
+      "AverageOrderValue": 10493.5249
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 6,
+      "SalesOrders": 390,
+      "TotalRevenue": 4099354.3572,
+      "AverageOrderValue": 10511.165
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 7,
+      "SalesOrders": 385,
+      "TotalRevenue": 3417953.8699,
+      "AverageOrderValue": 8877.8022
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 8,
+      "SalesOrders": 285,
+      "TotalRevenue": 2175637.218,
+      "AverageOrderValue": 7633.8148
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 9,
+      "SalesOrders": 352,
+      "TotalRevenue": 3454151.9405,
+      "AverageOrderValue": 9812.9316
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 10,
+      "SalesOrders": 321,
+      "TotalRevenue": 2544091.1056,
+      "AverageOrderValue": 7925.5174
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 11,
+      "SalesOrders": 383,
+      "TotalRevenue": 1872701.9762,
+      "AverageOrderValue": 4889.5612
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 12,
+      "SalesOrders": 378,
+      "TotalRevenue": 2829404.8189,
+      "AverageOrderValue": 7485.1979
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 1,
+      "SalesOrders": 400,
+      "TotalRevenue": 2087872.4623,
+      "AverageOrderValue": 5219.6811
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 2,
+      "SalesOrders": 325,
+      "TotalRevenue": 2316922.1516,
+      "AverageOrderValue": 7128.9912
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 3,
+      "SalesOrders": 441,
+      "TotalRevenue": 3412068.9676,
+      "AverageOrderValue": 7737.1178
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 4,
+      "SalesOrders": 428,
+      "TotalRevenue": 2532265.9123,
+      "AverageOrderValue": 5916.5091
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 5,
+      "SalesOrders": 428,
+      "TotalRevenue": 3245623.7551,
+      "AverageOrderValue": 7583.233
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 6,
+      "SalesOrders": 719,
+      "TotalRevenue": 5081069.1319,
+      "AverageOrderValue": 7066.8555
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 7,
+      "SalesOrders": 1740,
+      "TotalRevenue": 4896353.7386,
+      "AverageOrderValue": 2813.9964
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 8,
+      "SalesOrders": 1789,
+      "TotalRevenue": 3333964.0677,
+      "AverageOrderValue": 1863.5908
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 9,
+      "SalesOrders": 1791,
+      "TotalRevenue": 4532908.7054,
+      "AverageOrderValue": 2530.9373
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 10,
+      "SalesOrders": 1968,
+      "TotalRevenue": 4795813.2898,
+      "AverageOrderValue": 2436.8969
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 11,
+      "SalesOrders": 2103,
+      "TotalRevenue": 3312130.2457,
+      "AverageOrderValue": 1574.9549
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 12,
+      "SalesOrders": 2050,
+      "TotalRevenue": 4075486.6257,
+      "AverageOrderValue": 1988.0422
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 1,
+      "SalesOrders": 2141,
+      "TotalRevenue": 4289817.9514,
+      "AverageOrderValue": 2003.6515
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 2,
+      "SalesOrders": 1756,
+      "TotalRevenue": 1337725.0356,
+      "AverageOrderValue": 761.8024
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 3,
+      "SalesOrders": 2399,
+      "TotalRevenue": 7217531.092,
+      "AverageOrderValue": 3008.5581
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 4,
+      "SalesOrders": 2115,
+      "TotalRevenue": 1797173.923,
+      "AverageOrderValue": 849.7276
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 5,
+      "SalesOrders": 2411,
+      "TotalRevenue": 5366674.9693,
+      "AverageOrderValue": 2225.9124
+    }
+  ],
+  "monthly_channel_mix": [
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 6,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 141,
+      "TotalRevenue": 458910.8248,
+      "AverageOrderValue": 3254.6867,
+      "OrderSharePct": 100,
+      "RevenueSharePct": 100
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 7,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 75,
+      "TotalRevenue": 1538408.3122,
+      "AverageOrderValue": 20512.1108,
+      "OrderSharePct": 32.47,
+      "RevenueSharePct": 75.24
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 7,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 156,
+      "TotalRevenue": 506191.6912,
+      "AverageOrderValue": 3244.8185,
+      "OrderSharePct": 67.53,
+      "RevenueSharePct": 24.76
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 8,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 100,
+      "TotalRevenue": 2010618.0741,
+      "AverageOrderValue": 20106.1807,
+      "OrderSharePct": 40,
+      "RevenueSharePct": 80.56
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 8,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 150,
+      "TotalRevenue": 485198.6594,
+      "AverageOrderValue": 3234.6577,
+      "OrderSharePct": 60,
+      "RevenueSharePct": 19.44
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 9,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 157,
+      "TotalRevenue": 502073.8458,
+      "AverageOrderValue": 3197.9225,
+      "OrderSharePct": 100,
+      "RevenueSharePct": 100
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 10,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 153,
+      "TotalRevenue": 4027080.3402,
+      "AverageOrderValue": 26320.7865,
+      "OrderSharePct": 46.79,
+      "RevenueSharePct": 87.76
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 10,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 174,
+      "TotalRevenue": 561681.4758,
+      "AverageOrderValue": 3228.0544,
+      "OrderSharePct": 53.21,
+      "RevenueSharePct": 12.24
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 11,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 230,
+      "TotalRevenue": 737839.8214,
+      "AverageOrderValue": 3207.9992,
+      "OrderSharePct": 100,
+      "RevenueSharePct": 100
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 12,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 40,
+      "TotalRevenue": 713116.6943,
+      "AverageOrderValue": 17827.9173,
+      "OrderSharePct": 17.54,
+      "RevenueSharePct": 54.44
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 12,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 188,
+      "TotalRevenue": 596746.5568,
+      "AverageOrderValue": 3174.1838,
+      "OrderSharePct": 82.46,
+      "RevenueSharePct": 45.56
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 1,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 143,
+      "TotalRevenue": 3356069.344,
+      "AverageOrderValue": 23469.0163,
+      "OrderSharePct": 42.56,
+      "RevenueSharePct": 84.52
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 1,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 193,
+      "TotalRevenue": 614557.935,
+      "AverageOrderValue": 3184.238,
+      "OrderSharePct": 57.44,
+      "RevenueSharePct": 15.48
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 2,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 37,
+      "TotalRevenue": 882899.9424,
+      "AverageOrderValue": 23862.1606,
+      "OrderSharePct": 16.89,
+      "RevenueSharePct": 59.84
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 2,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 182,
+      "TotalRevenue": 592526.9676,
+      "AverageOrderValue": 3255.6426,
+      "OrderSharePct": 83.11,
+      "RevenueSharePct": 40.16
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 3,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 85,
+      "TotalRevenue": 2269116.7117,
+      "AverageOrderValue": 26695.4907,
+      "OrderSharePct": 27.96,
+      "RevenueSharePct": 76.25
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 3,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 219,
+      "TotalRevenue": 706631.5268,
+      "AverageOrderValue": 3226.6279,
+      "OrderSharePct": 72.04,
+      "RevenueSharePct": 23.75
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 4,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 68,
+      "TotalRevenue": 1001803.767,
+      "AverageOrderValue": 14732.4083,
+      "OrderSharePct": 25.28,
+      "RevenueSharePct": 61.29
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 4,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 201,
+      "TotalRevenue": 632797.0314,
+      "AverageOrderValue": 3148.2439,
+      "OrderSharePct": 74.72,
+      "RevenueSharePct": 38.71
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 5,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 72,
+      "TotalRevenue": 2393689.5232,
+      "AverageOrderValue": 33245.6878,
+      "OrderSharePct": 24.57,
+      "RevenueSharePct": 77.85
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 5,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 221,
+      "TotalRevenue": 680913.2906,
+      "AverageOrderValue": 3081.0556,
+      "OrderSharePct": 75.43,
+      "RevenueSharePct": 22.15
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 6,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 139,
+      "TotalRevenue": 3601190.7136,
+      "AverageOrderValue": 25907.8468,
+      "OrderSharePct": 35.64,
+      "RevenueSharePct": 87.85
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 6,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 251,
+      "TotalRevenue": 498163.6436,
+      "AverageOrderValue": 1984.7157,
+      "OrderSharePct": 64.36,
+      "RevenueSharePct": 12.15
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 7,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 111,
+      "TotalRevenue": 2885359.1991,
+      "AverageOrderValue": 25994.227,
+      "OrderSharePct": 28.83,
+      "RevenueSharePct": 84.42
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 7,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 274,
+      "TotalRevenue": 532594.6708,
+      "AverageOrderValue": 1943.7761,
+      "OrderSharePct": 71.17,
+      "RevenueSharePct": 15.58
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 8,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 73,
+      "TotalRevenue": 1802154.2126,
+      "AverageOrderValue": 24687.044,
+      "OrderSharePct": 25.61,
+      "RevenueSharePct": 82.83
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 8,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 212,
+      "TotalRevenue": 373483.0054,
+      "AverageOrderValue": 1761.7122,
+      "OrderSharePct": 74.39,
+      "RevenueSharePct": 17.17
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 9,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 133,
+      "TotalRevenue": 3053816.326,
+      "AverageOrderValue": 22961.025,
+      "OrderSharePct": 37.78,
+      "RevenueSharePct": 88.41
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 9,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 219,
+      "TotalRevenue": 400335.6145,
+      "AverageOrderValue": 1828.0165,
+      "OrderSharePct": 62.22,
+      "RevenueSharePct": 11.59
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 10,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 114,
+      "TotalRevenue": 2185213.2149,
+      "AverageOrderValue": 19168.5369,
+      "OrderSharePct": 35.51,
+      "RevenueSharePct": 85.89
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 10,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 207,
+      "TotalRevenue": 358877.8907,
+      "AverageOrderValue": 1733.7096,
+      "OrderSharePct": 64.49,
+      "RevenueSharePct": 14.11
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 11,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 65,
+      "TotalRevenue": 1317541.8334,
+      "AverageOrderValue": 20269.8743,
+      "OrderSharePct": 16.97,
+      "RevenueSharePct": 70.36
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 11,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 318,
+      "TotalRevenue": 555160.1428,
+      "AverageOrderValue": 1745.7866,
+      "OrderSharePct": 83.03,
+      "RevenueSharePct": 29.64
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 12,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 132,
+      "TotalRevenue": 2384846.5908,
+      "AverageOrderValue": 18067.0196,
+      "OrderSharePct": 34.92,
+      "RevenueSharePct": 84.29
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 12,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 246,
+      "TotalRevenue": 444558.2281,
+      "AverageOrderValue": 1807.1472,
+      "OrderSharePct": 65.08,
+      "RevenueSharePct": 15.71
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 1,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 106,
+      "TotalRevenue": 1563955.0808,
+      "AverageOrderValue": 14754.2932,
+      "OrderSharePct": 26.5,
+      "RevenueSharePct": 74.91
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 1,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 294,
+      "TotalRevenue": 523917.3815,
+      "AverageOrderValue": 1782.0319,
+      "OrderSharePct": 73.5,
+      "RevenueSharePct": 25.09
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 2,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 74,
+      "TotalRevenue": 1865278.434,
+      "AverageOrderValue": 25206.4653,
+      "OrderSharePct": 22.77,
+      "RevenueSharePct": 80.51
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 2,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 251,
+      "TotalRevenue": 451643.7176,
+      "AverageOrderValue": 1799.3773,
+      "OrderSharePct": 77.23,
+      "RevenueSharePct": 19.49
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 3,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 134,
+      "TotalRevenue": 2880752.6805,
+      "AverageOrderValue": 21498.1543,
+      "OrderSharePct": 30.39,
+      "RevenueSharePct": 84.43
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 3,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 307,
+      "TotalRevenue": 531316.2871,
+      "AverageOrderValue": 1730.6719,
+      "OrderSharePct": 69.61,
+      "RevenueSharePct": 15.57
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 4,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 102,
+      "TotalRevenue": 1987872.7063,
+      "AverageOrderValue": 19488.9481,
+      "OrderSharePct": 23.83,
+      "RevenueSharePct": 78.5
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 4,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 326,
+      "TotalRevenue": 544393.206,
+      "AverageOrderValue": 1669.9178,
+      "OrderSharePct": 76.17,
+      "RevenueSharePct": 21.5
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 5,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 95,
+      "TotalRevenue": 2667423.4773,
+      "AverageOrderValue": 28078.1418,
+      "OrderSharePct": 22.2,
+      "RevenueSharePct": 82.19
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 5,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 333,
+      "TotalRevenue": 578200.2778,
+      "AverageOrderValue": 1736.3371,
+      "OrderSharePct": 77.8,
+      "RevenueSharePct": 17.81
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 6,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 186,
+      "TotalRevenue": 4220928.0019,
+      "AverageOrderValue": 22693.1613,
+      "OrderSharePct": 25.87,
+      "RevenueSharePct": 83.07
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 6,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 533,
+      "TotalRevenue": 860141.13,
+      "AverageOrderValue": 1613.7732,
+      "OrderSharePct": 74.13,
+      "RevenueSharePct": 16.93
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 7,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 176,
+      "TotalRevenue": 4049215.0886,
+      "AverageOrderValue": 23006.9039,
+      "OrderSharePct": 10.11,
+      "RevenueSharePct": 82.7
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 7,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 1564,
+      "TotalRevenue": 847138.65,
+      "AverageOrderValue": 541.6487,
+      "OrderSharePct": 89.89,
+      "RevenueSharePct": 17.3
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 8,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 99,
+      "TotalRevenue": 2284056.6777,
+      "AverageOrderValue": 23071.2795,
+      "OrderSharePct": 5.53,
+      "RevenueSharePct": 68.51
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 8,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 1690,
+      "TotalRevenue": 1049907.39,
+      "AverageOrderValue": 621.2469,
+      "OrderSharePct": 94.47,
+      "RevenueSharePct": 31.49
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 9,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 179,
+      "TotalRevenue": 3486885.9354,
+      "AverageOrderValue": 19479.8096,
+      "OrderSharePct": 9.99,
+      "RevenueSharePct": 76.92
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 9,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 1612,
+      "TotalRevenue": 1046022.77,
+      "AverageOrderValue": 648.8975,
+      "OrderSharePct": 90.01,
+      "RevenueSharePct": 23.08
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 10,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 176,
+      "TotalRevenue": 3511220.3598,
+      "AverageOrderValue": 19950.1156,
+      "OrderSharePct": 8.94,
+      "RevenueSharePct": 73.21
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 10,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 1792,
+      "TotalRevenue": 1284592.93,
+      "AverageOrderValue": 716.8487,
+      "OrderSharePct": 91.06,
+      "RevenueSharePct": 26.79
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 11,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 96,
+      "TotalRevenue": 1668952.4657,
+      "AverageOrderValue": 17384.9215,
+      "OrderSharePct": 4.56,
+      "RevenueSharePct": 50.39
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 11,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 2007,
+      "TotalRevenue": 1643177.78,
+      "AverageOrderValue": 818.7233,
+      "OrderSharePct": 95.44,
+      "RevenueSharePct": 49.61
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 12,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 175,
+      "TotalRevenue": 2703810.8157,
+      "AverageOrderValue": 15450.3475,
+      "OrderSharePct": 8.54,
+      "RevenueSharePct": 66.34
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 12,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 1875,
+      "TotalRevenue": 1371675.81,
+      "AverageOrderValue": 731.5604,
+      "OrderSharePct": 91.46,
+      "RevenueSharePct": 33.66
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 1,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 175,
+      "TotalRevenue": 2738752.3914,
+      "AverageOrderValue": 15650.0136,
+      "OrderSharePct": 8.17,
+      "RevenueSharePct": 63.84
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 1,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 1966,
+      "TotalRevenue": 1551065.56,
+      "AverageOrderValue": 788.9448,
+      "OrderSharePct": 91.83,
+      "RevenueSharePct": 36.16
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 2,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 3,
+      "TotalRevenue": 3230.6456,
+      "AverageOrderValue": 1076.8818,
+      "OrderSharePct": 0.17,
+      "RevenueSharePct": 0.24
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 2,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 1753,
+      "TotalRevenue": 1334494.39,
+      "AverageOrderValue": 761.2632,
+      "OrderSharePct": 99.83,
+      "RevenueSharePct": 99.76
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 3,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 271,
+      "TotalRevenue": 5526352.182,
+      "AverageOrderValue": 20392.4434,
+      "OrderSharePct": 11.3,
+      "RevenueSharePct": 76.57
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 3,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 2128,
+      "TotalRevenue": 1691178.91,
+      "AverageOrderValue": 794.7269,
+      "OrderSharePct": 88.7,
+      "RevenueSharePct": 23.43
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 4,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 2,
+      "TotalRevenue": 1284.793,
+      "AverageOrderValue": 642.3965,
+      "OrderSharePct": 0.09,
+      "RevenueSharePct": 0.07
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 4,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 2113,
+      "TotalRevenue": 1795889.13,
+      "AverageOrderValue": 849.9238,
+      "OrderSharePct": 99.91,
+      "RevenueSharePct": 99.93
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 5,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 179,
+      "TotalRevenue": 3415479.0693,
+      "AverageOrderValue": 19080.8886,
+      "OrderSharePct": 7.42,
+      "RevenueSharePct": 63.64
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 5,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 2232,
+      "TotalRevenue": 1951195.9,
+      "AverageOrderValue": 874.1917,
+      "OrderSharePct": 92.58,
+      "RevenueSharePct": 36.36
+    }
+  ],
+  "yoy_monthly_by_channel": [
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 6,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 141,
+      "TotalRevenue": 458910.8248,
+      "AverageOrderValue": 3254.6867
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 7,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 75,
+      "TotalRevenue": 1538408.3122,
+      "AverageOrderValue": 20512.1108
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 7,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 156,
+      "TotalRevenue": 506191.6912,
+      "AverageOrderValue": 3244.8185
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 8,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 100,
+      "TotalRevenue": 2010618.0741,
+      "AverageOrderValue": 20106.1807
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 8,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 150,
+      "TotalRevenue": 485198.6594,
+      "AverageOrderValue": 3234.6577
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 9,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 157,
+      "TotalRevenue": 502073.8458,
+      "AverageOrderValue": 3197.9225
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 10,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 153,
+      "TotalRevenue": 4027080.3402,
+      "AverageOrderValue": 26320.7865
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 10,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 174,
+      "TotalRevenue": 561681.4758,
+      "AverageOrderValue": 3228.0544
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 11,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 230,
+      "TotalRevenue": 737839.8214,
+      "AverageOrderValue": 3207.9992
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 12,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 40,
+      "TotalRevenue": 713116.6943,
+      "AverageOrderValue": 17827.9173
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 12,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 188,
+      "TotalRevenue": 596746.5568,
+      "AverageOrderValue": 3174.1838
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 1,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 143,
+      "TotalRevenue": 3356069.344,
+      "AverageOrderValue": 23469.0163
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 1,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 193,
+      "TotalRevenue": 614557.935,
+      "AverageOrderValue": 3184.238
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 2,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 37,
+      "TotalRevenue": 882899.9424,
+      "AverageOrderValue": 23862.1606
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 2,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 182,
+      "TotalRevenue": 592526.9676,
+      "AverageOrderValue": 3255.6426
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 3,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 85,
+      "TotalRevenue": 2269116.7117,
+      "AverageOrderValue": 26695.4907
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 3,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 219,
+      "TotalRevenue": 706631.5268,
+      "AverageOrderValue": 3226.6279
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 4,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 68,
+      "TotalRevenue": 1001803.767,
+      "AverageOrderValue": 14732.4083
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 4,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 201,
+      "TotalRevenue": 632797.0314,
+      "AverageOrderValue": 3148.2439
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 5,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 72,
+      "TotalRevenue": 2393689.5232,
+      "AverageOrderValue": 33245.6878
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 5,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 221,
+      "TotalRevenue": 680913.2906,
+      "AverageOrderValue": 3081.0556
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 6,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 139,
+      "TotalRevenue": 3601190.7136,
+      "AverageOrderValue": 25907.8468
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 6,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 251,
+      "PriorYearSalesOrders": 141,
+      "TotalRevenue": 498163.6436,
+      "PriorYearRevenue": 458910.8248,
+      "AverageOrderValue": 1984.7157,
+      "PriorYearAverageOrderValue": 3254.6867,
+      "SalesOrderChange": 110,
+      "SalesOrderChangePct": 78.01,
+      "RevenueChange": 39252.8188,
+      "RevenueChangePct": 8.55,
+      "AverageOrderValueChange": -1269.971,
+      "AverageOrderValueChangePct": -39.02
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 7,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 111,
+      "PriorYearSalesOrders": 75,
+      "TotalRevenue": 2885359.1991,
+      "PriorYearRevenue": 1538408.3122,
+      "AverageOrderValue": 25994.227,
+      "PriorYearAverageOrderValue": 20512.1108,
+      "SalesOrderChange": 36,
+      "SalesOrderChangePct": 48,
+      "RevenueChange": 1346950.8869,
+      "RevenueChangePct": 87.55,
+      "AverageOrderValueChange": 5482.1162,
+      "AverageOrderValueChangePct": 26.73
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 7,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 274,
+      "PriorYearSalesOrders": 156,
+      "TotalRevenue": 532594.6708,
+      "PriorYearRevenue": 506191.6912,
+      "AverageOrderValue": 1943.7761,
+      "PriorYearAverageOrderValue": 3244.8185,
+      "SalesOrderChange": 118,
+      "SalesOrderChangePct": 75.64,
+      "RevenueChange": 26402.9796,
+      "RevenueChangePct": 5.22,
+      "AverageOrderValueChange": -1301.0424,
+      "AverageOrderValueChangePct": -40.1
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 8,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 73,
+      "PriorYearSalesOrders": 100,
+      "TotalRevenue": 1802154.2126,
+      "PriorYearRevenue": 2010618.0741,
+      "AverageOrderValue": 24687.044,
+      "PriorYearAverageOrderValue": 20106.1807,
+      "SalesOrderChange": -27,
+      "SalesOrderChangePct": -27,
+      "RevenueChange": -208463.8615,
+      "RevenueChangePct": -10.37,
+      "AverageOrderValueChange": 4580.8633,
+      "AverageOrderValueChangePct": 22.78
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 8,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 212,
+      "PriorYearSalesOrders": 150,
+      "TotalRevenue": 373483.0054,
+      "PriorYearRevenue": 485198.6594,
+      "AverageOrderValue": 1761.7122,
+      "PriorYearAverageOrderValue": 3234.6577,
+      "SalesOrderChange": 62,
+      "SalesOrderChangePct": 41.33,
+      "RevenueChange": -111715.654,
+      "RevenueChangePct": -23.02,
+      "AverageOrderValueChange": -1472.9455,
+      "AverageOrderValueChangePct": -45.54
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 9,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 133,
+      "TotalRevenue": 3053816.326,
+      "AverageOrderValue": 22961.025
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 9,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 219,
+      "PriorYearSalesOrders": 157,
+      "TotalRevenue": 400335.6145,
+      "PriorYearRevenue": 502073.8458,
+      "AverageOrderValue": 1828.0165,
+      "PriorYearAverageOrderValue": 3197.9225,
+      "SalesOrderChange": 62,
+      "SalesOrderChangePct": 39.49,
+      "RevenueChange": -101738.2313,
+      "RevenueChangePct": -20.26,
+      "AverageOrderValueChange": -1369.906,
+      "AverageOrderValueChangePct": -42.84
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 10,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 114,
+      "PriorYearSalesOrders": 153,
+      "TotalRevenue": 2185213.2149,
+      "PriorYearRevenue": 4027080.3402,
+      "AverageOrderValue": 19168.5369,
+      "PriorYearAverageOrderValue": 26320.7865,
+      "SalesOrderChange": -39,
+      "SalesOrderChangePct": -25.49,
+      "RevenueChange": -1841867.1253,
+      "RevenueChangePct": -45.74,
+      "AverageOrderValueChange": -7152.2496,
+      "AverageOrderValueChangePct": -27.17
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 10,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 207,
+      "PriorYearSalesOrders": 174,
+      "TotalRevenue": 358877.8907,
+      "PriorYearRevenue": 561681.4758,
+      "AverageOrderValue": 1733.7096,
+      "PriorYearAverageOrderValue": 3228.0544,
+      "SalesOrderChange": 33,
+      "SalesOrderChangePct": 18.97,
+      "RevenueChange": -202803.5851,
+      "RevenueChangePct": -36.11,
+      "AverageOrderValueChange": -1494.3448,
+      "AverageOrderValueChangePct": -46.29
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 11,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 65,
+      "TotalRevenue": 1317541.8334,
+      "AverageOrderValue": 20269.8743
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 11,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 318,
+      "PriorYearSalesOrders": 230,
+      "TotalRevenue": 555160.1428,
+      "PriorYearRevenue": 737839.8214,
+      "AverageOrderValue": 1745.7866,
+      "PriorYearAverageOrderValue": 3207.9992,
+      "SalesOrderChange": 88,
+      "SalesOrderChangePct": 38.26,
+      "RevenueChange": -182679.6786,
+      "RevenueChangePct": -24.76,
+      "AverageOrderValueChange": -1462.2126,
+      "AverageOrderValueChangePct": -45.58
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 12,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 132,
+      "PriorYearSalesOrders": 40,
+      "TotalRevenue": 2384846.5908,
+      "PriorYearRevenue": 713116.6943,
+      "AverageOrderValue": 18067.0196,
+      "PriorYearAverageOrderValue": 17827.9173,
+      "SalesOrderChange": 92,
+      "SalesOrderChangePct": 230,
+      "RevenueChange": 1671729.8965,
+      "RevenueChangePct": 234.43,
+      "AverageOrderValueChange": 239.1023,
+      "AverageOrderValueChangePct": 1.34
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 12,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 246,
+      "PriorYearSalesOrders": 188,
+      "TotalRevenue": 444558.2281,
+      "PriorYearRevenue": 596746.5568,
+      "AverageOrderValue": 1807.1472,
+      "PriorYearAverageOrderValue": 3174.1838,
+      "SalesOrderChange": 58,
+      "SalesOrderChangePct": 30.85,
+      "RevenueChange": -152188.3287,
+      "RevenueChangePct": -25.5,
+      "AverageOrderValueChange": -1367.0366,
+      "AverageOrderValueChangePct": -43.07
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 1,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 106,
+      "PriorYearSalesOrders": 143,
+      "TotalRevenue": 1563955.0808,
+      "PriorYearRevenue": 3356069.344,
+      "AverageOrderValue": 14754.2932,
+      "PriorYearAverageOrderValue": 23469.0163,
+      "SalesOrderChange": -37,
+      "SalesOrderChangePct": -25.87,
+      "RevenueChange": -1792114.2632,
+      "RevenueChangePct": -53.4,
+      "AverageOrderValueChange": -8714.7231,
+      "AverageOrderValueChangePct": -37.13
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 1,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 294,
+      "PriorYearSalesOrders": 193,
+      "TotalRevenue": 523917.3815,
+      "PriorYearRevenue": 614557.935,
+      "AverageOrderValue": 1782.0319,
+      "PriorYearAverageOrderValue": 3184.238,
+      "SalesOrderChange": 101,
+      "SalesOrderChangePct": 52.33,
+      "RevenueChange": -90640.5535,
+      "RevenueChangePct": -14.75,
+      "AverageOrderValueChange": -1402.2061,
+      "AverageOrderValueChangePct": -44.04
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 2,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 74,
+      "PriorYearSalesOrders": 37,
+      "TotalRevenue": 1865278.434,
+      "PriorYearRevenue": 882899.9424,
+      "AverageOrderValue": 25206.4653,
+      "PriorYearAverageOrderValue": 23862.1606,
+      "SalesOrderChange": 37,
+      "SalesOrderChangePct": 100,
+      "RevenueChange": 982378.4916,
+      "RevenueChangePct": 111.27,
+      "AverageOrderValueChange": 1344.3047,
+      "AverageOrderValueChangePct": 5.63
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 2,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 251,
+      "PriorYearSalesOrders": 182,
+      "TotalRevenue": 451643.7176,
+      "PriorYearRevenue": 592526.9676,
+      "AverageOrderValue": 1799.3773,
+      "PriorYearAverageOrderValue": 3255.6426,
+      "SalesOrderChange": 69,
+      "SalesOrderChangePct": 37.91,
+      "RevenueChange": -140883.25,
+      "RevenueChangePct": -23.78,
+      "AverageOrderValueChange": -1456.2653,
+      "AverageOrderValueChangePct": -44.73
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 3,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 134,
+      "PriorYearSalesOrders": 85,
+      "TotalRevenue": 2880752.6805,
+      "PriorYearRevenue": 2269116.7117,
+      "AverageOrderValue": 21498.1543,
+      "PriorYearAverageOrderValue": 26695.4907,
+      "SalesOrderChange": 49,
+      "SalesOrderChangePct": 57.65,
+      "RevenueChange": 611635.9688,
+      "RevenueChangePct": 26.95,
+      "AverageOrderValueChange": -5197.3364,
+      "AverageOrderValueChangePct": -19.47
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 3,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 307,
+      "PriorYearSalesOrders": 219,
+      "TotalRevenue": 531316.2871,
+      "PriorYearRevenue": 706631.5268,
+      "AverageOrderValue": 1730.6719,
+      "PriorYearAverageOrderValue": 3226.6279,
+      "SalesOrderChange": 88,
+      "SalesOrderChangePct": 40.18,
+      "RevenueChange": -175315.2397,
+      "RevenueChangePct": -24.81,
+      "AverageOrderValueChange": -1495.956,
+      "AverageOrderValueChangePct": -46.36
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 4,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 102,
+      "PriorYearSalesOrders": 68,
+      "TotalRevenue": 1987872.7063,
+      "PriorYearRevenue": 1001803.767,
+      "AverageOrderValue": 19488.9481,
+      "PriorYearAverageOrderValue": 14732.4083,
+      "SalesOrderChange": 34,
+      "SalesOrderChangePct": 50,
+      "RevenueChange": 986068.9393,
+      "RevenueChangePct": 98.43,
+      "AverageOrderValueChange": 4756.5398,
+      "AverageOrderValueChangePct": 32.29
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 4,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 326,
+      "PriorYearSalesOrders": 201,
+      "TotalRevenue": 544393.206,
+      "PriorYearRevenue": 632797.0314,
+      "AverageOrderValue": 1669.9178,
+      "PriorYearAverageOrderValue": 3148.2439,
+      "SalesOrderChange": 125,
+      "SalesOrderChangePct": 62.19,
+      "RevenueChange": -88403.8254,
+      "RevenueChangePct": -13.97,
+      "AverageOrderValueChange": -1478.3261,
+      "AverageOrderValueChangePct": -46.96
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 5,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 95,
+      "PriorYearSalesOrders": 72,
+      "TotalRevenue": 2667423.4773,
+      "PriorYearRevenue": 2393689.5232,
+      "AverageOrderValue": 28078.1418,
+      "PriorYearAverageOrderValue": 33245.6878,
+      "SalesOrderChange": 23,
+      "SalesOrderChangePct": 31.94,
+      "RevenueChange": 273733.9541,
+      "RevenueChangePct": 11.44,
+      "AverageOrderValueChange": -5167.546,
+      "AverageOrderValueChangePct": -15.54
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 5,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 333,
+      "PriorYearSalesOrders": 221,
+      "TotalRevenue": 578200.2778,
+      "PriorYearRevenue": 680913.2906,
+      "AverageOrderValue": 1736.3371,
+      "PriorYearAverageOrderValue": 3081.0556,
+      "SalesOrderChange": 112,
+      "SalesOrderChangePct": 50.68,
+      "RevenueChange": -102713.0128,
+      "RevenueChangePct": -15.08,
+      "AverageOrderValueChange": -1344.7185,
+      "AverageOrderValueChangePct": -43.64
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 6,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 186,
+      "PriorYearSalesOrders": 139,
+      "TotalRevenue": 4220928.0019,
+      "PriorYearRevenue": 3601190.7136,
+      "AverageOrderValue": 22693.1613,
+      "PriorYearAverageOrderValue": 25907.8468,
+      "SalesOrderChange": 47,
+      "SalesOrderChangePct": 33.81,
+      "RevenueChange": 619737.2883,
+      "RevenueChangePct": 17.21,
+      "AverageOrderValueChange": -3214.6855,
+      "AverageOrderValueChangePct": -12.41
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 6,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 533,
+      "PriorYearSalesOrders": 251,
+      "TotalRevenue": 860141.13,
+      "PriorYearRevenue": 498163.6436,
+      "AverageOrderValue": 1613.7732,
+      "PriorYearAverageOrderValue": 1984.7157,
+      "SalesOrderChange": 282,
+      "SalesOrderChangePct": 112.35,
+      "RevenueChange": 361977.4864,
+      "RevenueChangePct": 72.66,
+      "AverageOrderValueChange": -370.9425,
+      "AverageOrderValueChangePct": -18.69
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 7,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 176,
+      "PriorYearSalesOrders": 111,
+      "TotalRevenue": 4049215.0886,
+      "PriorYearRevenue": 2885359.1991,
+      "AverageOrderValue": 23006.9039,
+      "PriorYearAverageOrderValue": 25994.227,
+      "SalesOrderChange": 65,
+      "SalesOrderChangePct": 58.56,
+      "RevenueChange": 1163855.8895,
+      "RevenueChangePct": 40.34,
+      "AverageOrderValueChange": -2987.3231,
+      "AverageOrderValueChangePct": -11.49
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 7,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 1564,
+      "PriorYearSalesOrders": 274,
+      "TotalRevenue": 847138.65,
+      "PriorYearRevenue": 532594.6708,
+      "AverageOrderValue": 541.6487,
+      "PriorYearAverageOrderValue": 1943.7761,
+      "SalesOrderChange": 1290,
+      "SalesOrderChangePct": 470.8,
+      "RevenueChange": 314543.9792,
+      "RevenueChangePct": 59.06,
+      "AverageOrderValueChange": -1402.1274,
+      "AverageOrderValueChangePct": -72.13
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 8,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 99,
+      "PriorYearSalesOrders": 73,
+      "TotalRevenue": 2284056.6777,
+      "PriorYearRevenue": 1802154.2126,
+      "AverageOrderValue": 23071.2795,
+      "PriorYearAverageOrderValue": 24687.044,
+      "SalesOrderChange": 26,
+      "SalesOrderChangePct": 35.62,
+      "RevenueChange": 481902.4651,
+      "RevenueChangePct": 26.74,
+      "AverageOrderValueChange": -1615.7645,
+      "AverageOrderValueChangePct": -6.54
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 8,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 1690,
+      "PriorYearSalesOrders": 212,
+      "TotalRevenue": 1049907.39,
+      "PriorYearRevenue": 373483.0054,
+      "AverageOrderValue": 621.2469,
+      "PriorYearAverageOrderValue": 1761.7122,
+      "SalesOrderChange": 1478,
+      "SalesOrderChangePct": 697.17,
+      "RevenueChange": 676424.3846,
+      "RevenueChangePct": 181.11,
+      "AverageOrderValueChange": -1140.4653,
+      "AverageOrderValueChangePct": -64.74
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 9,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 179,
+      "PriorYearSalesOrders": 133,
+      "TotalRevenue": 3486885.9354,
+      "PriorYearRevenue": 3053816.326,
+      "AverageOrderValue": 19479.8096,
+      "PriorYearAverageOrderValue": 22961.025,
+      "SalesOrderChange": 46,
+      "SalesOrderChangePct": 34.59,
+      "RevenueChange": 433069.6094,
+      "RevenueChangePct": 14.18,
+      "AverageOrderValueChange": -3481.2154,
+      "AverageOrderValueChangePct": -15.16
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 9,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 1612,
+      "PriorYearSalesOrders": 219,
+      "TotalRevenue": 1046022.77,
+      "PriorYearRevenue": 400335.6145,
+      "AverageOrderValue": 648.8975,
+      "PriorYearAverageOrderValue": 1828.0165,
+      "SalesOrderChange": 1393,
+      "SalesOrderChangePct": 636.07,
+      "RevenueChange": 645687.1555,
+      "RevenueChangePct": 161.29,
+      "AverageOrderValueChange": -1179.119,
+      "AverageOrderValueChangePct": -64.5
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 10,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 176,
+      "PriorYearSalesOrders": 114,
+      "TotalRevenue": 3511220.3598,
+      "PriorYearRevenue": 2185213.2149,
+      "AverageOrderValue": 19950.1156,
+      "PriorYearAverageOrderValue": 19168.5369,
+      "SalesOrderChange": 62,
+      "SalesOrderChangePct": 54.39,
+      "RevenueChange": 1326007.1449,
+      "RevenueChangePct": 60.68,
+      "AverageOrderValueChange": 781.5787,
+      "AverageOrderValueChangePct": 4.08
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 10,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 1792,
+      "PriorYearSalesOrders": 207,
+      "TotalRevenue": 1284592.93,
+      "PriorYearRevenue": 358877.8907,
+      "AverageOrderValue": 716.8487,
+      "PriorYearAverageOrderValue": 1733.7096,
+      "SalesOrderChange": 1585,
+      "SalesOrderChangePct": 765.7,
+      "RevenueChange": 925715.0393,
+      "RevenueChangePct": 257.95,
+      "AverageOrderValueChange": -1016.8609,
+      "AverageOrderValueChangePct": -58.65
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 11,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 96,
+      "PriorYearSalesOrders": 65,
+      "TotalRevenue": 1668952.4657,
+      "PriorYearRevenue": 1317541.8334,
+      "AverageOrderValue": 17384.9215,
+      "PriorYearAverageOrderValue": 20269.8743,
+      "SalesOrderChange": 31,
+      "SalesOrderChangePct": 47.69,
+      "RevenueChange": 351410.6323,
+      "RevenueChangePct": 26.67,
+      "AverageOrderValueChange": -2884.9528,
+      "AverageOrderValueChangePct": -14.23
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 11,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 2007,
+      "PriorYearSalesOrders": 318,
+      "TotalRevenue": 1643177.78,
+      "PriorYearRevenue": 555160.1428,
+      "AverageOrderValue": 818.7233,
+      "PriorYearAverageOrderValue": 1745.7866,
+      "SalesOrderChange": 1689,
+      "SalesOrderChangePct": 531.13,
+      "RevenueChange": 1088017.6372,
+      "RevenueChangePct": 195.98,
+      "AverageOrderValueChange": -927.0633,
+      "AverageOrderValueChangePct": -53.1
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 12,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 175,
+      "PriorYearSalesOrders": 132,
+      "TotalRevenue": 2703810.8157,
+      "PriorYearRevenue": 2384846.5908,
+      "AverageOrderValue": 15450.3475,
+      "PriorYearAverageOrderValue": 18067.0196,
+      "SalesOrderChange": 43,
+      "SalesOrderChangePct": 32.58,
+      "RevenueChange": 318964.2249,
+      "RevenueChangePct": 13.37,
+      "AverageOrderValueChange": -2616.6721,
+      "AverageOrderValueChangePct": -14.48
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 12,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 1875,
+      "PriorYearSalesOrders": 246,
+      "TotalRevenue": 1371675.81,
+      "PriorYearRevenue": 444558.2281,
+      "AverageOrderValue": 731.5604,
+      "PriorYearAverageOrderValue": 1807.1472,
+      "SalesOrderChange": 1629,
+      "SalesOrderChangePct": 662.2,
+      "RevenueChange": 927117.5819,
+      "RevenueChangePct": 208.55,
+      "AverageOrderValueChange": -1075.5868,
+      "AverageOrderValueChangePct": -59.52
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 1,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 175,
+      "PriorYearSalesOrders": 106,
+      "TotalRevenue": 2738752.3914,
+      "PriorYearRevenue": 1563955.0808,
+      "AverageOrderValue": 15650.0136,
+      "PriorYearAverageOrderValue": 14754.2932,
+      "SalesOrderChange": 69,
+      "SalesOrderChangePct": 65.09,
+      "RevenueChange": 1174797.3106,
+      "RevenueChangePct": 75.12,
+      "AverageOrderValueChange": 895.7204,
+      "AverageOrderValueChangePct": 6.07
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 1,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 1966,
+      "PriorYearSalesOrders": 294,
+      "TotalRevenue": 1551065.56,
+      "PriorYearRevenue": 523917.3815,
+      "AverageOrderValue": 788.9448,
+      "PriorYearAverageOrderValue": 1782.0319,
+      "SalesOrderChange": 1672,
+      "SalesOrderChangePct": 568.71,
+      "RevenueChange": 1027148.1785,
+      "RevenueChangePct": 196.05,
+      "AverageOrderValueChange": -993.0871,
+      "AverageOrderValueChangePct": -55.73
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 2,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 3,
+      "PriorYearSalesOrders": 74,
+      "TotalRevenue": 3230.6456,
+      "PriorYearRevenue": 1865278.434,
+      "AverageOrderValue": 1076.8818,
+      "PriorYearAverageOrderValue": 25206.4653,
+      "SalesOrderChange": -71,
+      "SalesOrderChangePct": -95.95,
+      "RevenueChange": -1862047.7884,
+      "RevenueChangePct": -99.83,
+      "AverageOrderValueChange": -24129.5835,
+      "AverageOrderValueChangePct": -95.73
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 2,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 1753,
+      "PriorYearSalesOrders": 251,
+      "TotalRevenue": 1334494.39,
+      "PriorYearRevenue": 451643.7176,
+      "AverageOrderValue": 761.2632,
+      "PriorYearAverageOrderValue": 1799.3773,
+      "SalesOrderChange": 1502,
+      "SalesOrderChangePct": 598.41,
+      "RevenueChange": 882850.6724,
+      "RevenueChangePct": 195.48,
+      "AverageOrderValueChange": -1038.1141,
+      "AverageOrderValueChangePct": -57.69
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 3,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 271,
+      "PriorYearSalesOrders": 134,
+      "TotalRevenue": 5526352.182,
+      "PriorYearRevenue": 2880752.6805,
+      "AverageOrderValue": 20392.4434,
+      "PriorYearAverageOrderValue": 21498.1543,
+      "SalesOrderChange": 137,
+      "SalesOrderChangePct": 102.24,
+      "RevenueChange": 2645599.5015,
+      "RevenueChangePct": 91.84,
+      "AverageOrderValueChange": -1105.7109,
+      "AverageOrderValueChangePct": -5.14
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 3,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 2128,
+      "PriorYearSalesOrders": 307,
+      "TotalRevenue": 1691178.91,
+      "PriorYearRevenue": 531316.2871,
+      "AverageOrderValue": 794.7269,
+      "PriorYearAverageOrderValue": 1730.6719,
+      "SalesOrderChange": 1821,
+      "SalesOrderChangePct": 593.16,
+      "RevenueChange": 1159862.6229,
+      "RevenueChangePct": 218.3,
+      "AverageOrderValueChange": -935.945,
+      "AverageOrderValueChangePct": -54.08
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 4,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 2,
+      "PriorYearSalesOrders": 102,
+      "TotalRevenue": 1284.793,
+      "PriorYearRevenue": 1987872.7063,
+      "AverageOrderValue": 642.3965,
+      "PriorYearAverageOrderValue": 19488.9481,
+      "SalesOrderChange": -100,
+      "SalesOrderChangePct": -98.04,
+      "RevenueChange": -1986587.9133,
+      "RevenueChangePct": -99.94,
+      "AverageOrderValueChange": -18846.5516,
+      "AverageOrderValueChangePct": -96.7
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 4,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 2113,
+      "PriorYearSalesOrders": 326,
+      "TotalRevenue": 1795889.13,
+      "PriorYearRevenue": 544393.206,
+      "AverageOrderValue": 849.9238,
+      "PriorYearAverageOrderValue": 1669.9178,
+      "SalesOrderChange": 1787,
+      "SalesOrderChangePct": 548.16,
+      "RevenueChange": 1251495.924,
+      "RevenueChangePct": 229.89,
+      "AverageOrderValueChange": -819.994,
+      "AverageOrderValueChangePct": -49.1
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 5,
+      "OnlineOrderFlag": false,
+      "SalesOrders": 179,
+      "PriorYearSalesOrders": 95,
+      "TotalRevenue": 3415479.0693,
+      "PriorYearRevenue": 2667423.4773,
+      "AverageOrderValue": 19080.8886,
+      "PriorYearAverageOrderValue": 28078.1418,
+      "SalesOrderChange": 84,
+      "SalesOrderChangePct": 88.42,
+      "RevenueChange": 748055.592,
+      "RevenueChangePct": 28.04,
+      "AverageOrderValueChange": -8997.2532,
+      "AverageOrderValueChangePct": -32.04
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 5,
+      "OnlineOrderFlag": true,
+      "SalesOrders": 2232,
+      "PriorYearSalesOrders": 333,
+      "TotalRevenue": 1951195.9,
+      "PriorYearRevenue": 578200.2778,
+      "AverageOrderValue": 874.1917,
+      "PriorYearAverageOrderValue": 1736.3371,
+      "SalesOrderChange": 1899,
+      "SalesOrderChangePct": 570.27,
+      "RevenueChange": 1372995.6222,
+      "RevenueChangePct": 237.46,
+      "AverageOrderValueChange": -862.1454,
+      "AverageOrderValueChangePct": -49.65
+    }
+  ]
+}

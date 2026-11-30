@@ -1,0 +1,1280 @@
+{
+  "executive_kpis": {
+    "SalesOrders": 31465,
+    "CustomersWithOrders": 19119,
+    "ProductRevenue": 109846381.4039,
+    "TotalRevenue": 109846381.4039,
+    "AverageOrderValue": 3491.0656,
+    "FirstOrderDate": "2011-05-31T00:00:00",
+    "LastOrderDate": "2014-06-30T00:00:00",
+    "OnlineOrders": 27659,
+    "NonOnlineOrders": 3806
+  },
+  "sales_channel_summary": [
+    {
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 3806,
+      "OrderSharePct": 12.1,
+      "TotalRevenue": 80487704.1832,
+      "RevenueSharePct": 73.27,
+      "AverageOrderValue": 21147.5838,
+      "OrdersWithSalesPerson": 3806
+    },
+    {
+      "SalesChannel": "Online",
+      "SalesOrders": 27659,
+      "OrderSharePct": 87.9,
+      "TotalRevenue": 29358677.2207,
+      "RevenueSharePct": 26.73,
+      "AverageOrderValue": 1061.4511,
+      "OrdersWithSalesPerson": 0
+    }
+  ],
+  "product_category_summary": [
+    {
+      "ProductCategoryID": 1,
+      "CategoryName": "Bikes",
+      "ProductsSold": 97,
+      "UnitsSold": 90268,
+      "ProductRevenue": 94651172.704731,
+      "RevenueSharePct": 86.17
+    },
+    {
+      "ProductCategoryID": 2,
+      "CategoryName": "Components",
+      "ProductsSold": 111,
+      "UnitsSold": 49044,
+      "ProductRevenue": 11802593.28643,
+      "RevenueSharePct": 10.74
+    },
+    {
+      "ProductCategoryID": 3,
+      "CategoryName": "Clothing",
+      "ProductsSold": 34,
+      "UnitsSold": 73670,
+      "ProductRevenue": 2120542.524801,
+      "RevenueSharePct": 1.93
+    },
+    {
+      "ProductCategoryID": 4,
+      "CategoryName": "Accessories",
+      "ProductsSold": 24,
+      "UnitsSold": 61932,
+      "ProductRevenue": 1272072.883926,
+      "RevenueSharePct": 1.16
+    }
+  ],
+  "top_products": [
+    {
+      "ProductID": 782,
+      "ProductNumber": "BK-M68B-38",
+      "ProductName": "Mountain-200 Black, 38",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Mountain Bikes",
+      "UnitsSold": 2977,
+      "ProductRevenue": 4400592.8004,
+      "RevenueRank": 1
+    },
+    {
+      "ProductID": 783,
+      "ProductNumber": "BK-M68B-42",
+      "ProductName": "Mountain-200 Black, 42",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Mountain Bikes",
+      "UnitsSold": 2664,
+      "ProductRevenue": 4009494.761841,
+      "RevenueRank": 2
+    },
+    {
+      "ProductID": 779,
+      "ProductNumber": "BK-M68S-38",
+      "ProductName": "Mountain-200 Silver, 38",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Mountain Bikes",
+      "UnitsSold": 2394,
+      "ProductRevenue": 3693678.025272,
+      "RevenueRank": 3
+    },
+    {
+      "ProductID": 780,
+      "ProductNumber": "BK-M68S-42",
+      "ProductName": "Mountain-200 Silver, 42",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Mountain Bikes",
+      "UnitsSold": 2234,
+      "ProductRevenue": 3438478.860423,
+      "RevenueRank": 4
+    },
+    {
+      "ProductID": 781,
+      "ProductNumber": "BK-M68S-46",
+      "ProductName": "Mountain-200 Silver, 46",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Mountain Bikes",
+      "UnitsSold": 2216,
+      "ProductRevenue": 3434256.941928,
+      "RevenueRank": 5
+    },
+    {
+      "ProductID": 784,
+      "ProductNumber": "BK-M68B-46",
+      "ProductName": "Mountain-200 Black, 46",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Mountain Bikes",
+      "UnitsSold": 2111,
+      "ProductRevenue": 3309673.216908,
+      "RevenueRank": 6
+    },
+    {
+      "ProductID": 793,
+      "ProductNumber": "BK-R89B-44",
+      "ProductName": "Road-250 Black, 44",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Road Bikes",
+      "UnitsSold": 1642,
+      "ProductRevenue": 2516857.314918,
+      "RevenueRank": 7
+    },
+    {
+      "ProductID": 794,
+      "ProductNumber": "BK-R89B-48",
+      "ProductName": "Road-250 Black, 48",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Road Bikes",
+      "UnitsSold": 1498,
+      "ProductRevenue": 2347655.953454,
+      "RevenueRank": 8
+    },
+    {
+      "ProductID": 795,
+      "ProductNumber": "BK-R89B-52",
+      "ProductName": "Road-250 Black, 52",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Road Bikes",
+      "UnitsSold": 1245,
+      "ProductRevenue": 2012447.775,
+      "RevenueRank": 9
+    },
+    {
+      "ProductID": 753,
+      "ProductNumber": "BK-R93R-56",
+      "ProductName": "Road-150 Red, 56",
+      "CategoryName": "Bikes",
+      "SubcategoryName": "Road Bikes",
+      "UnitsSold": 664,
+      "ProductRevenue": 1847818.628,
+      "RevenueRank": 10
+    }
+  ],
+  "customer_summary": [
+    {
+      "CustomerType": "Store",
+      "Customers": 635,
+      "SalesOrders": 3806,
+      "TotalRevenue": 80487704.1832,
+      "AverageOrderValue": 21147.5838,
+      "RevenueSharePct": 73.27
+    },
+    {
+      "CustomerType": "Individual",
+      "Customers": 18484,
+      "SalesOrders": 27659,
+      "TotalRevenue": 29358677.2207,
+      "AverageOrderValue": 1061.4511,
+      "RevenueSharePct": 26.73
+    }
+  ],
+  "customer_revenue_concentration": {
+    "CustomersWithOrders": 19119,
+    "TotalRevenue": 109846381.4039,
+    "Top10RevenueSharePct": 7.21,
+    "Top50RevenueSharePct": 26.53,
+    "Top100RevenueSharePct": 42.31
+  },
+  "geographic_summary": [
+    {
+      "TerritoryID": 4,
+      "TerritoryName": "Southwest",
+      "CountryRegionCode": "US",
+      "TerritoryGroup": "North America",
+      "SalesOrders": 6224,
+      "Customers": 4565,
+      "TotalRevenue": 24184609.6011,
+      "AverageOrderValue": 3885.702,
+      "RevenueSharePct": 22.02
+    },
+    {
+      "TerritoryID": 6,
+      "TerritoryName": "Canada",
+      "CountryRegionCode": "CA",
+      "TerritoryGroup": "North America",
+      "SalesOrders": 4067,
+      "Customers": 1677,
+      "TotalRevenue": 16355770.4553,
+      "AverageOrderValue": 4021.5811,
+      "RevenueSharePct": 14.89
+    },
+    {
+      "TerritoryID": 1,
+      "TerritoryName": "Northwest",
+      "CountryRegionCode": "US",
+      "TerritoryGroup": "North America",
+      "SalesOrders": 4594,
+      "Customers": 3428,
+      "TotalRevenue": 16084942.5482,
+      "AverageOrderValue": 3501.2935,
+      "RevenueSharePct": 14.64
+    },
+    {
+      "TerritoryID": 9,
+      "TerritoryName": "Australia",
+      "CountryRegionCode": "AU",
+      "TerritoryGroup": "Pacific",
+      "SalesOrders": 6843,
+      "Customers": 3625,
+      "TotalRevenue": 10655335.9598,
+      "AverageOrderValue": 1557.1147,
+      "RevenueSharePct": 9.7
+    },
+    {
+      "TerritoryID": 3,
+      "TerritoryName": "Central",
+      "CountryRegionCode": "US",
+      "TerritoryGroup": "North America",
+      "SalesOrders": 385,
+      "Customers": 69,
+      "TotalRevenue": 7909009.0062,
+      "AverageOrderValue": 20542.8805,
+      "RevenueSharePct": 7.2
+    },
+    {
+      "TerritoryID": 5,
+      "TerritoryName": "Southeast",
+      "CountryRegionCode": "US",
+      "TerritoryGroup": "North America",
+      "SalesOrders": 486,
+      "Customers": 91,
+      "TotalRevenue": 7879655.0731,
+      "AverageOrderValue": 16213.282,
+      "RevenueSharePct": 7.17
+    },
+    {
+      "TerritoryID": 10,
+      "TerritoryName": "United Kingdom",
+      "CountryRegionCode": "GB",
+      "TerritoryGroup": "Europe",
+      "SalesOrders": 3219,
+      "Customers": 1951,
+      "TotalRevenue": 7670721.0356,
+      "AverageOrderValue": 2382.9515,
+      "RevenueSharePct": 6.98
+    },
+    {
+      "TerritoryID": 7,
+      "TerritoryName": "France",
+      "CountryRegionCode": "FR",
+      "TerritoryGroup": "Europe",
+      "SalesOrders": 2672,
+      "Customers": 1844,
+      "TotalRevenue": 7251555.6473,
+      "AverageOrderValue": 2713.9055,
+      "RevenueSharePct": 6.6
+    },
+    {
+      "TerritoryID": 2,
+      "TerritoryName": "Northeast",
+      "CountryRegionCode": "US",
+      "TerritoryGroup": "North America",
+      "SalesOrders": 352,
+      "Customers": 57,
+      "TotalRevenue": 6939374.4813,
+      "AverageOrderValue": 19714.132,
+      "RevenueSharePct": 6.32
+    },
+    {
+      "TerritoryID": 8,
+      "TerritoryName": "Germany",
+      "CountryRegionCode": "DE",
+      "TerritoryGroup": "Europe",
+      "SalesOrders": 2623,
+      "Customers": 1812,
+      "TotalRevenue": 4915407.596,
+      "AverageOrderValue": 1873.964,
+      "RevenueSharePct": 4.47
+    }
+  ],
+  "salesperson_summary": [
+    {
+      "SalesPersonID": 276,
+      "SalesPersonName": "Linda Mitchell",
+      "SalesOrders": 418,
+      "Customers": 69,
+      "TotalRevenue": 10367007.4265,
+      "AverageOrderValue": 24801.4531,
+      "RevenueRank": 1
+    },
+    {
+      "SalesPersonID": 277,
+      "SalesPersonName": "Jillian Carson",
+      "SalesOrders": 473,
+      "Customers": 121,
+      "TotalRevenue": 10065803.5404,
+      "AverageOrderValue": 21280.7685,
+      "RevenueRank": 2
+    },
+    {
+      "SalesPersonID": 275,
+      "SalesPersonName": "Michael Blythe",
+      "SalesOrders": 450,
+      "Customers": 118,
+      "TotalRevenue": 9293903.0046,
+      "AverageOrderValue": 20653.1177,
+      "RevenueRank": 3
+    },
+    {
+      "SalesPersonID": 289,
+      "SalesPersonName": "Jae Pak",
+      "SalesOrders": 348,
+      "Customers": 62,
+      "TotalRevenue": 8503338.6457,
+      "AverageOrderValue": 24434.8811,
+      "RevenueRank": 4
+    },
+    {
+      "SalesPersonID": 279,
+      "SalesPersonName": "Tsvi Reiter",
+      "SalesOrders": 429,
+      "Customers": 74,
+      "TotalRevenue": 7171012.7501,
+      "AverageOrderValue": 16715.6474,
+      "RevenueRank": 5
+    },
+    {
+      "SalesPersonID": 281,
+      "SalesPersonName": "Shu Ito",
+      "SalesOrders": 242,
+      "Customers": 35,
+      "TotalRevenue": 6427005.554,
+      "AverageOrderValue": 26557.8741,
+      "RevenueRank": 6
+    },
+    {
+      "SalesPersonID": 282,
+      "SalesPersonName": "José Saraiva",
+      "SalesOrders": 271,
+      "Customers": 67,
+      "TotalRevenue": 5926418.3555,
+      "AverageOrderValue": 21868.7024,
+      "RevenueRank": 7
+    },
+    {
+      "SalesPersonID": 290,
+      "SalesPersonName": "Ranjit Varkey Chudukatil",
+      "SalesOrders": 175,
+      "Customers": 34,
+      "TotalRevenue": 4509888.9311,
+      "AverageOrderValue": 25770.7938,
+      "RevenueRank": 8
+    },
+    {
+      "SalesPersonID": 283,
+      "SalesPersonName": "David Campbell",
+      "SalesOrders": 189,
+      "Customers": 31,
+      "TotalRevenue": 3729945.349,
+      "AverageOrderValue": 19735.1605,
+      "RevenueRank": 9
+    },
+    {
+      "SalesPersonID": 278,
+      "SalesPersonName": "Garrett Vargas",
+      "SalesOrders": 234,
+      "Customers": 38,
+      "TotalRevenue": 3609447.2148,
+      "AverageOrderValue": 15424.988,
+      "RevenueRank": 10
+    },
+    {
+      "SalesPersonID": 280,
+      "SalesPersonName": "Pamela Ansman-Wolfe",
+      "SalesOrders": 95,
+      "Customers": 29,
+      "TotalRevenue": 3325102.5941,
+      "AverageOrderValue": 35001.0799,
+      "RevenueRank": 11
+    },
+    {
+      "SalesPersonID": 284,
+      "SalesPersonName": "Tete Mensa-Annan",
+      "SalesOrders": 140,
+      "Customers": 30,
+      "TotalRevenue": 2312545.69,
+      "AverageOrderValue": 16518.1835,
+      "RevenueRank": 12
+    },
+    {
+      "SalesPersonID": 288,
+      "SalesPersonName": "Rachel Valdez",
+      "SalesOrders": 130,
+      "Customers": 32,
+      "TotalRevenue": 1827066.7118,
+      "AverageOrderValue": 14054.3593,
+      "RevenueRank": 13
+    },
+    {
+      "SalesPersonID": 286,
+      "SalesPersonName": "Lynn Tsoflias",
+      "SalesOrders": 109,
+      "Customers": 33,
+      "TotalRevenue": 1421810.9242,
+      "AverageOrderValue": 13044.1369,
+      "RevenueRank": 14
+    },
+    {
+      "SalesPersonID": 274,
+      "SalesPersonName": "Stephen Jiang",
+      "SalesOrders": 48,
+      "Customers": 44,
+      "TotalRevenue": 1092123.8561,
+      "AverageOrderValue": 22752.5803,
+      "RevenueRank": 15
+    },
+    {
+      "SalesPersonID": 287,
+      "SalesPersonName": "Amy Alberts",
+      "SalesOrders": 39,
+      "Customers": 29,
+      "TotalRevenue": 732759.1841,
+      "AverageOrderValue": 18788.697,
+      "RevenueRank": 16
+    },
+    {
+      "SalesPersonID": 285,
+      "SalesPersonName": "Syed Abbas",
+      "SalesOrders": 16,
+      "Customers": 14,
+      "TotalRevenue": 172524.4512,
+      "AverageOrderValue": 10782.7782,
+      "RevenueRank": 17
+    }
+  ],
+  "clean_monthly_trend": [
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 6,
+      "SalesOrders": 141,
+      "TotalRevenue": 458910.8248,
+      "AverageOrderValue": 3254.6867
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 7,
+      "SalesOrders": 231,
+      "TotalRevenue": 2044600.0034,
+      "AverageOrderValue": 8851.0822
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 8,
+      "SalesOrders": 250,
+      "TotalRevenue": 2495816.7335,
+      "AverageOrderValue": 9983.2669
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 9,
+      "SalesOrders": 157,
+      "TotalRevenue": 502073.8458,
+      "AverageOrderValue": 3197.9225
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 10,
+      "SalesOrders": 327,
+      "TotalRevenue": 4588761.816,
+      "AverageOrderValue": 14032.9107
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 11,
+      "SalesOrders": 230,
+      "TotalRevenue": 737839.8214,
+      "AverageOrderValue": 3207.9992
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 12,
+      "SalesOrders": 228,
+      "TotalRevenue": 1309863.2511,
+      "AverageOrderValue": 5745.0142
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 1,
+      "SalesOrders": 336,
+      "TotalRevenue": 3970627.279,
+      "AverageOrderValue": 11817.343
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 2,
+      "SalesOrders": 219,
+      "TotalRevenue": 1475426.91,
+      "AverageOrderValue": 6737.1091
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 3,
+      "SalesOrders": 304,
+      "TotalRevenue": 2975748.2385,
+      "AverageOrderValue": 9788.6455
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 4,
+      "SalesOrders": 269,
+      "TotalRevenue": 1634600.7984,
+      "AverageOrderValue": 6076.5828
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 5,
+      "SalesOrders": 293,
+      "TotalRevenue": 3074602.8138,
+      "AverageOrderValue": 10493.5249
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 6,
+      "SalesOrders": 390,
+      "TotalRevenue": 4099354.3572,
+      "AverageOrderValue": 10511.165
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 7,
+      "SalesOrders": 385,
+      "TotalRevenue": 3417953.8699,
+      "AverageOrderValue": 8877.8022
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 8,
+      "SalesOrders": 285,
+      "TotalRevenue": 2175637.218,
+      "AverageOrderValue": 7633.8148
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 9,
+      "SalesOrders": 352,
+      "TotalRevenue": 3454151.9405,
+      "AverageOrderValue": 9812.9316
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 10,
+      "SalesOrders": 321,
+      "TotalRevenue": 2544091.1056,
+      "AverageOrderValue": 7925.5174
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 11,
+      "SalesOrders": 383,
+      "TotalRevenue": 1872701.9762,
+      "AverageOrderValue": 4889.5612
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 12,
+      "SalesOrders": 378,
+      "TotalRevenue": 2829404.8189,
+      "AverageOrderValue": 7485.1979
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 1,
+      "SalesOrders": 400,
+      "TotalRevenue": 2087872.4623,
+      "AverageOrderValue": 5219.6811
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 2,
+      "SalesOrders": 325,
+      "TotalRevenue": 2316922.1516,
+      "AverageOrderValue": 7128.9912
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 3,
+      "SalesOrders": 441,
+      "TotalRevenue": 3412068.9676,
+      "AverageOrderValue": 7737.1178
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 4,
+      "SalesOrders": 428,
+      "TotalRevenue": 2532265.9123,
+      "AverageOrderValue": 5916.5091
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 5,
+      "SalesOrders": 428,
+      "TotalRevenue": 3245623.7551,
+      "AverageOrderValue": 7583.233
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 6,
+      "SalesOrders": 719,
+      "TotalRevenue": 5081069.1319,
+      "AverageOrderValue": 7066.8555
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 7,
+      "SalesOrders": 1740,
+      "TotalRevenue": 4896353.7386,
+      "AverageOrderValue": 2813.9964
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 8,
+      "SalesOrders": 1789,
+      "TotalRevenue": 3333964.0677,
+      "AverageOrderValue": 1863.5908
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 9,
+      "SalesOrders": 1791,
+      "TotalRevenue": 4532908.7054,
+      "AverageOrderValue": 2530.9373
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 10,
+      "SalesOrders": 1968,
+      "TotalRevenue": 4795813.2898,
+      "AverageOrderValue": 2436.8969
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 11,
+      "SalesOrders": 2103,
+      "TotalRevenue": 3312130.2457,
+      "AverageOrderValue": 1574.9549
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 12,
+      "SalesOrders": 2050,
+      "TotalRevenue": 4075486.6257,
+      "AverageOrderValue": 1988.0422
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 1,
+      "SalesOrders": 2141,
+      "TotalRevenue": 4289817.9514,
+      "AverageOrderValue": 2003.6515
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 2,
+      "SalesOrders": 1756,
+      "TotalRevenue": 1337725.0356,
+      "AverageOrderValue": 761.8024
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 3,
+      "SalesOrders": 2399,
+      "TotalRevenue": 7217531.092,
+      "AverageOrderValue": 3008.5581
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 4,
+      "SalesOrders": 2115,
+      "TotalRevenue": 1797173.923,
+      "AverageOrderValue": 849.7276
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 5,
+      "SalesOrders": 2411,
+      "TotalRevenue": 5366674.9693,
+      "AverageOrderValue": 2225.9124
+    }
+  ],
+  "monthly_channel_trend": [
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 6,
+      "SalesChannel": "Online",
+      "SalesOrders": 141,
+      "TotalRevenue": 458910.8248,
+      "AverageOrderValue": 3254.6867
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 7,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 75,
+      "TotalRevenue": 1538408.3122,
+      "AverageOrderValue": 20512.1108
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 7,
+      "SalesChannel": "Online",
+      "SalesOrders": 156,
+      "TotalRevenue": 506191.6912,
+      "AverageOrderValue": 3244.8185
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 8,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 100,
+      "TotalRevenue": 2010618.0741,
+      "AverageOrderValue": 20106.1807
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 8,
+      "SalesChannel": "Online",
+      "SalesOrders": 150,
+      "TotalRevenue": 485198.6594,
+      "AverageOrderValue": 3234.6577
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 9,
+      "SalesChannel": "Online",
+      "SalesOrders": 157,
+      "TotalRevenue": 502073.8458,
+      "AverageOrderValue": 3197.9225
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 10,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 153,
+      "TotalRevenue": 4027080.3402,
+      "AverageOrderValue": 26320.7865
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 10,
+      "SalesChannel": "Online",
+      "SalesOrders": 174,
+      "TotalRevenue": 561681.4758,
+      "AverageOrderValue": 3228.0544
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 11,
+      "SalesChannel": "Online",
+      "SalesOrders": 230,
+      "TotalRevenue": 737839.8214,
+      "AverageOrderValue": 3207.9992
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 12,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 40,
+      "TotalRevenue": 713116.6943,
+      "AverageOrderValue": 17827.9173
+    },
+    {
+      "SalesYear": 2011,
+      "SalesMonth": 12,
+      "SalesChannel": "Online",
+      "SalesOrders": 188,
+      "TotalRevenue": 596746.5568,
+      "AverageOrderValue": 3174.1838
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 1,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 143,
+      "TotalRevenue": 3356069.344,
+      "AverageOrderValue": 23469.0163
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 1,
+      "SalesChannel": "Online",
+      "SalesOrders": 193,
+      "TotalRevenue": 614557.935,
+      "AverageOrderValue": 3184.238
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 2,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 37,
+      "TotalRevenue": 882899.9424,
+      "AverageOrderValue": 23862.1606
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 2,
+      "SalesChannel": "Online",
+      "SalesOrders": 182,
+      "TotalRevenue": 592526.9676,
+      "AverageOrderValue": 3255.6426
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 3,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 85,
+      "TotalRevenue": 2269116.7117,
+      "AverageOrderValue": 26695.4907
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 3,
+      "SalesChannel": "Online",
+      "SalesOrders": 219,
+      "TotalRevenue": 706631.5268,
+      "AverageOrderValue": 3226.6279
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 4,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 68,
+      "TotalRevenue": 1001803.767,
+      "AverageOrderValue": 14732.4083
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 4,
+      "SalesChannel": "Online",
+      "SalesOrders": 201,
+      "TotalRevenue": 632797.0314,
+      "AverageOrderValue": 3148.2439
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 5,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 72,
+      "TotalRevenue": 2393689.5232,
+      "AverageOrderValue": 33245.6878
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 5,
+      "SalesChannel": "Online",
+      "SalesOrders": 221,
+      "TotalRevenue": 680913.2906,
+      "AverageOrderValue": 3081.0556
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 6,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 139,
+      "TotalRevenue": 3601190.7136,
+      "AverageOrderValue": 25907.8468
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 6,
+      "SalesChannel": "Online",
+      "SalesOrders": 251,
+      "TotalRevenue": 498163.6436,
+      "AverageOrderValue": 1984.7157
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 7,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 111,
+      "TotalRevenue": 2885359.1991,
+      "AverageOrderValue": 25994.227
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 7,
+      "SalesChannel": "Online",
+      "SalesOrders": 274,
+      "TotalRevenue": 532594.6708,
+      "AverageOrderValue": 1943.7761
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 8,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 73,
+      "TotalRevenue": 1802154.2126,
+      "AverageOrderValue": 24687.044
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 8,
+      "SalesChannel": "Online",
+      "SalesOrders": 212,
+      "TotalRevenue": 373483.0054,
+      "AverageOrderValue": 1761.7122
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 9,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 133,
+      "TotalRevenue": 3053816.326,
+      "AverageOrderValue": 22961.025
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 9,
+      "SalesChannel": "Online",
+      "SalesOrders": 219,
+      "TotalRevenue": 400335.6145,
+      "AverageOrderValue": 1828.0165
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 10,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 114,
+      "TotalRevenue": 2185213.2149,
+      "AverageOrderValue": 19168.5369
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 10,
+      "SalesChannel": "Online",
+      "SalesOrders": 207,
+      "TotalRevenue": 358877.8907,
+      "AverageOrderValue": 1733.7096
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 11,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 65,
+      "TotalRevenue": 1317541.8334,
+      "AverageOrderValue": 20269.8743
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 11,
+      "SalesChannel": "Online",
+      "SalesOrders": 318,
+      "TotalRevenue": 555160.1428,
+      "AverageOrderValue": 1745.7866
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 12,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 132,
+      "TotalRevenue": 2384846.5908,
+      "AverageOrderValue": 18067.0196
+    },
+    {
+      "SalesYear": 2012,
+      "SalesMonth": 12,
+      "SalesChannel": "Online",
+      "SalesOrders": 246,
+      "TotalRevenue": 444558.2281,
+      "AverageOrderValue": 1807.1472
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 1,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 106,
+      "TotalRevenue": 1563955.0808,
+      "AverageOrderValue": 14754.2932
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 1,
+      "SalesChannel": "Online",
+      "SalesOrders": 294,
+      "TotalRevenue": 523917.3815,
+      "AverageOrderValue": 1782.0319
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 2,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 74,
+      "TotalRevenue": 1865278.434,
+      "AverageOrderValue": 25206.4653
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 2,
+      "SalesChannel": "Online",
+      "SalesOrders": 251,
+      "TotalRevenue": 451643.7176,
+      "AverageOrderValue": 1799.3773
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 3,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 134,
+      "TotalRevenue": 2880752.6805,
+      "AverageOrderValue": 21498.1543
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 3,
+      "SalesChannel": "Online",
+      "SalesOrders": 307,
+      "TotalRevenue": 531316.2871,
+      "AverageOrderValue": 1730.6719
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 4,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 102,
+      "TotalRevenue": 1987872.7063,
+      "AverageOrderValue": 19488.9481
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 4,
+      "SalesChannel": "Online",
+      "SalesOrders": 326,
+      "TotalRevenue": 544393.206,
+      "AverageOrderValue": 1669.9178
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 5,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 95,
+      "TotalRevenue": 2667423.4773,
+      "AverageOrderValue": 28078.1418
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 5,
+      "SalesChannel": "Online",
+      "SalesOrders": 333,
+      "TotalRevenue": 578200.2778,
+      "AverageOrderValue": 1736.3371
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 6,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 186,
+      "TotalRevenue": 4220928.0019,
+      "AverageOrderValue": 22693.1613
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 6,
+      "SalesChannel": "Online",
+      "SalesOrders": 533,
+      "TotalRevenue": 860141.13,
+      "AverageOrderValue": 1613.7732
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 7,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 176,
+      "TotalRevenue": 4049215.0886,
+      "AverageOrderValue": 23006.9039
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 7,
+      "SalesChannel": "Online",
+      "SalesOrders": 1564,
+      "TotalRevenue": 847138.65,
+      "AverageOrderValue": 541.6487
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 8,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 99,
+      "TotalRevenue": 2284056.6777,
+      "AverageOrderValue": 23071.2795
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 8,
+      "SalesChannel": "Online",
+      "SalesOrders": 1690,
+      "TotalRevenue": 1049907.39,
+      "AverageOrderValue": 621.2469
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 9,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 179,
+      "TotalRevenue": 3486885.9354,
+      "AverageOrderValue": 19479.8096
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 9,
+      "SalesChannel": "Online",
+      "SalesOrders": 1612,
+      "TotalRevenue": 1046022.77,
+      "AverageOrderValue": 648.8975
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 10,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 176,
+      "TotalRevenue": 3511220.3598,
+      "AverageOrderValue": 19950.1156
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 10,
+      "SalesChannel": "Online",
+      "SalesOrders": 1792,
+      "TotalRevenue": 1284592.93,
+      "AverageOrderValue": 716.8487
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 11,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 96,
+      "TotalRevenue": 1668952.4657,
+      "AverageOrderValue": 17384.9215
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 11,
+      "SalesChannel": "Online",
+      "SalesOrders": 2007,
+      "TotalRevenue": 1643177.78,
+      "AverageOrderValue": 818.7233
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 12,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 175,
+      "TotalRevenue": 2703810.8157,
+      "AverageOrderValue": 15450.3475
+    },
+    {
+      "SalesYear": 2013,
+      "SalesMonth": 12,
+      "SalesChannel": "Online",
+      "SalesOrders": 1875,
+      "TotalRevenue": 1371675.81,
+      "AverageOrderValue": 731.5604
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 1,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 175,
+      "TotalRevenue": 2738752.3914,
+      "AverageOrderValue": 15650.0136
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 1,
+      "SalesChannel": "Online",
+      "SalesOrders": 1966,
+      "TotalRevenue": 1551065.56,
+      "AverageOrderValue": 788.9448
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 2,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 3,
+      "TotalRevenue": 3230.6456,
+      "AverageOrderValue": 1076.8818
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 2,
+      "SalesChannel": "Online",
+      "SalesOrders": 1753,
+      "TotalRevenue": 1334494.39,
+      "AverageOrderValue": 761.2632
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 3,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 271,
+      "TotalRevenue": 5526352.182,
+      "AverageOrderValue": 20392.4434
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 3,
+      "SalesChannel": "Online",
+      "SalesOrders": 2128,
+      "TotalRevenue": 1691178.91,
+      "AverageOrderValue": 794.7269
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 4,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 2,
+      "TotalRevenue": 1284.793,
+      "AverageOrderValue": 642.3965
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 4,
+      "SalesChannel": "Online",
+      "SalesOrders": 2113,
+      "TotalRevenue": 1795889.13,
+      "AverageOrderValue": 849.9238
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 5,
+      "SalesChannel": "Sales-Assisted",
+      "SalesOrders": 179,
+      "TotalRevenue": 3415479.0693,
+      "AverageOrderValue": 19080.8886
+    },
+    {
+      "SalesYear": 2014,
+      "SalesMonth": 5,
+      "SalesChannel": "Online",
+      "SalesOrders": 2232,
+      "TotalRevenue": 1951195.9,
+      "AverageOrderValue": 874.1917
+    }
+  ],
+  "data_coverage_notes": {
+    "CatalogProducts": 504,
+    "ProductsSold": 266,
+    "Salespeople": 17,
+    "SalesTerritories": 10,
+    "OrdersWithSalesPerson": 3806,
+    "OrdersWithoutSalesPerson": 27659,
+    "ComparablePeriodStart": "2011-06-01",
+    "ComparablePeriodEnd": "2014-05-31",
+    "ComparableMonths": 36
+  }
+}
